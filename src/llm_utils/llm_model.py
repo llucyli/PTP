@@ -26,6 +26,7 @@ class LLMModel(Enum):
     GPT_4 = ("gpt-4", Provider.OPENAI)
     GPT_4_TURBO = ("gpt-4-turbo", Provider.OPENAI)
     GPT_4O = ("gpt-4o", Provider.OPENAI)
+    GPT_4O_MINI = ("gpt-4o-mini", Provider.OPENAI)
     GPT_4_1 = ("gpt-4.1", Provider.OPENAI)
     GPT_4_1_MINI = ("gpt-4.1-mini", Provider.OPENAI)
     GPT_4_1_NANO = ("gpt-4.1-nano", Provider.OPENAI)

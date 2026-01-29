@@ -4,103 +4,103 @@
     "tasks": [
         {
             "mode": "baseline",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "M3CoT", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "M3CoT", "test_dataset_size_limit": 40}
         },
         {
             "mode": "naive",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "M3CoT", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "M3CoT", "test_dataset_size_limit": 40}
         },
         {
             "mode": "baseline",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "MathVision", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "MathVision", "test_dataset_size_limit": 40}
         },
         {
             "mode": "naive",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "MathVision", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "MathVision", "test_dataset_size_limit": 40}
         },
         {
             "mode": "baseline",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "ScienceQA_text", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "ScienceQA_text", "test_dataset_size_limit": 40}
         },
         {
             "mode": "naive",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "ScienceQA_text", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "ScienceQA_text", "test_dataset_size_limit": 40}
         },
         {
             "mode": "baseline",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "ScienceQA_image", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "ScienceQA_image", "test_dataset_size_limit": 40}
         },
         {
             "mode": "naive",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "ScienceQA_image", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "ScienceQA_image", "test_dataset_size_limit": 40}
         },
         {
             "mode": "baseline",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "A-OKVQA", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "A-OKVQA", "test_dataset_size_limit": 40}
         },
         {
             "mode": "naive",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "A-OKVQA", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "A-OKVQA", "test_dataset_size_limit": 40}
         },
         {
             "mode": "baseline",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "AI2D", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "AI2D", "test_dataset_size_limit": 40}
         },
         {
             "mode": "naive",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "AI2D", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "AI2D", "test_dataset_size_limit": 40}
         },
         {
             "mode": "baseline",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "HellaSwag", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "HellaSwag", "test_dataset_size_limit": 40}
         },
         {
             "mode": "naive",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "HellaSwag", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "HellaSwag", "test_dataset_size_limit": 40}
         },
         {
             "mode": "baseline",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "GQA", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "GQA", "test_dataset_size_limit": 40}
         },
         {
             "mode": "naive",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "GQA", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "GQA", "test_dataset_size_limit": 40}
         },
         {
             "mode": "baseline",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "MathVista", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "MathVista", "test_dataset_size_limit": 40}
         },
         {
             "mode": "naive",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "MathVista", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "MathVista", "test_dataset_size_limit": 40}
         },
         {
             "mode": "baseline",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "BBEH", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "BBEH", "test_dataset_size_limit": 40}
         },
         {
             "mode": "naive",
-            "llm_config": {"model": "gpt-5-nano"},
-            "data_loader_config": {"name": "BBEH", "test_dataset_size_limit": 100}
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "BBEH", "test_dataset_size_limit": 40}
         }
     ]
 }

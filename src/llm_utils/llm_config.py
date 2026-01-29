@@ -7,7 +7,7 @@ from src.llm_utils.llm_model import LLMModel
 class LLMConfig:
     """Configuration for LLM requests."""
     model: LLMModel = LLMModel.GPT_5_NANO
-    max_tokens: int = 128000
+    max_tokens: int = 16384
     temperature: float = 0.0  # Deterministic output for reproducibility
     top_p: float = 1.0
     top_k: int = 0  # Mainly for local models
