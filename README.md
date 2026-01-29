@@ -35,3 +35,25 @@ python main.py experiment_config/config.json
 | gpt-4o-mini | MathVista | baseline | 40 | 1.00 |
 | gpt-4o-mini | GQA | baseline | 40 | 1.00 |
 | gpt-4o-mini | AI2D | baseline | 40 | 1.00 |
+| gpt-4o-mini | A-OKVQA | baseline | 40 | 0.70 |
+| gpt-4o-mini | BBEH | baseline | 40 | 0.15 |
+| gpt-4o-mini | A-OKVQA | naive | 40 | 0.65 |
+| gpt-4o-mini | BBEH | naive | 40 | 0.075 |
+
+## Experiment Analysis
+
+Analysis of intermediate results for the three datasets with non-perfect accuracy:
+
+**HellaSwag (75% baseline → 87.5% naive)**
+- All errors are genuine prediction mistakes where the model selects the wrong continuation option
+- Naive prompting with step-by-step reasoning improves accuracy by 12.5%
+
+**A-OKVQA (70% baseline → 65% naive)**
+- All errors are genuine prediction mistakes on visual knowledge questions
+- Tasks require external world knowledge beyond image content
+- Naive prompting did not improve performance
+
+**BBEH (15% baseline → 7.5% naive)**
+- 2 errors are format mismatches (`"e"` vs `"(e)"`) — fixable with relaxed matching
+- Remaining 32/40 are genuine errors on complex logical reasoning
+- The hardest dataset; even advanced prompting degrades performance

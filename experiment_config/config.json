@@ -5,7 +5,12 @@
         {
             "mode": "naive",
             "llm_config": {"model": "gpt-4o-mini"},
-            "data_loader_config": {"name": "HellaSwag", "test_dataset_size_limit": 40}
+            "data_loader_config": {"name": "BBEH", "test_dataset_size_limit": 40}
+        },
+        {
+            "mode": "naive",
+            "llm_config": {"model": "gpt-4o-mini"},
+            "data_loader_config": {"name": "A-OKVQA", "test_dataset_size_limit": 40}
         }
     ]
 }

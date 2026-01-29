@@ -205,7 +205,7 @@ class BaselineOptimizer:
             row = {
                 dl_config.data_id_column: data_id,
                 dl_config.assembled_text_column: example.get(dl_config.assembled_text_column, ""),
-                dl_config.label_column: example.get(self.data_loader._get("label_column", dl_config.label_column), ""),
+                dl_config.label_column: example.get(dl_config.label_column, ""),
                 "raw_response": raw_response,
                 ANSWER_FIELD: parsed[ANSWER_FIELD],
                 EXPLANATION_FIELD: parsed[EXPLANATION_FIELD],
@@ -276,8 +276,8 @@ class BaselineOptimizer:
         # Save intermediate results
         results_df = self._save_intermediate_results(test_dataset, responses)
         
-        # Calculate accuracy
-        label_column = self.data_loader._get("label_column", self.config.data_loader_config.label_column)
+        # Calculate accuracy (use standardized label column from config)
+        label_column = self.config.data_loader_config.label_column
         accuracy = self._calculate_accuracy(results_df, label_column)
         logger.info(f"Accuracy: {accuracy:.2%}")
         

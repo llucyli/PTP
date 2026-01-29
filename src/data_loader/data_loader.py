@@ -229,6 +229,25 @@ class DataLoader:
         dataset = dataset.map(assemble_row)
         return dataset
     
+    def _standardize_label_column(self, dataset):
+        """Standardize the label column name.
+        
+        Renames the dataset-specific label column (e.g., 'target', 'correct_choice_idx')
+        to the standardized config.label_column (default: 'label').
+        """
+        if dataset is None:
+            return dataset
+        
+        source_col = self._get("label_column", self.config.label_column)
+        target_col = self.config.label_column
+        
+        # Only rename if source and target are different and source exists
+        if source_col != target_col and source_col in dataset.column_names:
+            dataset = dataset.rename_column(source_col, target_col)
+            logger.info(f"Standardized label column: '{source_col}' -> '{target_col}'")
+        
+        return dataset
+    
     def _load_split(self, split: str):
         """Load a specific split from HuggingFace."""
         hf_id = self._info["hf_id"]
@@ -340,6 +359,10 @@ class DataLoader:
                 self.train_dataset = self._assemble_images(self.train_dataset)
                 self.test_dataset = self._assemble_images(self.test_dataset)
                 logger.info(f"Assembled {self.config.images_column} from columns: {img_cols}")
+            
+            # Standardize label column name
+            self.train_dataset = self._standardize_label_column(self.train_dataset)
+            self.test_dataset = self._standardize_label_column(self.test_dataset)
             
         except Exception as e:
             logger.error(f"Failed to load {self.config.name}: {e}")
