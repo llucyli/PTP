@@ -65,3 +65,4 @@ Thumbs.db
 human_and_llm_agent_interaction/
 literature/
 test.py
+poetry.lock
