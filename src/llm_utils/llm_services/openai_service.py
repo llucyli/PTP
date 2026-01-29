@@ -333,8 +333,11 @@ class OpenAIService(BaseLLMService):
         # Sequential API calls (or submit prepared batch to OpenAI Batch API)
         results = []
         total = len(prepared)
+        log_interval = max(1, total // 10)  # Log every 10% or at least every request
         for idx, (conv_id, openai_messages) in enumerate(prepared, 1):
             try:
+                if idx == 1 or idx % log_interval == 0 or idx == total:
+                    logger.info(f"Processing request {idx}/{total} ({idx*100//total}%)")
                 logger.debug(f"Processing conversation {idx}/{total} (ID: {conv_id})")
                 # Use appropriate parameters based on model capabilities
                 api_params = {

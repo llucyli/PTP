@@ -263,8 +263,12 @@ class ClaudeService(BaseLLMService):
         
         # Sequential API calls (or submit prepared batch to Anthropic Message Batches API)
         results = []
-        for conv_id, anthropic_messages in prepared:
+        total = len(prepared)
+        log_interval = max(1, total // 10)  # Log every 10% or at least every request
+        for idx, (conv_id, anthropic_messages) in enumerate(prepared, 1):
             try:
+                if idx == 1 or idx % log_interval == 0 or idx == total:
+                    logger.info(f"Processing request {idx}/{total} ({idx*100//total}%)")
                 response = self.client.messages.create(
                     model=self.model.model_id,
                     max_tokens=max_tokens,

@@ -183,9 +183,12 @@ class GoogleService(BaseLLMService):
 
         results = []
         total = len(conversations)
+        log_interval = max(1, total // 10)  # Log every 10% or at least every request
 
         for idx, (conv_id, messages) in enumerate(conversations, 1):
             try:
+                if idx == 1 or idx % log_interval == 0 or idx == total:
+                    logger.info(f"Processing request {idx}/{total} ({idx*100//total}%)")
                 logger.debug(f"Processing conversation {idx}/{total} (ID: {conv_id})")
 
                 # Build conversation history
