@@ -103,3 +103,11 @@ DEFAULT_API_BATCH_SIZE: Final[int] = 300  # Max API requests in a batch
 # - High-end GPUs (A100, H100): 32-64
 # Note: 1B models work well with batch_size=4, larger models may need batch_size=1
 DEFAULT_LOCAL_BATCH_SIZE: Final[int] = 4  # Good for 1B models on MPS
+
+
+# =============================================================================
+# Vision-Language Model Support
+# =============================================================================
+# vLLM's llm.chat() handles images automatically via structured messages.
+# No model-specific placeholders needed - just pass PIL.Image in the content:
+#   {"type": "image_url", "image_url": {"url": pil_image}}

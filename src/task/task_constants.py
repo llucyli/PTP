@@ -1,5 +1,10 @@
-# Task mode constants
-MODE_BASELINE = "baseline"
-MODE_NAIVE = "naive"
+from enum import Enum
 
-VALID_MODES = [MODE_BASELINE, MODE_NAIVE]
+
+class OptimizationMode(str, Enum):
+    """Optimization modes for prompt optimization experiments."""
+    BASELINE = "baseline"
+    NAIVE = "naive"
+    # Future modes:
+    # GRADIENT = "gradient"
+    # BEAM_SEARCH = "beam_search"

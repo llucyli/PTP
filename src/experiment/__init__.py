@@ -1,10 +1,9 @@
-from .experiment import run_experiment
-from .experiment_constants import MODE_SEQUENTIAL, MODE_PARALLEL, VALID_EXPERIMENT_MODES, DEFAULT_NUM_WORKERS
+from .experiment import run_experiment, TaskScheduler, TaskInfo
+from .experiment_constants import DEFAULT_NUM_WORKERS
 
 __all__ = [
     "run_experiment",
-    "MODE_SEQUENTIAL",
-    "MODE_PARALLEL",
-    "VALID_EXPERIMENT_MODES",
+    "TaskScheduler",
+    "TaskInfo",
     "DEFAULT_NUM_WORKERS",
 ]

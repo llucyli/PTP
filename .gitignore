@@ -63,7 +63,10 @@ Thumbs.db
 # Project-specific
 .cursorignore
 human_and_llm_agent_interaction/
+cluster_files_and_commands/
 literature/
+logs/
+test/
 test.py
 poetry.lock
 TODO.md

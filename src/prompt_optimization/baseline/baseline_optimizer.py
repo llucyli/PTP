@@ -1,101 +1,72 @@
 """
 Baseline optimizer for PTP experiments.
-Evaluates test dataset with no prompt optimization - just direct model inference.
+
+Usage:
+    optimizer = BaselineOptimizer(config)  # setup() called in __init__
+    result = optimizer.run_baseline()      # predict_baseline() + evaluate()
+    result = optimizer.run_naive_optimization()  # predict_naive() + evaluate()
+
+With LLM service reuse (avoids vLLM re-initialization):
+    llm_service = LLMServiceFactory.create(...)
+    optimizer = BaselineOptimizer(config, llm_service=llm_service)
 """
-import json
-import re
+import os
+import traceback
 import pandas as pd
-from dataclasses import asdict
 from typing import Any
+from json_repair import repair_json
+import json
 
 from .baseline_config import BaselineConfig
 from .baseline_constants import (
     BASELINE_EXPERIMENT_DATA_DIR,
-    INTERMEDIATE_RESULTS_FILE,
-    RESULTS_FILE,
+    NAIVE_OPTIMIZATION_EXPERIMENT_DATA_DIR,
     ANSWER_FIELD,
     EXPLANATION_FIELD,
     RESPONSE_STR,
 )
-from src.data_loader.data_loader import DataLoader
-from src.llm_utils.llm_service_factory import LLMServiceFactory
-from src.utils.utils import get_new_experiment_data_dir
+from ..base_optimizer import BaseOptimizer
+from ..prompt_optmization_constants import INTERMEDIATE_RESULTS_FILE
+from src.evaluation import evaluate
 from src.utils.logger import get_logger
 
 logger = get_logger(__name__)
 
 
-class BaselineOptimizer:
-    """Baseline optimizer that evaluates test dataset with direct model inference."""
+class BaselineOptimizer(BaseOptimizer):
+    """
+    Optimizer that supports baseline and naive optimization modes.
     
-    def __init__(self, config: BaselineConfig):
+    Inherits from BaseOptimizer:
+    - setup() called in __init__ (data loader, LLM service)
+    - Experiment directory and file logging
+    - Final result saving
+    
+    Methods:
+    - run_baseline(): predict_baseline() + evaluate()
+    - run_naive_optimization(): predict_naive() + evaluate()
+    """
+    
+    def __init__(self, config: BaselineConfig, llm_service=None):
         """
-        Initialize baseline optimizer.
+        Initialize optimizer. Calls setup() via super().__init__().
         
         Args:
-            config: BaselineConfig containing llm_config and data_loader_config
+            config: BaselineConfig containing llm_config, data_loader_config,
+                    evaluation_config, and naive_extra_instructions
+            llm_service: Optional pre-initialized LLM service to reuse
         """
-        self.config = config
-        self.experiment_dir = None
-        self.data_loader = None
-        self.llm_service = None
+        super().__init__(config, llm_service=llm_service)
+        self.config: BaselineConfig = config  # Type hint for IDE
     
-    def _setup(self):
-        """Set up experiment directory, data loader, and LLM service."""
-        # Create experiment directory
-        self.experiment_dir = get_new_experiment_data_dir(
-            experiment_dir=BASELINE_EXPERIMENT_DATA_DIR,
-            dataset=self.config.data_loader_config.name,
-            model=self.config.llm_config.model.model_id if self.config.llm_config.model else None
-        )
-        logger.info(f"Created experiment directory: {self.experiment_dir}")
-        
-        # Initialize data loader and load data
-        self.data_loader = DataLoader(self.config.data_loader_config)
-        self.data_loader.load()
-        logger.info(f"Loaded dataset: {self.config.data_loader_config.name}")
-        
-        # Initialize LLM service
-        self.llm_service = LLMServiceFactory.create(
-            model=self.config.llm_config.model,
-            config=self.config.llm_config,
-            temperature=self.config.llm_config.temperature,
-            max_tokens=self.config.llm_config.max_tokens,
-        )
-        logger.info(f"Initialized LLM service: {self.config.llm_config.model.model_id}")
-    
-    def _prepare_conversations(self, test_dataset) -> list[tuple[str, list[tuple[str, Any]]]]:
-        """
-        Prepare conversations for batch_chat from test dataset.
-        
-        Args:
-            test_dataset: HuggingFace dataset with assembled_text and images columns
-        
-        Returns:
-            List of (data_id, messages) tuples for batch_chat
-        """
-        dl_config = self.config.data_loader_config
-        conversations = []
-        for example in test_dataset:
-            data_id = str(example[dl_config.data_id_column])
-            assembled_text = example.get(dl_config.assembled_text_column, "")
-            images = example.get(dl_config.images_column, [])
-            
-            # Add RESPONSE_STR instruction to the text
-            prompt_text = f"{assembled_text}\n\n{RESPONSE_STR}"
-            
-            # Create message tuple: (text, images or None)
-            # If images is empty list, pass None; otherwise pass the images
-            image_input = images if images else None
-            messages = [(prompt_text, image_input)]
-            
-            conversations.append((data_id, messages))
-        
-        return conversations
+    # ==================== Response Parsing ====================
     
     def _parse_response(self, response: str) -> dict[str, str]:
         """
         Parse LLM response to extract answer and explanation fields.
+        
+        Uses json_repair to handle malformed JSON, then extracts fields from
+        dict or first dict in list.
         
         Args:
             response: Raw LLM response string
@@ -108,76 +79,71 @@ class BaselineOptimizer:
         if not response:
             return result
         
-        # Try to extract JSON from <json>...</json> tags
-        json_match = re.search(r'<json>\s*(.*?)\s*</json>', response, re.DOTALL)
-        if json_match:
-            json_str = json_match.group(1)
-            try:
-                parsed = json.loads(json_str)
-                result[ANSWER_FIELD] = str(parsed.get(ANSWER_FIELD, ""))
-                result[EXPLANATION_FIELD] = str(parsed.get(EXPLANATION_FIELD, ""))
-                return result
-            except json.JSONDecodeError:
-                pass
-        
-        # Fallback: try to parse entire response as JSON
+        # Try to repair and parse JSON
         try:
-            parsed = json.loads(response)
-            result[ANSWER_FIELD] = str(parsed.get(ANSWER_FIELD, ""))
-            result[EXPLANATION_FIELD] = str(parsed.get(EXPLANATION_FIELD, ""))
-            return result
-        except json.JSONDecodeError:
-            pass
-        
-        # Fallback: try to find JSON-like structure with regex
-        json_match = re.search(r'\{[^{}]*\}', response, re.DOTALL)
-        if json_match:
-            try:
-                parsed = json.loads(json_match.group(0))
+            repaired = repair_json(response)
+            parsed = json.loads(repaired)
+            
+            # Handle list: use first dict entry
+            if isinstance(parsed, list):
+                for item in parsed:
+                    if isinstance(item, dict):
+                        parsed = item
+                        break
+                else:
+                    # No dict found in list, fallback to raw response
+                    result[ANSWER_FIELD] = response.strip()
+                    return result
+            
+            # Extract fields from dict
+            if isinstance(parsed, dict):
                 result[ANSWER_FIELD] = str(parsed.get(ANSWER_FIELD, ""))
                 result[EXPLANATION_FIELD] = str(parsed.get(EXPLANATION_FIELD, ""))
                 return result
-            except json.JSONDecodeError:
-                pass
+        except (json.JSONDecodeError, Exception):
+            pass
         
         # Final fallback: return raw response as answer
         result[ANSWER_FIELD] = response.strip()
         return result
     
-    def _calculate_accuracy(self, results_df: pd.DataFrame, label_column: str) -> float:
+    # ==================== Conversation Preparation ====================
+    
+    def _prepare_conversations(self, test_dataset, extra_instruction: str = "") -> list[tuple[str, list[tuple[str, Any]]]]:
         """
-        Calculate accuracy by comparing predicted answers to ground truth labels.
+        Prepare conversations for batch_chat from test dataset.
         
         Args:
-            results_df: DataFrame with predictions and ground truth
-            label_column: Name of the ground truth label column
+            test_dataset: HuggingFace dataset with assembled_text and images columns
+            extra_instruction: Optional extra instruction to prepend
         
         Returns:
-            Accuracy as a float between 0 and 1
+            List of (data_id, messages) tuples for batch_chat
         """
-        if len(results_df) == 0:
-            return 0.0
-        
-        correct = 0
-        for _, row in results_df.iterrows():
-            predicted = str(row[ANSWER_FIELD]).strip().lower()
-            ground_truth = str(row[label_column]).strip().lower()
+        dl_config = self.config.data_loader_config
+        conversations = []
+        for example in test_dataset:
+            data_id = str(example[dl_config.data_id_column])
+            assembled_text = example.get(dl_config.assembled_text_column, "")
+            images = example.get(dl_config.images_column, [])
             
-            # Direct match
-            if predicted == ground_truth:
-                correct += 1
-            # Check if predicted starts with ground truth (e.g., "A" matches "A. something")
-            elif predicted.startswith(ground_truth):
-                correct += 1
-            # Check if ground truth is contained at start of predicted
-            elif ground_truth and predicted.startswith(ground_truth[0]):
-                # For single letter/digit answers
-                if len(ground_truth) == 1:
-                    correct += 1
+            # Build prompt with optional extra instruction
+            if extra_instruction:
+                prompt_text = f"{extra_instruction}\n\n{assembled_text}\n\n{RESPONSE_STR}"
+            else:
+                prompt_text = f"{assembled_text}\n\n{RESPONSE_STR}"
+            
+            # Create message tuple: (text, images or None)
+            image_input = images if images else None
+            messages = [(prompt_text, image_input)]
+            
+            conversations.append((data_id, messages))
         
-        return correct / len(results_df)
+        return conversations
     
-    def _save_intermediate_results(self, test_dataset, responses: list[tuple[str, str]]):
+    # ==================== Intermediate Results ====================
+    
+    def _save_intermediate_results(self, test_dataset, responses: list[tuple[str, str]]) -> pd.DataFrame:
         """
         Save intermediate results with original data and parsed responses.
         
@@ -188,8 +154,6 @@ class BaselineOptimizer:
         Returns:
             DataFrame with all results
         """
-        import os
-        
         dl_config = self.config.data_loader_config
         
         # Create response lookup by data_id
@@ -220,71 +184,158 @@ class BaselineOptimizer:
         
         return results_df
     
-    def _save_final_results(self, accuracy: float):
-        """
-        Save final results with accuracy and full config.
-        
-        Args:
-            accuracy: Calculated accuracy value
-        """
-        import os
-        
-        results = {
-            "accuracy": accuracy,
-            "config": {
-                "llm_config": asdict(self.config.llm_config),
-                "data_loader_config": asdict(self.config.data_loader_config),
-            }
-        }
-        
-        # Convert LLMModel enum to string for JSON serialization
-        if "model" in results["config"]["llm_config"]:
-            model = results["config"]["llm_config"]["model"]
-            results["config"]["llm_config"]["model"] = str(model)
-        
-        output_path = os.path.join(self.experiment_dir, RESULTS_FILE)
-        with open(output_path, "w") as f:
-            json.dump(results, f, indent=2)
-        logger.info(f"Saved final results to: {output_path}")
+    # ==================== Prediction Methods ====================
     
-    def run(self) -> dict[str, Any]:
+    def _get_extra_instruction(self) -> str:
         """
-        Run baseline evaluation.
+        Get dataset-specific extra instruction for naive optimization.
         
         Returns:
-            Dict with accuracy and experiment directory path
+            Extra instruction string, or empty string if not configured
         """
-        logger.info("Starting baseline evaluation...")
+        dataset_name = self.config.data_loader_config.name
+        return self.config.naive_extra_instructions.get(dataset_name, "")
+    
+    def _predict(self, extra_instruction: str = ""):
+        """
+        Run LLM inference and save intermediate results.
         
-        # Setup
-        self._setup()
+        If intermediate_results.csv already exists, do nothing.
         
+        Args:
+            extra_instruction: Optional extra instruction to prepend to prompts
+        """
+        intermediate_path = os.path.join(self.experiment_dir, INTERMEDIATE_RESULTS_FILE)
+        
+        # Check if intermediate results already exist
+        if os.path.exists(intermediate_path):
+            logger.info(f"Intermediate results already exist: {intermediate_path}")
+            logger.info("Skipping LLM inference.")
+            return
+        
+        # Run LLM inference
         test_dataset = self.data_loader.test_dataset
         if test_dataset is None or len(test_dataset) == 0:
             raise ValueError("No test dataset available")
         
-        logger.info(f"Evaluating {len(test_dataset)} test examples...")
+        logger.info(f"Running inference on {len(test_dataset)} test examples...")
         
-        # Prepare conversations for batch_chat
-        conversations = self._prepare_conversations(test_dataset)
+        # Prepare conversations
+        conversations = self._prepare_conversations(test_dataset, extra_instruction)
+        if extra_instruction:
+            logger.info(f"Using extra instruction: {extra_instruction[:100]}...")
         
         # Call LLM
-        logger.info(f"Calling LLM for inference (model: {self.config.llm_config.model.model_id})...")
+        logger.info(f"Calling LLM (model: {self.config.llm_config.model.model_id})...")
         responses = self.llm_service.batch_chat(conversations)
         logger.info(f"Received {len(responses)} responses")
         
         # Save intermediate results
-        results_df = self._save_intermediate_results(test_dataset, responses)
+        self._save_intermediate_results(test_dataset, responses)
+    
+    def predict_baseline(self):
+        """
+        Run baseline prediction (no extra instruction).
         
-        # Calculate accuracy (use standardized label column from config)
+        If intermediate_results.csv exists, do nothing.
+        """
+        logger.info("Running baseline prediction...")
+        self._predict(extra_instruction="")
+    
+    def predict_naive(self):
+        """
+        Run naive optimization prediction (with extra instruction).
+        
+        If intermediate_results.csv exists, do nothing.
+        """
+        logger.info("Running naive optimization prediction...")
+        extra_instruction = self._get_extra_instruction()
+        self._predict(extra_instruction=extra_instruction)
+    
+    # ==================== Evaluation ====================
+    
+    def evaluate(self) -> dict[str, Any]:
+        """
+        Evaluate predictions from intermediate_results.csv.
+        
+        Returns:
+            Dict with evaluation metrics
+        """
+        intermediate_path = os.path.join(self.experiment_dir, INTERMEDIATE_RESULTS_FILE)
+        
+        if not os.path.exists(intermediate_path):
+            raise FileNotFoundError(f"Intermediate results not found: {intermediate_path}")
+        
+        logger.info(f"Loading intermediate results: {intermediate_path}")
+        results_df = pd.read_csv(intermediate_path)
+        logger.info(f"Loaded {len(results_df)} results")
+        
+        # Evaluate
         label_column = self.config.data_loader_config.label_column
-        accuracy = self._calculate_accuracy(results_df, label_column)
-        logger.info(f"Accuracy: {accuracy:.2%}")
+        question_type = self._get_question_type()
+        
+        eval_results = evaluate(
+            intermediate_result_df=results_df,
+            data_id_column=self.config.data_loader_config.data_id_column,
+            prediction_column=ANSWER_FIELD,
+            label_column=label_column,
+            question_type=question_type,
+        )
+        
+        # Log primary metric
+        if "accuracy" in eval_results:
+            logger.info(f"Accuracy: {eval_results['accuracy']:.2%}")
         
         # Save final results
-        self._save_final_results(accuracy)
+        self._save_final_results(eval_results)
         
-        return {
-            "accuracy": accuracy,
-            "experiment_dir": self.experiment_dir,
-        }
+        logger.info("Evaluation completed")
+        return eval_results
+    
+    # ==================== Main Entry Points ====================
+    
+    def run_baseline(self) -> dict[str, Any]:
+        """
+        Run baseline: predict_baseline() + evaluate().
+        
+        Returns:
+            Dict with evaluation results and experiment directory path
+        """
+        logger.info("=== Starting Baseline ===")
+        try:
+            self._setup_experiment_run(BASELINE_EXPERIMENT_DATA_DIR)
+            self.predict_baseline()
+            eval_results = self.evaluate()
+            return {
+                "evaluation": eval_results,
+                "experiment_dir": self.experiment_dir,
+            }
+        except Exception as e:
+            logger.error(f"Baseline failed: {e}")
+            logger.error(traceback.format_exc())
+            raise
+        finally:
+            self._cleanup_file_logging()
+    
+    def run_naive_optimization(self) -> dict[str, Any]:
+        """
+        Run naive optimization: predict_naive() + evaluate().
+        
+        Returns:
+            Dict with evaluation results and experiment directory path
+        """
+        logger.info("=== Starting Naive Optimization ===")
+        try:
+            self._setup_experiment_run(NAIVE_OPTIMIZATION_EXPERIMENT_DATA_DIR)
+            self.predict_naive()
+            eval_results = self.evaluate()
+            return {
+                "evaluation": eval_results,
+                "experiment_dir": self.experiment_dir,
+            }
+        except Exception as e:
+            logger.error(f"Naive optimization failed: {e}")
+            logger.error(traceback.format_exc())
+            raise
+        finally:
+            self._cleanup_file_logging()

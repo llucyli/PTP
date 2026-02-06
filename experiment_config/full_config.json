@@ -1,5 +1,4 @@
 {
-    "mode": "parallel",
     "num_workers": 5,
     "tasks": [
         {

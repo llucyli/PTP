@@ -1,14 +1,21 @@
 """
 Unified DataLoader for PTP experiments.
-Loads train and test datasets from HuggingFace.
+Loads train and test datasets from HuggingFace or local parquet files.
 """
-from datasets import load_dataset, concatenate_datasets
+import os
+from datasets import load_dataset, concatenate_datasets, Dataset
 from typing import Any
 import logging
 
-from .data_loader_constants import MAP_FROM_DATASET_NAME_TO_CONSTANTS, MMMU_SUBJECTS
+from .data_loader_constants import (
+    MAP_FROM_DATASET_NAME_TO_CONSTANTS, 
+    MMMU_SUBJECTS,
+    QuestionType,
+    DATASET_LOADING_SIZE_LIMIT,
+)
 from .data_loader_config import DataLoaderConfig
 from ..utils.logger import get_logger
+from ..utils.number import is_str_a_number
 
 # Silence verbose HTTP logging
 logging.getLogger("httpx").setLevel(logging.WARNING)
@@ -85,62 +92,227 @@ class DataLoader:
         ratio = valid_count / len(dataset)
         return ratio
     
-    def _filter_by_valid_labels(self, dataset):
-        """Filter dataset to keep only rows with valid labels.
+    def _is_label_a_number(self, label) -> bool:
+        """Check if a label is a number (int, float, or numeric string)."""
+        if isinstance(label, (int, float)):
+            return True
+        if isinstance(label, str):
+            return is_str_a_number(label)
+        return False
+    
+    def _normalize_label(self, label):
+        """Normalize label for comparison. Convert to lowercase string so int/str are equivalent.
         
-        Uses 'valid_labels' from config if defined. If not defined, no filtering.
+        Examples: 3 -> "3", "A" -> "a", "Yes" -> "yes"
         """
-        valid_labels = self._get("valid_labels")
-        if dataset is None or valid_labels is None:
+        return str(label).lower()
+    
+    def _label_in_valid_set(self, label, valid_set_normalized) -> bool:
+        """Check if label is in valid_set. Treats int and str as equivalent (3 == "3")."""
+        normalized = self._normalize_label(label)
+        return normalized in valid_set_normalized
+    
+    def _has_choices(self, example, choices_col: str) -> bool:
+        """Check if example has valid choices (not None, not empty string, not empty list)."""
+        if choices_col not in example:
+            return False
+        choices = example.get(choices_col)
+        if choices is None:
+            return False
+        if isinstance(choices, str) and choices.strip() == "":
+            return False
+        if isinstance(choices, list) and len(choices) == 0:
+            return False
+        return True
+    
+    def _filter_by_question_type(self, dataset):
+        """Filter dataset based on question_type.
+        
+        Question types:
+        - categorical_close_ended: Keep labels matching map keys only.
+          If no map defined, keep all rows.
+        - constrained: Priority: choices_column > map_from_labels_to_options keys.
+          If choices_column defined: keep rows with choices OR numeric label.
+          If no choices_column: keep rows matching map keys OR numeric label.
+          Numeric labels are always included.
+        - open_ended: Reverse of constrained logic.
+          Exclude rows that constrained would keep.
+        
+        If question_type is not defined, no filtering is applied.
+        """
+        question_type = self._get("question_type")
+        if dataset is None or question_type is None:
+            return dataset
+        
+        label_col = self._get("label_column", self.config.label_column)
+        choices_col = self._get("choices_column")
+        
+        if label_col not in dataset.column_names:
+            return dataset
+        
+        original_len = len(dataset)
+        
+        if question_type == QuestionType.CATEGORICAL_CLOSE_ENDED:
+            # Keep labels matching map keys
+            label_map = self._get("map_from_labels_to_options")
+            if not label_map:  # Empty dict or None means no filtering
+                return dataset
+            
+            # Build flexible set that handles both int and str forms
+            filter_set = set()
+            for key in label_map.keys():
+                filter_set.add(self._normalize_label(key))
+                if isinstance(key, int):
+                    filter_set.add(str(key))
+                elif isinstance(key, str):
+                    try:
+                        filter_set.add(str(int(key)))
+                    except ValueError:
+                        pass
+            
+            def keep_categorical(example):
+                label = example.get(label_col)
+                return self._label_in_valid_set(label, filter_set)
+            
+            filtered = dataset.filter(keep_categorical)
+            
+        elif question_type == QuestionType.CONSTRAINED:
+            # Priority: choices_column > map_from_labels_to_options keys
+            # In all cases, numeric labels are always included
+            if choices_col and choices_col in dataset.column_names:
+                # Has choices_column field - filter by choices OR numeric label
+                def keep_constrained(example):
+                    if self._has_choices(example, choices_col):
+                        return True
+                    return self._is_label_a_number(example.get(label_col))
+                filtered = dataset.filter(keep_constrained)
+            else:
+                # No choices_column - filter by map keys OR numeric label
+                label_map = self._get("map_from_labels_to_options")
+                if not label_map:
+                    # No map defined - keep only numeric labels
+                    def keep_constrained(example):
+                        return self._is_label_a_number(example.get(label_col))
+                    filtered = dataset.filter(keep_constrained)
+                else:
+                    # Build flexible set from map keys
+                    filter_set = set()
+                    for key in label_map.keys():
+                        filter_set.add(self._normalize_label(key))
+                        if isinstance(key, int):
+                            filter_set.add(str(key))
+                        elif isinstance(key, str):
+                            try:
+                                filter_set.add(str(int(key)))
+                            except ValueError:
+                                pass
+                    
+                    def keep_constrained(example):
+                        label = example.get(label_col)
+                        # Map key match OR numeric label
+                        if self._label_in_valid_set(label, filter_set):
+                            return True
+                        return self._is_label_a_number(label)
+                    filtered = dataset.filter(keep_constrained)
+            
+        elif question_type == QuestionType.OPEN_ENDED:
+            # Reverse of CONSTRAINED: exclude rows that CONSTRAINED would keep
+            # Priority: choices_column > map_from_labels_to_options keys
+            if choices_col and choices_col in dataset.column_names:
+                # Has choices_column field - exclude rows with choices OR numeric label
+                def keep_open_ended(example):
+                    if self._has_choices(example, choices_col):
+                        return False
+                    if self._is_label_a_number(example.get(label_col)):
+                        return False
+                    return True
+                filtered = dataset.filter(keep_open_ended)
+            else:
+                # No choices_column - exclude rows matching map keys OR numeric label
+                label_map = self._get("map_from_labels_to_options")
+                if not label_map:
+                    # No map defined - exclude only numeric labels
+                    def keep_open_ended(example):
+                        return not self._is_label_a_number(example.get(label_col))
+                    filtered = dataset.filter(keep_open_ended)
+                else:
+                    # Build flexible set from map keys
+                    filter_set = set()
+                    for key in label_map.keys():
+                        filter_set.add(self._normalize_label(key))
+                        if isinstance(key, int):
+                            filter_set.add(str(key))
+                        elif isinstance(key, str):
+                            try:
+                                filter_set.add(str(int(key)))
+                            except ValueError:
+                                pass
+                    
+                    def keep_open_ended(example):
+                        label = example.get(label_col)
+                        # Exclude if map key match OR numeric label
+                        if self._label_in_valid_set(label, filter_set):
+                            return False
+                        if self._is_label_a_number(label):
+                            return False
+                        return True
+                    filtered = dataset.filter(keep_open_ended)
+            
+        else:
+            logger.warning(f"Unknown question_type: {question_type}, no filtering applied")
+            return dataset
+        
+        if len(filtered) < original_len:
+            logger.info(f"Filtered by question_type={question_type}: {original_len} -> {len(filtered)}")
+        
+        return filtered
+    
+    def _transform_labels(self, dataset):
+        """Transform labels using map_from_labels_to_options.
+        
+        Converts original labels to standardized options (e.g., 0 -> 'A', 1 -> 'B').
+        Checks both int and str forms when matching keys (e.g., key 0 matches label '0').
+        Labels not in the mapping are left unchanged.
+        """
+        if dataset is None:
+            return dataset
+        
+        label_map = self._get("map_from_labels_to_options")
+        if not label_map:  # Empty dict or None means no transformation
             return dataset
         
         label_col = self._get("label_column", self.config.label_column)
         if label_col not in dataset.column_names:
             return dataset
         
-        valid_set = set(valid_labels)
-        original_len = len(dataset)
+        # Build lookup that handles both int and str forms
+        # e.g., {0: 'A', '0': 'A', 1: 'B', '1': 'B'}
+        flexible_map = {}
+        for key, value in label_map.items():
+            flexible_map[key] = value
+            # Also add str version of int keys and int version of str keys
+            if isinstance(key, int):
+                flexible_map[str(key)] = value
+            elif isinstance(key, str):
+                try:
+                    flexible_map[int(key)] = value
+                except ValueError:
+                    pass  # Not a numeric string, skip
         
-        def has_valid_label(example):
+        def transform_row(example):
             label = example.get(label_col)
-            return label in valid_set
+            if label in flexible_map:
+                return {label_col: flexible_map[label]}
+            return {label_col: label}  # Keep original if not in map
         
-        filtered = dataset.filter(has_valid_label)
-        if len(filtered) < original_len:
-            logger.info(f"Filtered by valid_labels ({valid_labels}): {original_len} -> {len(filtered)}")
+        original_labels = set(str(dataset[i][label_col]) for i in range(min(100, len(dataset))))
+        dataset = dataset.map(transform_row)
+        new_labels = set(str(dataset[i][label_col]) for i in range(min(100, len(dataset))))
         
-        return filtered
-    
-    def _filter_by_choices_presence(self, dataset):
-        """Filter dataset to keep only rows where choices_column has a value.
+        if original_labels != new_labels:
+            logger.info(f"Transformed labels: {original_labels} -> {new_labels}")
         
-        Uses 'choices_column' from config. If not defined, no filtering.
-        Excludes rows where choices is: None, empty list, empty string, or "[]".
-        """
-        choices_col = self._get("choices_column")
-        if dataset is None or choices_col is None:
-            return dataset
-        
-        if choices_col not in dataset.column_names:
-            return dataset
-        
-        original_len = len(dataset)
-        
-        def has_choices(example):
-            choices = example.get(choices_col)
-            if choices is None:
-                return False
-            if isinstance(choices, list) and len(choices) == 0:
-                return False
-            if isinstance(choices, str) and (choices == "" or choices == "[]"):
-                return False
-            return True
-        
-        filtered = dataset.filter(has_choices)
-        if len(filtered) < original_len:
-            logger.info(f"Filtered by choices_column presence ({choices_col}): {original_len} -> {len(filtered)}")
-        
-        return filtered
+        return dataset
     
     def _add_data_ids(self, dataset, start_id: int = 0):
         """Add sequential data_id column to dataset. IDs are stored as strings."""
@@ -182,12 +354,6 @@ class DataLoader:
         format_value = self._format_value  # Capture reference for closure
         response_format_str = self._get("response_label_formatting_str", "")
         assembled_text_col = self.config.assembled_text_column  # Capture for closure
-        
-        # Interpolate {valid_labels} if present
-        if response_format_str and "{valid_labels}" in response_format_str:
-            valid_labels = self._get("valid_labels", [])
-            valid_labels_str = ", ".join(str(v) for v in valid_labels)
-            response_format_str = response_format_str.replace("{valid_labels}", valid_labels_str)
         
         def assemble_row(example):
             parts = []
@@ -248,121 +414,200 @@ class DataLoader:
         
         return dataset
     
-    def _load_split(self, split: str):
-        """Load a specific split from HuggingFace."""
-        hf_id = self._info["hf_id"]
-        subject = self._get("subject")
-        subtype = self._get("subtype")
+    def _load_local_split(self, split: str):
+        """Load a specific split from local parquet files.
         
-        if self._get("is_multi_subject", False):
-            # Load all MMMU subjects and concatenate
-            all_datasets = []
-            for subj in MMMU_SUBJECTS:
-                ds = load_dataset(hf_id, subj, split=split)
-                all_datasets.append(ds)
-            dataset = concatenate_datasets(all_datasets)
-        elif subject:
-            dataset = load_dataset(hf_id, subject, split=split)
-        elif subtype:
-            dataset = load_dataset(hf_id, subtype, split=split)
+        Expects parquet files at: local_path / {split}.parquet
+        local_path should be the full path to the dataset directory.
+        """
+        local_path = self._get("local_path")
+        if not local_path:
+            raise ValueError(f"local_path not defined for local dataset {self._canonical_name}")
+        
+        # local_path is the full path to the dataset directory
+        parquet_file = os.path.join(local_path, f"{split}.parquet")
+        
+        if not os.path.exists(parquet_file):
+            raise FileNotFoundError(
+                f"Local dataset file not found: {parquet_file}\n"
+                f"Please run `python -m src.data_loader.special_data_processing` to process the dataset."
+            )
+        
+        # Load from parquet
+        dataset = Dataset.from_parquet(parquet_file)
+        logger.info(f"Loaded local parquet: {parquet_file} ({len(dataset)} rows)")
+        
+        return dataset
+    
+    def _load_split(self, split: str):
+        """Load a specific split from HuggingFace or local files.
+        
+        Applies DATASET_LOADING_SIZE_LIMIT via split slicing to avoid downloading full datasets.
+        """
+        source = self._get("source", "hugging_face")
+        
+        if source == "local":
+            dataset = self._load_local_split(split)
         else:
-            dataset = load_dataset(hf_id, split=split)
+            # HuggingFace loading - use split slicing to limit download size
+            hf_id = self._info["hf_id"]
+            subject = self._get("subject")
+            subtype = self._get("subtype")
+            
+            # Use streaming to avoid downloading entire large datasets
+            if self._get("is_multi_subject", False):
+                # Load all MMMU subjects and concatenate (limit each subject)
+                all_datasets = []
+                per_subject_limit = max(10, DATASET_LOADING_SIZE_LIMIT // len(MMMU_SUBJECTS))
+                for subj in MMMU_SUBJECTS:
+                    ds = load_dataset(hf_id, subj, split=split, streaming=True)
+                    ds = Dataset.from_list(list(ds.take(per_subject_limit)))
+                    all_datasets.append(ds)
+                dataset = concatenate_datasets(all_datasets)
+            elif subject:
+                ds = load_dataset(hf_id, subject, split=split, streaming=True)
+                dataset = Dataset.from_list(list(ds.take(DATASET_LOADING_SIZE_LIMIT)))
+            elif subtype:
+                ds = load_dataset(hf_id, subtype, split=split, streaming=True)
+                dataset = Dataset.from_list(list(ds.take(DATASET_LOADING_SIZE_LIMIT)))
+            else:
+                ds = load_dataset(hf_id, split=split, streaming=True)
+                dataset = Dataset.from_list(list(ds.take(DATASET_LOADING_SIZE_LIMIT)))
+            
+            logger.info(f"Loaded {split} (streaming): {len(dataset)} examples")
         
         # Apply image presence filter if configured
         dataset = self._filter_by_image_presence(dataset)
         return dataset
     
-    def load(self):
-        """Load train and test datasets.
+    def _load_local(self):
+        """Load local dataset - just load train and test parquet files directly."""
+        logger.info(f"Loading {self.config.name} (local: {self._get('local_path')})...")
         
-        Logic:
-        - If train_split == test_split: load that split and split into train/test
-        - If train_split != test_split: load them separately
-        - Check label existence ratio, resplit from train if labels are insufficient
-        - Apply size limits
-        """
-        logger.info(f"Loading {self.config.name} (ID: {self._info['hf_id']}, subject: {self._get('subject')})...")
+        self.train_dataset = self._load_local_split("train")
+        self.test_dataset = self._load_local_split("test")
         
-        try:
-            train_split = self._get("train_split", "train")
-            test_split = self._get("test_split", "test")
-            seed = self.config.seed
-            test_ratio = self.config.test_dataset_ratio
-            label_ratio_limit = self.config.label_existent_ratio_limit
+        logger.info(f"Loaded train: {len(self.train_dataset)} examples")
+        logger.info(f"Loaded test: {len(self.test_dataset)} examples")
+        
+        # Add sequential data IDs
+        self.train_dataset, next_id = self._add_data_ids(self.train_dataset, start_id=0)
+        self.test_dataset, _ = self._add_data_ids(self.test_dataset, start_id=next_id)
+        logger.info(f"Added {self.config.data_id_column} column")
+        
+        # Assemble text from specified columns
+        text_cols = self._get("text_columns", [])
+        if text_cols:
+            self.train_dataset = self._assemble_text(self.train_dataset)
+            self.test_dataset = self._assemble_text(self.test_dataset)
+            logger.info(f"Assembled {self.config.assembled_text_column} from columns: {text_cols}")
+        
+        # Standardize label column name
+        self.train_dataset = self._standardize_label_column(self.train_dataset)
+        self.test_dataset = self._standardize_label_column(self.test_dataset)
+        
+        # Transform labels using map_from_labels_to_options
+        self.train_dataset = self._transform_labels(self.train_dataset)
+        self.test_dataset = self._transform_labels(self.test_dataset)
+    
+    def _load_huggingface(self):
+        """Load HuggingFace dataset with filtering and processing."""
+        logger.info(f"Loading {self.config.name} (HF: {self._info['hf_id']}, subject: {self._get('subject')})...")
+        
+        train_split = self._get("train_split", "train")
+        test_split = self._get("test_split", "test")
+        seed = self.config.seed
+        test_ratio = self.config.test_dataset_ratio
+        label_ratio_limit = self.config.label_existent_ratio_limit
+        
+        if train_split == test_split:
+            # Same split -> load once, filter by question_type, then split into train/test
+            dataset = self._load_split(train_split)
+            logger.info(f"Loaded {train_split}: {len(dataset)} examples")
             
-            if train_split == test_split:
-                # Same split -> load once and split into train/test
-                dataset = self._load_split(train_split)
-                logger.info(f"Loaded {train_split}: {len(dataset)} examples")
-                
-                split_result = dataset.train_test_split(test_size=test_ratio, seed=seed)
+            # Filter BEFORE split to ensure fair distribution of filtered examples
+            dataset = self._filter_by_question_type(dataset)
+            if len(dataset) == 0:
+                raise ValueError(f"No examples remain after filtering by question_type for {self.config.name}")
+            
+            split_result = dataset.train_test_split(test_size=test_ratio, seed=seed)
+            self.train_dataset = split_result["train"]
+            self.test_dataset = split_result["test"]
+            logger.info(f"Split into train ({len(self.train_dataset)}) and test ({len(self.test_dataset)})")
+        else:
+            # Different splits -> load separately
+            self.train_dataset = self._load_split(train_split)
+            logger.info(f"Loaded train ({train_split}): {len(self.train_dataset)} examples")
+            
+            self.test_dataset = self._load_split(test_split)
+            logger.info(f"Loaded test ({test_split}): {len(self.test_dataset)} examples")
+            
+            # Filter after loading for separate splits
+            self.train_dataset = self._filter_by_question_type(self.train_dataset)
+            self.test_dataset = self._filter_by_question_type(self.test_dataset)
+        
+        # Check label existence ratio in test dataset
+        # If labels are missing/insufficient, resplit from train only (discard unlabeled test)
+        if self.test_dataset is not None and self.train_dataset is not None:
+            label_ratio = self._check_label_existence_ratio(self.test_dataset)
+            logger.info(f"Test label existence ratio: {label_ratio:.2%} (limit: {label_ratio_limit:.0%})")
+            
+            if label_ratio < label_ratio_limit:
+                logger.warning(f"Test labels below threshold ({label_ratio:.2%} < {label_ratio_limit:.0%}), resplitting from train only")
+                # Only use train data for resplit (discard unlabeled test data)
+                split_result = self.train_dataset.train_test_split(test_size=test_ratio, seed=seed)
                 self.train_dataset = split_result["train"]
                 self.test_dataset = split_result["test"]
-                logger.info(f"Split into train ({len(self.train_dataset)}) and test ({len(self.test_dataset)})")
+                logger.info(f"Resplit train into train ({len(self.train_dataset)}) and test ({len(self.test_dataset)})")
+        
+        # Apply dataset size limits (after filtering)
+        if self.train_dataset and len(self.train_dataset) > self.config.training_dataset_size_limit:
+            self.train_dataset = self.train_dataset.shuffle(seed=seed).select(range(self.config.training_dataset_size_limit))
+            logger.info(f"Limited train to {self.config.training_dataset_size_limit} examples")
+        if self.test_dataset and len(self.test_dataset) > self.config.test_dataset_size_limit:
+            self.test_dataset = self.test_dataset.shuffle(seed=seed).select(range(self.config.test_dataset_size_limit))
+            logger.info(f"Limited test to {self.config.test_dataset_size_limit} examples")
+        
+        # Add sequential data IDs to both train and test (train: 0 to N-1, test: N to N+M-1)
+        self.train_dataset, next_id = self._add_data_ids(self.train_dataset, start_id=0)
+        self.test_dataset, _ = self._add_data_ids(self.test_dataset, start_id=next_id)
+        logger.info(f"Added {self.config.data_id_column} column (train: 0-{next_id-1}, test: {next_id}-{next_id + len(self.test_dataset) - 1})")
+        
+        # Assemble text from specified columns (with response format instruction if defined)
+        text_cols = self._get("text_columns", [])
+        if text_cols:
+            self.train_dataset = self._assemble_text(self.train_dataset)
+            self.test_dataset = self._assemble_text(self.test_dataset)
+            response_fmt = self._get("response_label_formatting_str")
+            if response_fmt:
+                logger.info(f"Assembled {self.config.assembled_text_column} from columns: {text_cols} (+ response format instruction)")
             else:
-                # Different splits -> load separately
-                self.train_dataset = self._load_split(train_split)
-                logger.info(f"Loaded train ({train_split}): {len(self.train_dataset)} examples")
-                
-                self.test_dataset = self._load_split(test_split)
-                logger.info(f"Loaded test ({test_split}): {len(self.test_dataset)} examples")
-            
-            # Check label existence ratio in test dataset
-            # If labels are missing/insufficient, resplit from train only (discard unlabeled test)
-            if self.test_dataset is not None and self.train_dataset is not None:
-                label_ratio = self._check_label_existence_ratio(self.test_dataset)
-                logger.info(f"Test label existence ratio: {label_ratio:.2%} (limit: {label_ratio_limit:.0%})")
-                
-                if label_ratio < label_ratio_limit:
-                    logger.warning(f"Test labels below threshold ({label_ratio:.2%} < {label_ratio_limit:.0%}), resplitting from train only")
-                    # Only use train data for resplit (discard unlabeled test data)
-                    split_result = self.train_dataset.train_test_split(test_size=test_ratio, seed=seed)
-                    self.train_dataset = split_result["train"]
-                    self.test_dataset = split_result["test"]
-                    logger.info(f"Resplit train into train ({len(self.train_dataset)}) and test ({len(self.test_dataset)})")
-            
-            # Filter by valid_labels before size limiting (if defined)
-            self.train_dataset = self._filter_by_valid_labels(self.train_dataset)
-            self.test_dataset = self._filter_by_valid_labels(self.test_dataset)
-            
-            # Filter by choices_column presence before size limiting (if defined)
-            self.train_dataset = self._filter_by_choices_presence(self.train_dataset)
-            self.test_dataset = self._filter_by_choices_presence(self.test_dataset)
-            
-            # Apply dataset size limits (after filtering)
-            if self.train_dataset and len(self.train_dataset) > self.config.training_dataset_size_limit:
-                self.train_dataset = self.train_dataset.shuffle(seed=seed).select(range(self.config.training_dataset_size_limit))
-                logger.info(f"Limited train to {self.config.training_dataset_size_limit} examples")
-            if self.test_dataset and len(self.test_dataset) > self.config.test_dataset_size_limit:
-                self.test_dataset = self.test_dataset.shuffle(seed=seed).select(range(self.config.test_dataset_size_limit))
-                logger.info(f"Limited test to {self.config.test_dataset_size_limit} examples")
-            
-            # Add sequential data IDs to both train and test (train: 0 to N-1, test: N to N+M-1)
-            self.train_dataset, next_id = self._add_data_ids(self.train_dataset, start_id=0)
-            self.test_dataset, _ = self._add_data_ids(self.test_dataset, start_id=next_id)
-            logger.info(f"Added {self.config.data_id_column} column (train: 0-{next_id-1}, test: {next_id}-{next_id + len(self.test_dataset) - 1})")
-            
-            # Assemble text from specified columns (with response format instruction if defined)
-            text_cols = self._get("text_columns", [])
-            if text_cols:
-                self.train_dataset = self._assemble_text(self.train_dataset)
-                self.test_dataset = self._assemble_text(self.test_dataset)
-                response_fmt = self._get("response_label_formatting_str")
-                if response_fmt:
-                    logger.info(f"Assembled {self.config.assembled_text_column} from columns: {text_cols} (+ response format instruction)")
-                else:
-                    logger.info(f"Assembled {self.config.assembled_text_column} from columns: {text_cols}")
-            
-            # Assemble images from image_columns into a list
-            img_cols = self._get("image_columns", ["image"])
-            if img_cols:
-                self.train_dataset = self._assemble_images(self.train_dataset)
-                self.test_dataset = self._assemble_images(self.test_dataset)
-                logger.info(f"Assembled {self.config.images_column} from columns: {img_cols}")
-            
-            # Standardize label column name
-            self.train_dataset = self._standardize_label_column(self.train_dataset)
-            self.test_dataset = self._standardize_label_column(self.test_dataset)
+                logger.info(f"Assembled {self.config.assembled_text_column} from columns: {text_cols}")
+        
+        # Assemble images from image_columns into a list
+        img_cols = self._get("image_columns", ["image"])
+        if img_cols:
+            self.train_dataset = self._assemble_images(self.train_dataset)
+            self.test_dataset = self._assemble_images(self.test_dataset)
+            logger.info(f"Assembled {self.config.images_column} from columns: {img_cols}")
+        
+        # Standardize label column name
+        self.train_dataset = self._standardize_label_column(self.train_dataset)
+        self.test_dataset = self._standardize_label_column(self.test_dataset)
+        
+        # Transform labels using map_from_labels_to_options
+        self.train_dataset = self._transform_labels(self.train_dataset)
+        self.test_dataset = self._transform_labels(self.test_dataset)
+    
+    def load(self):
+        """Load train and test datasets."""
+        source = self._get("source", "hugging_face")
+        
+        try:
+            if source == "local":
+                self._load_local()
+            else:
+                self._load_huggingface()
             
         except Exception as e:
             logger.error(f"Failed to load {self.config.name}: {e}")
@@ -379,11 +624,16 @@ class DataLoader:
             raise ValueError(f"No dataset loaded for {self.config.name}")
         
         num_examples = self.config.num_inspect_examples
+        source = self._get("source", "hugging_face")
         
         return {
             "name": self.config.name,
-            "hf_id": self._info["hf_id"],
+            "source": source,
+            "hf_id": self._get("hf_id"),  # None for local datasets
+            "local_path": self._get("local_path"),  # None for HF datasets
             "subject": self._get("subject"),
+            "question_type": self._get("question_type"),
+            "label_column": self._get("label_column"),
             "train_size": len(self.train_dataset) if self.train_dataset else 0,
             "test_size": len(self.test_dataset) if self.test_dataset else 0,
             "columns": list(ds.column_names),
@@ -399,8 +649,16 @@ class DataLoader:
         print("\n" + "=" * 60)
         print(f"DATASET: {info['name']}")
         print("=" * 60)
-        print(f"HF ID: {info['hf_id']}")
-        print(f"Subject: {info['subject']}")
+        if info['source'] == "local":
+            print(f"Source: local")
+            print(f"Local Path: {info['local_path']}")
+        else:
+            print(f"Source: HuggingFace")
+            print(f"HF ID: {info['hf_id']}")
+            if info['subject']:
+                print(f"Subject: {info['subject']}")
+        print(f"Question Type: {info['question_type']}")
+        print(f"Label Column: {info['label_column']}")
         print(f"Train Size: {info['train_size']}")
         print(f"Test Size: {info['test_size']}")
         print(f"\nColumns ({len(info['columns'])}):")
@@ -411,7 +669,11 @@ class DataLoader:
         for i, sample in enumerate(info['samples']):
             print(f"\n--- Example {i+1} ---")
             for key, value in sample.items():
-                print(f"  {key}: {value}")
+                # Truncate long values
+                val_str = str(value)
+                if len(val_str) > 200:
+                    val_str = val_str[:200] + "..."
+                print(f"  {key}: {val_str}")
         print("\n")
 
 

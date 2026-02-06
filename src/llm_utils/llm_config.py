@@ -6,7 +6,7 @@ from src.llm_utils.llm_model import LLMModel
 @dataclass
 class LLMConfig:
     """Configuration for LLM requests."""
-    model: LLMModel = LLMModel.GPT_5_NANO
+    model: LLMModel = LLMModel.GPT_4O_MINI
     max_tokens: int = 16384
     temperature: float = 0.0  # Deterministic output for reproducibility
     top_p: float = 1.0
@@ -17,6 +17,12 @@ class LLMConfig:
     seed: Optional[int] = 42
     n_completions: int = 1
     stream: bool = False
+    
+    # vLLM-specific config (for cluster/local GPU inference)
+    max_model_len: Optional[int] = 1024 * 12  # Max sequence length, None = model default
+    gpu_memory_utilization: float = 0.9  # Fraction of GPU memory to use
+    quantization: Optional[str] = None  # e.g., "awq", "gptq", "fp8", None = no quantization
+    dtype: Optional[str] = None  # e.g., "half", "float16", "bfloat16", None = auto
     
     @classmethod
     def from_dict(cls, data: dict[str, Any]) -> "LLMConfig":

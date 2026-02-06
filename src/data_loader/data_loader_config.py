@@ -8,7 +8,7 @@ class DataLoaderConfig:
     name: str
     training_dataset_size_limit: int = 200
     test_dataset_size_limit: int = 200
-    num_inspect_examples: int = 3
+    num_inspect_examples: int = 1
 
     sample_size: Optional[int] = None  # None = load all
     seed: int = 42

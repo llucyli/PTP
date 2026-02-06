@@ -7,7 +7,7 @@ from .llm_model import LLMModel, Provider
 from .base_llm_service import BaseLLMService
 
 # Import concrete service implementations
-from .llm_services import OpenAIService, ClaudeService, GoogleService, LocalLMService
+from .llm_services import OpenAIService, ClaudeService, GoogleService, LocalLMService, NURCClusterService
 
 
 class LLMServiceFactory:
@@ -18,7 +18,8 @@ class LLMServiceFactory:
         Provider.OPENAI: OpenAIService,
         Provider.ANTHROPIC: ClaudeService,
         Provider.GOOGLE: GoogleService,
-        Provider.TRANSFORMERS: LocalLMService
+        Provider.LOCAL: LocalLMService,
+        Provider.NU_CLUSTER: NURCClusterService,
     }
     
     

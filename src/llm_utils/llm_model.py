@@ -9,7 +9,8 @@ class Provider(str, Enum):
     OPENAI = "openai"
     ANTHROPIC = "anthropic"
     GOOGLE = "google"
-    TRANSFORMERS = "transformers"
+    LOCAL = "local"
+    NU_CLUSTER = "nu_cluster"
 
 
 class LLMModel(Enum):
@@ -57,19 +58,23 @@ class LLMModel(Enum):
     GEMINI_3_FLASH_PREVIEW = ("gemini-3-flash-preview", Provider.GOOGLE)
     GEMINI_3_PRO_PREVIEW = ("gemini-3-pro-preview", Provider.GOOGLE)
     
-    LLAMA3 = ("llama3", Provider.TRANSFORMERS)
-    LLAMA3_1 = ("llama3.1", Provider.TRANSFORMERS)
-    MISTRAL = ("mistral", Provider.TRANSFORMERS)
+    LLAMA3 = ("llama3", Provider.LOCAL)
+    LLAMA3_1 = ("llama3.1", Provider.LOCAL)
     
     # Transformers models (local HuggingFace)
     # Llama 3 series (8B)
-    LLAMA3_8B = ("meta-llama/Meta-Llama-3-8B-Instruct", Provider.TRANSFORMERS)
-    LLAMA3_2_1B = ("meta-llama/Llama-3.2-1B-Instruct", Provider.TRANSFORMERS)  # ~2GB, very fast
-    LLAMA3_2_3B = ("meta-llama/Llama-3.2-3B-Instruct", Provider.TRANSFORMERS)  # ~6GB, balanced
+    LLAMA3_8B = ("meta-llama/Meta-Llama-3-8B-Instruct", Provider.LOCAL)
+    LLAMA3_2_1B = ("meta-llama/Llama-3.2-1B-Instruct", Provider.LOCAL)  # ~2GB, very fast
+    LLAMA3_2_3B = ("meta-llama/Llama-3.2-3B-Instruct", Provider.LOCAL)  # ~6GB, balanced
     
     # Other models
-    MISTRAL_7B = ("mistralai/Mistral-7B-Instruct-v0.2", Provider.TRANSFORMERS)
-    PHI_3_MINI = ("microsoft/Phi-3-mini-4k-instruct", Provider.TRANSFORMERS)  # ~7GB, good quality
+    MISTRAL_7B = ("mistralai/Mistral-7B-Instruct-v0.2", Provider.LOCAL)
+    PHI_3_MINI = ("microsoft/Phi-3-mini-4k-instruct", Provider.LOCAL)  # ~7GB, good quality
+    
+    # NU Cluster models (via vLLM)
+    PIXTRAL_12B = ("mistralai/Pixtral-12B-2409", Provider.NU_CLUSTER)  # Vision-language, needs >32GB
+    # LLAVA 7b can run but cannot follow json response format
+    LLAVA_7B = ("llava-hf/llava-1.5-7b-hf", Provider.NU_CLUSTER) 
     
     @property
     def model_id(self) -> str:
