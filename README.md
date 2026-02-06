@@ -6,6 +6,10 @@
 python main.py experiment_config/config.json
 ```
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for recent updates and development progress.
+
 ## Experiment Data
 
 See [experiment_data.md](experiment_data.md) for datasets introduction and experiment results.
