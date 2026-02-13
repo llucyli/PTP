@@ -67,6 +67,7 @@ cluster_files_and_commands/
 literature/
 logs/
 test/
+private_files/
 test.py
 poetry.lock
 TODO.md
