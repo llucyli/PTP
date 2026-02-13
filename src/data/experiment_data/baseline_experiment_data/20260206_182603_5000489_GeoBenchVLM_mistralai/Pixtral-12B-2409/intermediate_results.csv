@@ -1,0 +1,521 @@
+data_id,assembled_text,label,raw_response,answer,explanation
+140,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Mega yacht   B. Garibaldi aircraft carrier   C. Mistral-class amphibious assault ship   D. Civil yacht   E. Midway-class aircraft carrier
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",D,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The image shows a ship with a distinctive design that includes a well-defined flight deck and a structure that suggests it is designed for amphibious assaults. The Mistral-class amphibious assault ship is known for its design and role in transporting troops and vehicles, which aligns with the visual elements seen in the image.""
+}
+```",C,"The image shows a ship with a distinctive design that includes a well-defined flight deck and a structure that suggests it is designed for amphibious assaults. The Mistral-class amphibious assault ship is known for its design and role in transporting troops and vehicles, which aligns with the visual elements seen in the image."
+141,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Arleigh Burke-class destroyer   B. Kongo-class destroyer   C. Sacramento-class support ship   D. Murasame-class destroyer   E. Kitty Hawk-class aircraft carrier
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",D,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The ship visible in the image is a Kongo-class destroyer. This can be inferred from the size, structure, and the specific design features such as the hull and superstructure, which are characteristic of the Kongo-class destroyers.""
+}
+```",B,"The ship visible in the image is a Kongo-class destroyer. This can be inferred from the size, structure, and the specific design features such as the hull and superstructure, which are characteristic of the Kongo-class destroyers."
+142,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Cargo ship   B. Container ship   C. Kitty Hawk-class aircraft carrier   D. INS Vikramaditya aircraft carrier   E. Atago-class destroyer
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",B,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The image shows a container ship, which is characterized by the presence of numerous stacked containers on its deck. Container ships are specifically designed to transport intermodal containers in large quantities.""
+}
+```",B,"The image shows a container ship, which is characterized by the presence of numerous stacked containers on its deck. Container ships are specifically designed to transport intermodal containers in large quantities."
+143,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Medical ship   B. Garibaldi aircraft carrier   C. Juan Carlos I strategic projection ship   D. Mistral-class amphibious assault ship   E. Midway-class aircraft carrier
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",D,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The ship in the image appears to be a large, multi-purpose vessel designed for strategic projection, which aligns with the characteristics of the Juan Carlos I strategic projection ship. This type of ship is typically used for amphibious operations, transporting troops and equipment, and providing logistical support.""
+}
+```",C,"The ship in the image appears to be a large, multi-purpose vessel designed for strategic projection, which aligns with the characteristics of the Juan Carlos I strategic projection ship. This type of ship is typically used for amphibious operations, transporting troops and equipment, and providing logistical support."
+144,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Container ship   B. Atago-class destroyer   C. San Antonio-class transport dock   D. Arleigh Burke-class destroyer   E. Zumwalt-class destroyer
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",E,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The image shows a ship with a distinctive angular design and advanced features, which are characteristic of the Atago-class destroyer. This class of ship is known for its advanced capabilities and modern design, making it a key component of naval operations.""
+}
+```",B,"The image shows a ship with a distinctive angular design and advanced features, which are characteristic of the Atago-class destroyer. This class of ship is known for its advanced capabilities and modern design, making it a key component of naval operations."
+145,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Ticonderoga-class cruiser   B. San Giorgio-class transport dock   C. Maestrale-class frigate   D. Cargo ship   E. Arleigh Burke-class destroyer
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",A,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The ship visible in the image appears to have the characteristics of a frigate, specifically a Maestrale-class frigate. These ships are typically used for various naval roles including anti-submarine warfare, anti-surface warfare, and air defense.""
+}
+```",C,"The ship visible in the image appears to have the characteristics of a frigate, specifically a Maestrale-class frigate. These ships are typically used for various naval roles including anti-submarine warfare, anti-surface warfare, and air defense."
+146,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Mistral-class amphibious assault ship   B. Juan Carlos I strategic projection ship   C. Maestrale-class frigate   D. Hyuga-class helicopter destroyer   E. Type 45 destroyer
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",B,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The image shows a ship with a design that includes a long, straight flight deck and a prominent superstructure towards the stern, which is characteristic of a strategic projection ship. The Juan Carlos I is known for its amphibious capabilities and its role in projecting Spanish naval power, which aligns with the visual elements seen in the image.""
+}
+```",B,"The image shows a ship with a design that includes a long, straight flight deck and a prominent superstructure towards the stern, which is characteristic of a strategic projection ship. The Juan Carlos I is known for its amphibious capabilities and its role in projecting Spanish naval power, which aligns with the visual elements seen in the image."
+147,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Mistral-class amphibious assault ship   B. Juan Carlos I strategic projection ship   C. Izumo-class helicopter destroyer   D. Atago-class destroyer   E. Maestrale-class frigate
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",C,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The image shows a ship with a design that closely resembles the Juan Carlos I strategic projection ship. This type of vessel is designed for amphibious operations and strategic projection, which aligns with the visual elements seen in the image.""
+}
+```",B,"The image shows a ship with a design that closely resembles the Juan Carlos I strategic projection ship. This type of vessel is designed for amphibious operations and strategic projection, which aligns with the visual elements seen in the image."
+148,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Whidbey Island-class dock landing ship   B. Tank ship   C. Sacramento-class support ship   D. San Antonio-class transport dock   E. Charles de Gaulle aircraft carrier
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",A,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The image shows a ship with a well-defined flight deck and an arrangement that suggests it is designed to support aircraft operations. The presence of an aircraft carrier's distinctive features, such as the flight deck and the island structure, indicates that this is likely an aircraft carrier. Among the provided options, the Whidbey Island-class dock landing ship is not an aircraft carrier, nor are the tank ship, Sacramento-class support ship, or San Antonio-class transport dock. The Charles de Gaulle is a known aircraft carrier, which aligns with the visual elements seen in the image.""
+}
+```",A,"The image shows a ship with a well-defined flight deck and an arrangement that suggests it is designed to support aircraft operations. The presence of an aircraft carrier's distinctive features, such as the flight deck and the island structure, indicates that this is likely an aircraft carrier. Among the provided options, the Whidbey Island-class dock landing ship is not an aircraft carrier, nor are the tank ship, Sacramento-class support ship, or San Antonio-class transport dock. The Charles de Gaulle is a known aircraft carrier, which aligns with the visual elements seen in the image."
+149,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Sacramento-class support ship   B. Midway-class aircraft carrier   C. Independence-class combat ship   D. Kidd-class destroyer   E. Freedom-class combat ship
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",E,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The image shows a large ship with a long deck and an aircraft on it, which are characteristic features of an aircraft carrier. The Midway-class aircraft carriers are known for their size and capability to operate multiple aircraft, which aligns with the visual elements seen in the image.""
+}
+```",B,"The image shows a large ship with a long deck and an aircraft on it, which are characteristic features of an aircraft carrier. The Midway-class aircraft carriers are known for their size and capability to operate multiple aircraft, which aligns with the visual elements seen in the image."
+150,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Arleigh Burke-class destroyer   B. Zumwalt-class destroyer   C. Garibaldi aircraft carrier   D. San Antonio-class transport dock   E. Kuznetsov-class aircraft carrier
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",B,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The ship visible in the image is a Zumwalt-class destroyer. This can be identified by its unique angular design and advanced stealth features. The Zumwalt-class destroyers are known for their advanced technology and stealth capabilities, making them distinct from other classes of ships.""
+}
+```",B,"The ship visible in the image is a Zumwalt-class destroyer. This can be identified by its unique angular design and advanced stealth features. The Zumwalt-class destroyers are known for their advanced technology and stealth capabilities, making them distinct from other classes of ships."
+151,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Kitty Hawk-class aircraft carrier   B. Atago-class destroyer   C. Crane ship   D. Midway-class aircraft carrier   E. San Antonio-class transport dock
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",A,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The image shows an aircraft carrier, which is characterized by its large flight deck and the presence of multiple aircraft and other equipment on board. The specific design and layout suggest it could be a Kitty Hawk-class aircraft carrier.""
+}
+```",A,"The image shows an aircraft carrier, which is characterized by its large flight deck and the presence of multiple aircraft and other equipment on board. The specific design and layout suggest it could be a Kitty Hawk-class aircraft carrier."
+152,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. San Antonio-class transport dock   B. Sand carrier   C. Tank ship   D. Zumwalt-class destroyer   E. San Giorgio-class transport dock
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",A,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The ship visible in the image is docked near a port and has a structure that suggests it is designed for transporting troops, vehicles, and equipment. The San Antonio-class transport dock is a type of amphibious transport vessel used by the U.S. Navy, which aligns with the visual characteristics seen in the image.""
+}
+```",A,"The ship visible in the image is docked near a port and has a structure that suggests it is designed for transporting troops, vehicles, and equipment. The San Antonio-class transport dock is a type of amphibious transport vessel used by the U.S. Navy, which aligns with the visual characteristics seen in the image."
+153,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Tank ship   B. Maestrale-class frigate   C. Type 45 destroyer   D. Medical ship   E. Abukuma-class frigate
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",D,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The ship visible in the image is a Maestrale-class frigate. This can be inferred from the design and layout of the vessel, which matches the characteristics of the Maestrale-class frigates used by the Italian Navy. These ships are typically equipped for various roles including anti-submarine warfare, anti-surface warfare, and air defense.""
+}
+```",B,"The ship visible in the image is a Maestrale-class frigate. This can be inferred from the design and layout of the vessel, which matches the characteristics of the Maestrale-class frigates used by the Italian Navy. These ships are typically equipped for various roles including anti-submarine warfare, anti-surface warfare, and air defense."
+154,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Abukuma-class frigate   B. Hyuga-class helicopter destroyer   C. Kidd-class destroyer   D. Medical ship   E. Tank ship
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",E,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The image shows a large naval vessel with a flat deck and multiple helicopter landing pads, which are characteristic features of a helicopter destroyer. The Hyuga-class helicopter destroyer is a type of ship designed for amphibious operations and helicopter support, making it suitable for various military roles including transport, support, and combat operations.""
+}
+```",B,"The image shows a large naval vessel with a flat deck and multiple helicopter landing pads, which are characteristic features of a helicopter destroyer. The Hyuga-class helicopter destroyer is a type of ship designed for amphibious operations and helicopter support, making it suitable for various military roles including transport, support, and combat operations."
+155,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Hyuga-class helicopter destroyer   B. INS Vikramaditya aircraft carrier   C. Arleigh Burke-class destroyer   D. Atago-class destroyer   E. Osumi-class landing ship
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",E,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The image shows a large naval vessel with a flat deck and multiple helicopter landing pads, which are characteristic features of a helicopter destroyer. The Hyuga-class helicopter destroyer is a type of ship designed for amphibious operations and helicopter support, fitting the description visible in the image.""
+}
+```",A,"The image shows a large naval vessel with a flat deck and multiple helicopter landing pads, which are characteristic features of a helicopter destroyer. The Hyuga-class helicopter destroyer is a type of ship designed for amphibious operations and helicopter support, fitting the description visible in the image."
+156,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Murasame-class destroyer   B. INS Vikramaditya aircraft carrier   C. Zumwalt-class destroyer   D. Kongo-class destroyer   E. Asagiri-class destroyer
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",A,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The image shows a large naval vessel with a flight deck, which is characteristic of an aircraft carrier. The INS Vikramaditya is a well-known aircraft carrier, and its size and structure match the vessel depicted in the image.""
+}
+```",B,"The image shows a large naval vessel with a flight deck, which is characteristic of an aircraft carrier. The INS Vikramaditya is a well-known aircraft carrier, and its size and structure match the vessel depicted in the image."
+157,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Independence-class combat ship   B. Civil yacht   C. Mega yacht   D. Sacramento-class support ship   E. Zumwalt-class destroyer
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",C,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The image shows a large, luxurious ship with multiple decks and an elegant design, which is characteristic of a mega yacht. Mega yachts are typically used for personal leisure and luxury travel.""
+}
+```",C,"The image shows a large, luxurious ship with multiple decks and an elegant design, which is characteristic of a mega yacht. Mega yachts are typically used for personal leisure and luxury travel."
+158,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. San Antonio-class transport dock   B. Whidbey Island-class dock landing ship   C. Sacramento-class support ship   D. Murasame-class destroyer   E. Kidd-class destroyer
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",B,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The image shows a dock landing ship, which is characterized by its large size and the presence of a well deck at the stern for amphibious operations. The Whidbey Island-class dock landing ship is known for its capability to transport and land troops and equipment via helicopter, landing craft, and amphibious vehicles. The structure and layout of the ship in the image, including the prominent well deck and the positioning of vehicles and equipment, align with the characteristics of a Whidbey Island-class dock landing ship.""
+}
+```",B,"The image shows a dock landing ship, which is characterized by its large size and the presence of a well deck at the stern for amphibious operations. The Whidbey Island-class dock landing ship is known for its capability to transport and land troops and equipment via helicopter, landing craft, and amphibious vehicles. The structure and layout of the ship in the image, including the prominent well deck and the positioning of vehicles and equipment, align with the characteristics of a Whidbey Island-class dock landing ship."
+159,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Mega yacht   B. Container ship   C. Mistral-class amphibious assault ship   D. Kongo-class destroyer   E. Izumo-class helicopter destroyer
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",E,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The image shows a large naval vessel with a flat deck and markings that indicate it is designed for amphibious assault operations. The presence of helicopter landing pads and the overall structure suggest that it is a Mistral-class amphibious assault ship.""
+}
+```",C,The image shows a large naval vessel with a flat deck and markings that indicate it is designed for amphibious assault operations. The presence of helicopter landing pads and the overall structure suggest that it is a Mistral-class amphibious assault ship.
+160,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Mistral-class amphibious assault ship   B. Nimitz-class aircraft carrier   C. Sand carrier   D. San Antonio-class transport dock   E. Kitty Hawk-class aircraft carrier
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",B,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The image shows a large naval vessel with a long flight deck and multiple aircraft visible on it, which are characteristic features of an aircraft carrier. The Nimitz-class aircraft carriers are known for their size and capability to operate numerous aircraft, making them a prominent part of many navies' fleets.""
+}
+```",B,"The image shows a large naval vessel with a long flight deck and multiple aircraft visible on it, which are characteristic features of an aircraft carrier. The Nimitz-class aircraft carriers are known for their size and capability to operate numerous aircraft, making them a prominent part of many navies' fleets."
+161,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Charles de Gaulle aircraft carrier   B. Garibaldi aircraft carrier   C. Sacramento-class support ship   D. Kitty Hawk-class aircraft carrier   E. Crane ship
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",C,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The image shows a large ship docked at a pier with a long, flat deck and visible aircraft on the deck, which are indicative of an aircraft carrier. The Charles de Gaulle is a well-known aircraft carrier, and the structure and layout in the image match its characteristics.""
+}
+```",A,"The image shows a large ship docked at a pier with a long, flat deck and visible aircraft on the deck, which are indicative of an aircraft carrier. The Charles de Gaulle is a well-known aircraft carrier, and the structure and layout in the image match its characteristics."
+162,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Asagiri-class destroyer   B. Murasame-class destroyer   C. Kuznetsov-class aircraft carrier   D. San Giorgio-class transport dock   E. Kidd-class destroyer
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",A,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The image shows a large naval vessel with a long flight deck and multiple aircraft visible on the deck, which are indicative of an aircraft carrier. The Kuznetsov-class aircraft carrier is known for its size and the presence of aircraft on its deck, matching the visual elements seen in the image.""
+}
+```",C,"The image shows a large naval vessel with a long flight deck and multiple aircraft visible on the deck, which are indicative of an aircraft carrier. The Kuznetsov-class aircraft carrier is known for its size and the presence of aircraft on its deck, matching the visual elements seen in the image."
+163,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Murasame-class destroyer   B. Ticonderoga-class cruiser   C. Mistral-class amphibious assault ship   D. Arleigh Burke-class destroyer   E. San Antonio-class transport dock
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",B,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The ship visible in the image is a Ticonderoga-class cruiser. This can be inferred from the distinctive features such as the arrangement of the radar and antenna equipment on the deck, which are characteristic of the Ticonderoga-class cruisers. These ships are known for their role in naval operations and are equipped for various missions including air defense and missile defense.""
+}
+```",B,"The ship visible in the image is a Ticonderoga-class cruiser. This can be inferred from the distinctive features such as the arrangement of the radar and antenna equipment on the deck, which are characteristic of the Ticonderoga-class cruisers. These ships are known for their role in naval operations and are equipped for various missions including air defense and missile defense."
+164,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Kuznetsov-class aircraft carrier   B. Kongo-class destroyer   C. INS Virrat aircraft carrier   D. INS Vikramaditya aircraft carrier   E. Cargo ship
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",C,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The image shows a large naval vessel with a long flight deck and aircraft visible on it, which are characteristic features of an aircraft carrier. The Kuznetsov-class aircraft carrier is a type of ship that fits this description.""
+}
+```",A,"The image shows a large naval vessel with a long flight deck and aircraft visible on it, which are characteristic features of an aircraft carrier. The Kuznetsov-class aircraft carrier is a type of ship that fits this description."
+165,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Sacramento-class support ship   B. Medical ship   C. Maestrale-class frigate   D. Kuznetsov-class aircraft carrier   E. Abukuma-class frigate
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",C,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The ship visible in the image is a Maestrale-class frigate. This can be inferred from the design and structure of the vessel, which matches the characteristics of the Maestrale-class frigates used primarily for naval purposes.""
+}
+```",C,"The ship visible in the image is a Maestrale-class frigate. This can be inferred from the design and structure of the vessel, which matches the characteristics of the Maestrale-class frigates used primarily for naval purposes."
+166,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Independence-class combat ship   B. Atago-class destroyer   C. Izumo-class helicopter destroyer   D. San Antonio-class transport dock   E. Ticonderoga-class cruiser
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",A,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The image shows a large naval vessel with a flat deck and multiple helicopter landing pads, which are characteristic features of an Izumo-class helicopter destroyer. This class of ship is designed for various roles including helicopter operations, amphibious assaults, and humanitarian missions.""
+}
+```",C,"The image shows a large naval vessel with a flat deck and multiple helicopter landing pads, which are characteristic features of an Izumo-class helicopter destroyer. This class of ship is designed for various roles including helicopter operations, amphibious assaults, and humanitarian missions."
+167,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Arleigh Burke-class destroyer   B. Kongo-class destroyer   C. Kidd-class destroyer   D. Murasame-class destroyer   E. Abukuma-class frigate
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",D,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The ship visible in the image is a Kongo-class destroyer. This can be inferred from the size, structure, and design features of the vessel, which are characteristic of the Kongo-class destroyers used primarily for naval operations.""
+}
+```",B,"The ship visible in the image is a Kongo-class destroyer. This can be inferred from the size, structure, and design features of the vessel, which are characteristic of the Kongo-class destroyers used primarily for naval operations."
+168,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Asagiri-class destroyer   B. Juan Carlos I strategic projection ship   C. Mistral-class amphibious assault ship   D. San Antonio-class transport dock   E. Kidd-class destroyer
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",C,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The image shows a ship with a flat deck and structures that are indicative of an amphibious assault ship, which is designed to transport and land troops and vehicles. The Mistral-class amphibious assault ship fits this description.""
+}
+```",C,"The image shows a ship with a flat deck and structures that are indicative of an amphibious assault ship, which is designed to transport and land troops and vehicles. The Mistral-class amphibious assault ship fits this description."
+169,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Type 45 destroyer   B. Kidd-class destroyer   C. Abukuma-class frigate   D. Charles de Gaulle aircraft carrier   E. Sacramento-class support ship
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",B,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The image shows a large naval vessel with a distinctive design, including a prominent superstructure and what appears to be an aircraft landing area. These features are characteristic of a Type 45 destroyer, which is known for its role in naval aviation and air defense.""
+}
+```",A,"The image shows a large naval vessel with a distinctive design, including a prominent superstructure and what appears to be an aircraft landing area. These features are characteristic of a Type 45 destroyer, which is known for its role in naval aviation and air defense."
+170,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Atago-class destroyer   B. Arleigh Burke-class destroyer   C. Horizon-class destroyer   D. INS Vikramaditya aircraft carrier   E. Mega yacht
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",C,"```json
+{
+    ""answer"": ""D"",
+    ""explanation"": ""The image shows a large naval vessel with a flight deck, which is characteristic of an aircraft carrier. The INS Vikramaditya is a known aircraft carrier, and its size and structure match the vessel in the image.""
+}
+```",D,"The image shows a large naval vessel with a flight deck, which is characteristic of an aircraft carrier. The INS Vikramaditya is a known aircraft carrier, and its size and structure match the vessel in the image."
+171,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Mistral-class amphibious assault ship   B. Juan Carlos I strategic projection ship   C. Abukuma-class frigate   D. Civil yacht   E. Kuznetsov-class aircraft carrier
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",A,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The image shows a large naval vessel with a flat deck and various markings, including numbers and symbols. The presence of these markings and the design of the ship suggest it is an amphibious assault ship, which is typically used for transporting and landing troops and vehicles. The Mistral-class amphibious assault ship fits this description.""
+}
+```",A,"The image shows a large naval vessel with a flat deck and various markings, including numbers and symbols. The presence of these markings and the design of the ship suggest it is an amphibious assault ship, which is typically used for transporting and landing troops and vehicles. The Mistral-class amphibious assault ship fits this description."
+172,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Juan Carlos I strategic projection ship   B. Arleigh Burke-class destroyer   C. INS Vikramaditya aircraft carrier   D. INS Vikramaditya aircraft carrier   E. Mistral-class amphibious assault ship
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",E,"```json
+{
+    ""answer"": ""E"",
+    ""explanation"": ""The image shows a large naval vessel docked near a port facility. The vessel has a flat deck and appears to be designed for amphibious operations, which is characteristic of an amphibious assault ship. The Mistral-class amphibious assault ship is known for its role in transporting and deploying troops and equipment, as well as providing support for various military operations. Given the structure and design visible in the image, it is most likely a Mistral-class amphibious assault ship.""
+}
+```",E,"The image shows a large naval vessel docked near a port facility. The vessel has a flat deck and appears to be designed for amphibious operations, which is characteristic of an amphibious assault ship. The Mistral-class amphibious assault ship is known for its role in transporting and deploying troops and equipment, as well as providing support for various military operations. Given the structure and design visible in the image, it is most likely a Mistral-class amphibious assault ship."
+173,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Arleigh Burke-class destroyer   B. Hyuga-class helicopter destroyer   C. Asagiri-class destroyer   D. Akizuki-class destroyer   E. Cargo ship
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",D,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The ship visible in the image is a Hyuga-class helicopter destroyer. This type of vessel is designed to operate helicopters and perform various roles including anti-submarine warfare, amphibious operations, and humanitarian missions.""
+}
+```",B,"The ship visible in the image is a Hyuga-class helicopter destroyer. This type of vessel is designed to operate helicopters and perform various roles including anti-submarine warfare, amphibious operations, and humanitarian missions."
+174,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. San Antonio-class transport dock   B. Midway-class aircraft carrier   C. Type 45 destroyer   D. Sand carrier   E. Kitty Hawk-class aircraft carrier
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",E,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The image shows a large naval vessel with a long flight deck and an island superstructure, which are characteristic features of an aircraft carrier. The Midway-class aircraft carriers are known for these attributes, making this the most likely classification for the ship depicted.""
+}
+```",B,"The image shows a large naval vessel with a long flight deck and an island superstructure, which are characteristic features of an aircraft carrier. The Midway-class aircraft carriers are known for these attributes, making this the most likely classification for the ship depicted."
+175,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Hyuga-class helicopter destroyer   B. Atago-class destroyer   C. Ticonderoga-class cruiser   D. Izumo-class helicopter destroyer   E. Kuznetsov-class aircraft carrier
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",A,"```json
+{
+    ""answer"": ""D"",
+    ""explanation"": ""The image shows a large naval vessel with a flat deck and markings indicative of a helicopter landing area, which are characteristic features of a helicopter destroyer. The Izumo-class helicopter destroyer is a type of ship designed for both helicopter operations and amphibious landings, making it suitable for various military roles including disaster relief and humanitarian operations.""
+}
+```",D,"The image shows a large naval vessel with a flat deck and markings indicative of a helicopter landing area, which are characteristic features of a helicopter destroyer. The Izumo-class helicopter destroyer is a type of ship designed for both helicopter operations and amphibious landings, making it suitable for various military roles including disaster relief and humanitarian operations."
+176,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Charles de Gaulle aircraft carrier   B. Kongo-class destroyer   C. Zumwalt-class destroyer   D. Juan Carlos I strategic projection ship   E. INS Vikramaditya aircraft carrier
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",A,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The image shows a large naval vessel with a prominent flight deck and aircraft visible on it, which are characteristic features of an aircraft carrier. The Charles de Gaulle is a well-known aircraft carrier, and its design and structure match the visual elements seen in the image.""
+}
+```",A,"The image shows a large naval vessel with a prominent flight deck and aircraft visible on it, which are characteristic features of an aircraft carrier. The Charles de Gaulle is a well-known aircraft carrier, and its design and structure match the visual elements seen in the image."
+177,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Ticonderoga-class cruiser   B. Independence-class combat ship   C. San Antonio-class transport dock   D. Mistral-class amphibious assault ship   E. Maestrale-class frigate
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",B,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The ship visible in the image is a San Antonio-class transport dock. These ships are designed to transport and land Marines and their equipment, making them crucial for amphibious operations. The presence of a large flight deck and the structure of the ship align with the characteristics of the San Antonio-class transport dock.""
+}
+```",C,"The ship visible in the image is a San Antonio-class transport dock. These ships are designed to transport and land Marines and their equipment, making them crucial for amphibious operations. The presence of a large flight deck and the structure of the ship align with the characteristics of the San Antonio-class transport dock."
+178,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Midway-class aircraft carrier   B. INS Vikramaditya aircraft carrier   C. San Antonio-class transport dock   D. Type 45 destroyer   E. INS Virrat aircraft carrier
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",E,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The ship visible in the image is the INS Vikramaditya aircraft carrier. This can be identified by its size, structure, and the presence of aircraft on its deck, which are characteristic features of an aircraft carrier. The INS Vikramaditya is a specific type of military ship known for its role in naval aviation.""
+}
+```",B,"The ship visible in the image is the INS Vikramaditya aircraft carrier. This can be identified by its size, structure, and the presence of aircraft on its deck, which are characteristic features of an aircraft carrier. The INS Vikramaditya is a specific type of military ship known for its role in naval aviation."
+179,"prompts: A. What type of ship is visible in this image?
+B. Which class or category does the identified vessel belong to?
+C. What is the primary role or purpose of the ship in this image?
+D. Which specific type of military or civilian ship is shown in the scene?
+E. What class of naval or transport vessel is depicted in the given image?
+options: A. Izumo-class helicopter destroyer   B. INS Vikramaditya aircraft carrier   C. Hyuga-class helicopter destroyer   D. Mega yacht   E. Asagiri-class destroyer
+
+Please answer choice index, A means first choice and A, B, C, D, E so on. Also you should provide an explanation for your answer.",C,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The image shows a large naval vessel with a flight deck and markings indicative of a helicopter destroyer. The Izumo-class helicopter destroyer is a type of ship that is designed to operate helicopters and perform various maritime roles, including disaster relief and humanitarian operations. The configuration and size of the ship in the image align with the characteristics of an Izumo-class helicopter destroyer.""
+}
+```",A,"The image shows a large naval vessel with a flight deck and markings indicative of a helicopter destroyer. The Izumo-class helicopter destroyer is a type of ship that is designed to operate helicopters and perform various maritime roles, including disaster relief and humanitarian operations. The configuration and size of the ship in the image align with the characteristics of an Izumo-class helicopter destroyer."

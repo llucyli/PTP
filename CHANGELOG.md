@@ -11,3 +11,7 @@
 7. Did experiments for llava 7b. It cannot follow json response format.
 8. Experiments for pixtral 12b is on-going. 
 9. Starting to add ptp and protegi.
+
+
+## 2/13/2026
+1. All experiment results live in src/data/experiment/data. Part of them have not been processed and reported.

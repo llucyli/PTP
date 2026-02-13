@@ -1,0 +1,321 @@
+data_id,assembled_text,label,raw_response,answer,explanation
+140,"question: What is John's Tel No ?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['215-741-4052'],"```json
+{
+    ""answer"": ""215-741-4052"",
+    ""explanation"": ""The tel no is provided in the contact details of John A. Smith, Ph.D.""
+}
+```",215-741-4052,"The tel no is provided in the contact details of John A. Smith, Ph.D."
+141,"question: Is Esterified estrogen effective in treating Hot flushes vs Placebo?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['yes', 'Yes']","```json
+{
+    ""answer"": ""Yes"",
+    ""explanation"": ""The table indicates that Esterified estrogens are effective in treating hot flushes compared to a placebo.""
+}
+```",Yes,The table indicates that Esterified estrogens are effective in treating hot flushes compared to a placebo.
+142,"question: What is the name of the company?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['itc limited', 'ITC Limited']","```json
+{
+    ""answer"": ""ITC Limited"",
+    ""explanation"": ""The document is titled 'ITC Limited REPORT AND ACCOUNTS 2013', which indicates that the company in question is ITC Limited.""
+}
+```",ITC Limited,"The document is titled 'ITC Limited REPORT AND ACCOUNTS 2013', which indicates that the company in question is ITC Limited."
+143,"question: From which source the data is taken in this document?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['USMM 1/95-6/95, 12-Month Data']","```json
+{
+    ""answer"": ""USMM 1/95-6/95, 12-Month Data"",
+    ""explanation"": ""The data in the document is sourced from 'USMM 1/95-6/95, 12-Month Data', as indicated at the bottom of the page.""
+}
+```","USMM 1/95-6/95, 12-Month Data","The data in the document is sourced from 'USMM 1/95-6/95, 12-Month Data', as indicated at the bottom of the page."
+144,"question: In which city will the Congress be held?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['mexico city', 'Mexico city', 'in mexico city']","```json
+{
+    ""answer"": ""Mexico City"",
+    ""explanation"": ""The text specifies that the Congress will take place in the CONGRESS UNIT of the CENTRO MEDICO NACIONAL in Mexico City.""
+}
+```",Mexico City,The text specifies that the Congress will take place in the CONGRESS UNIT of the CENTRO MEDICO NACIONAL in Mexico City.
+145,"question: What percentage of smokers feel the need to find more excitement and sensation in life?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['70%', '70']","```json
+{
+    ""answer"": ""70%"",
+    ""explanation"": ""According to the data from the Yankelovich MONITOR 1990, 70% of smokers feel the need to find more excitement and sensation in life.""
+}
+```",70%,"According to the data from the Yankelovich MONITOR 1990, 70% of smokers feel the need to find more excitement and sensation in life."
+146,"question: What is the priority of the first project?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['1.0', '1']","```json
+{
+  ""answer"": ""1.0"",
+  ""explanation"": ""The priority of the first project, 'Replace Flex Tester', is 1.0. This can be determined by looking at the 'PRIORITY' column in the table under the project 'Replace Flex Tester'.""
+}
+```",1.0,"The priority of the first project, 'Replace Flex Tester', is 1.0. This can be determined by looking at the 'PRIORITY' column in the table under the project 'Replace Flex Tester'."
+147,"question: What is the service provided by 'Container Services' for the frozen shipments from west coast to Hawaii ?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['ltl service', 'LTL Service', 'LTL']","```json
+{
+    ""answer"": ""LTL service"",
+    ""explanation"": ""According to the context, 'Container Services' provides LTL (Less Than Truckload) service for frozen shipments from the west coast to Hawaii.""
+}
+```",LTL service,"According to the context, 'Container Services' provides LTL (Less Than Truckload) service for frozen shipments from the west coast to Hawaii."
+148,"question: Who was the chief of the scientific evaluation section?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['Dr. Joseph C. Hwang'],"```json
+{
+    ""answer"": ""Dr. Harley"",
+    ""explanation"": ""Dr. Harley is identified as the chief of the scientific evaluation section in the context provided.""
+}
+```",Dr. Harley,Dr. Harley is identified as the chief of the scientific evaluation section in the context provided.
+149,"question: What is the title in the last rectangle ?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['available', 'Available']","```json
+{
+    ""answer"": ""Available"",
+    ""explanation"": ""The last rectangle contains a job listing with the title 'Available', indicating that a refrigerated warehouse executive is seeking employment.""
+}
+```",Available,"The last rectangle contains a job listing with the title 'Available', indicating that a refrigerated warehouse executive is seeking employment."
+150,"question: What is the issue date?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['february 7, 1994', 'February 7, 1994']","```json
+{
+    ""answer"": ""February 7, 1994"",
+    ""explanation"": ""The issue date is clearly stated at the top of the document under the 'ISSUE DATE' section.""
+}
+```","February 7, 1994",The issue date is clearly stated at the top of the document under the 'ISSUE DATE' section.
+151,"question: What is the name of foundation?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['The Robert A. Welch Foundation'],"```json
+{
+    ""answer"": ""THE ROBERT A. WELCH FOUNDATION"",
+    ""explanation"": ""The name of the foundation is clearly stated at the top of the document as 'THE ROBERT A. WELCH FOUNDATION'.""
+}
+```",THE ROBERT A. WELCH FOUNDATION,The name of the foundation is clearly stated at the top of the document as 'THE ROBERT A. WELCH FOUNDATION'.
+152,"question: Where is the meeting of the steering committee planned at ?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['Holiday Inn Downtown , Jefferson City , Missouri', 'Holiday Inn Downtown, Jefferson City, Missouri', 'Holiday Inn Downtown']","```json
+{
+    ""answer"": ""Holiday Inn Downtown, Jefferson City, Missouri"",
+    ""explanation"": ""The meeting of the steering committee is planned at the Holiday Inn Downtown, Jefferson City, Missouri.""
+}
+```","Holiday Inn Downtown, Jefferson City, Missouri","The meeting of the steering committee is planned at the Holiday Inn Downtown, Jefferson City, Missouri."
+153,"question: What is the No. of Public Assistance Recipients in Johnson County?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['690'],"```json
+{
+    ""answer"": ""690"",
+    ""explanation"": ""The number of Public Assistance Recipients in Johnson County is explicitly listed as 690 in the provided table.""
+}
+```",690,The number of Public Assistance Recipients in Johnson County is explicitly listed as 690 in the provided table.
+154,"question: What is the date of the congress ?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['september 3 to 9, 1972', 'September 3 to 9, 1972.', 'from September 3 to 9, 1972', 'September 3 to 9, 1972']","```json
+{
+    ""answer"": ""September 3 to 9, 1972"",
+    ""explanation"": ""The date of the congress is explicitly stated in the text as 'from September 3 to 9, 1972'.""
+}
+```","September 3 to 9, 1972","The date of the congress is explicitly stated in the text as 'from September 3 to 9, 1972'."
+155,"question: What was the final wt. of subject S.D. ?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['37.0'],"```json
+{
+    ""answer"": ""37.0"",
+    ""explanation"": ""The final weight of subject S.D. is listed in the table under the 'Final Wt.' column as 37.0 lb.""
+}
+```",37.0,The final weight of subject S.D. is listed in the table under the 'Final Wt.' column as 37.0 lb.
+156,"question: When did the sea bird wreck occur ?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['autumn 1969', 'Autumn 1969', '1969']","```json
+{
+    ""answer"": ""Autumn 1969"",
+    ""explanation"": ""The text on the cover specifies that the sea bird wreck occurred in Autumn 1969.""
+}
+```",Autumn 1969,The text on the cover specifies that the sea bird wreck occurred in Autumn 1969.
+157,"question: What is the name of the company?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['ITC Limited'],"```json
+{
+    ""answer"": ""ITC Limited"",
+    ""explanation"": ""The name of the company is ITC Limited, as indicated in the top right corner of the image.""
+}
+```",ITC Limited,"The name of the company is ITC Limited, as indicated in the top right corner of the image."
+158,"question: Who is the new manager for  Edinburg Ice and Cold Storage ?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['esequiel granado', 'Esequiel Granado']","```json
+{
+    ""answer"": ""ESEQUIEL GRANADO"",
+    ""explanation"": ""ESEQUIEL GRANADO has succeeded WILLIAM R. SEWELL as Manager of Edinburg Ice and Cold Storage, Edinburg, Texas.""
+}
+```",ESEQUIEL GRANADO,"ESEQUIEL GRANADO has succeeded WILLIAM R. SEWELL as Manager of Edinburg Ice and Cold Storage, Edinburg, Texas."
+159,"question: What is the population in the 'Newton' county ?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['33,600']","```json
+{
+    ""answer"": ""33,600"",
+    ""explanation"": ""The population of Newton county is directly listed in the table under the column labeled 'Population'.""
+}
+```","33,600",The population of Newton county is directly listed in the table under the column labeled 'Population'.
+160,"question: Where is the university located ?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['san diego', 'San Diego']","```json
+{
+    ""answer"": ""San Diego"",
+    ""explanation"": ""The university's location is mentioned at the top of the document as 'UNIVERSITY OF CALIFORNIA, SAN DIEGO'.""
+}
+```",San Diego,"The university's location is mentioned at the top of the document as 'UNIVERSITY OF CALIFORNIA, SAN DIEGO'."
+161,"question: Which brand does Tangles belong to?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['bingo', 'Bingo!']","```json
+{
+    ""answer"": ""Bingo!"",
+    ""explanation"": ""The image shows various Bingo! snack products, including Tangles, indicating that Tangles belongs to the Bingo! brand.""
+}
+```",Bingo!,"The image shows various Bingo! snack products, including Tangles, indicating that Tangles belongs to the Bingo! brand."
+162,"question: What is the page no mentioned in this document?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['29'],"```json
+{
+    ""answer"": ""29"",
+    ""explanation"": ""The page number is mentioned at the bottom right corner of the document as '29'.""
+}
+```",29,The page number is mentioned at the bottom right corner of the document as '29'.
+163,"question: What is the no. of Ordinary shares held by N. Anand?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['14,000']","```json
+{
+    ""answer"": ""14,900"",
+    ""explanation"": ""The number of ordinary shares held by N. Anand is explicitly listed in the table under the column 'No. of Ordinary shares held (as on 31st March, 2013)' as 14,900.""
+}
+```","14,900","The number of ordinary shares held by N. Anand is explicitly listed in the table under the column 'No. of Ordinary shares held (as on 31st March, 2013)' as 14,900."
+164,"question: What is the % of raw material imported in the previous year?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['82.85', '82.85%', '(82.85%)']","```json
+{
+  ""answer"": ""82.85%"",
+  ""explanation"": ""The percentage of raw materials imported in the previous year is explicitly stated as 82.85% in the provided context.""
+}
+```",82.85%,The percentage of raw materials imported in the previous year is explicitly stated as 82.85% in the provided context.
+165,"question: How much is the total income ?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['8,899,947']","```json
+{
+    ""answer"": ""$8,899,947"",
+    ""explanation"": ""The total income is calculated by adding the income from trusts ($7,265,516) and investments ($1,634,431).""
+}
+```","$8,899,947","The total income is calculated by adding the income from trusts ($7,265,516) and investments ($1,634,431)."
+166,"question: What is the Date Assigned as per the document?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['January 18, 2005']","```json
+{
+    ""answer"": ""January 18, 2005"",
+    ""explanation"": ""The Date Assigned is clearly mentioned at the beginning of the document.""
+}
+```","January 18, 2005",The Date Assigned is clearly mentioned at the beginning of the document.
+167,"question: Which range of products includes 'fine fragrances'?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['essenza di wills', 'Essenza Di Wills']","```json
+{
+    ""answer"": ""Essenza Di Wills"",
+    ""explanation"": ""The context mentions that 'Essenza Di Wills personalises in-ate style with its exclusive range of fine fragrances and personal care products.' Therefore, the range of products that includes 'fine fragrances' is Essenza Di Wills.""
+}
+```",Essenza Di Wills,"The context mentions that 'Essenza Di Wills personalises in-ate style with its exclusive range of fine fragrances and personal care products.' Therefore, the range of products that includes 'fine fragrances' is Essenza Di Wills."
+168,"question: Which brand's gold tipped version is proposed under ""Brand Extensions""?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['KOOLS'],"```json
+{
+    ""answer"": ""KOOLS"",
+    ""explanation"": ""The document lists 'Gold tipped KOOLS' under the 'Brand Extensions' section.""
+}
+```",KOOLS,The document lists 'Gold tipped KOOLS' under the 'Brand Extensions' section.
+169,"question: Which branch of Scissors has been launched on Kerala and Tamil Nadu?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['Scissors Menthol Fresh', 'Menthol Fresh']","```json
+{
+    ""answer"": ""Menthol Fresh"",
+    ""explanation"": ""The context mentions that 'Scissors Menthol Fresh has been launched in Kerala and Tamil Nadu.'""
+}
+```",Menthol Fresh,The context mentions that 'Scissors Menthol Fresh has been launched in Kerala and Tamil Nadu.'
+170,"question: What date is written on this document?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['4-30-92'],"```json
+{
+    ""answer"": ""4/30/92"",
+    ""explanation"": ""The date '4/30/92' is written at the top of the document.""
+}
+```",4/30/92,The date '4/30/92' is written at the top of the document.
+171,"question: What is the percentage of single brand users in the franchise?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['78.2%', '78.2']","```json
+{
+    ""answer"": ""78.2%"",
+    ""explanation"": ""The percentage of single brand users in the franchise is explicitly stated as 78.2% in the provided context.""
+}
+```",78.2%,The percentage of single brand users in the franchise is explicitly stated as 78.2% in the provided context.
+172,"question: Short version of which brand is proposed?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['CAPRI'],"```json
+{
+    ""answer"": ""CAPRI"",
+    ""explanation"": ""The document mentions a 'Shorter version of CAPRI' under the Brand Extensions section.""
+}
+```",CAPRI,The document mentions a 'Shorter version of CAPRI' under the Brand Extensions section.
+173,"question: What are the 2 lifestyle & apparel brands of ITC?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['Wills Lifestyle and John Players'],"```json
+{
+    ""answer"": ""Wills Lifestyle and John Players"",
+    ""explanation"": ""ITC has brands like Wills Lifestyle and John Players in the Lifestyle Apparel business.""
+}
+```",Wills Lifestyle and John Players,ITC has brands like Wills Lifestyle and John Players in the Lifestyle Apparel business.
+174,"question: According to budget request summary what is total amount of other expenses??
+
+Please respond with a compact answer and a detailed explanation for your answer.","['$975.00', '975.00']","```json
+{
+    ""answer"": ""$975.00"",
+    ""explanation"": ""The total amount of other expenses is clearly listed as $975.00 in the budget request summary.""
+}
+```",$975.00,The total amount of other expenses is clearly listed as $975.00 in the budget request summary.
+175,"question: What was the diet fed to the #1 group ?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['BASAL DIET', 'basal diet']","```json
+{
+    ""answer"": ""basal diet"",
+    ""explanation"": ""The #1 group was initially fed the basal diet for four weeks and then continued on the basal diet.""
+}
+```",basal diet,The #1 group was initially fed the basal diet for four weeks and then continued on the basal diet.
+176,"question: What is the name of the company?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['cigfil limited', 'CIGFIL LIMITED']","```json
+{
+    ""answer"": ""CIGFIL LIMITED"",
+    ""explanation"": ""The name of the company is clearly stated at the top of the document as 'CIGFIL LIMITED, CHENNAI'.""
+}
+```",CIGFIL LIMITED,"The name of the company is clearly stated at the top of the document as 'CIGFIL LIMITED, CHENNAI'."
+177,"question: What is the tiime mentioned in the document?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['10:00 - 11:30 AM', '10:00 -  11:30 AM']","```json
+{
+    ""answer"": ""June 13, 2001"",
+    ""explanation"": ""The document is dated June 13, 2001, which is mentioned at the top of the page.""
+}
+```","June 13, 2001","The document is dated June 13, 2001, which is mentioned at the top of the page."
+178,"question: What is the % value of indigenous raw material in the previous year?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['17.15', '17.15%', '(17.15%)']","```json
+{
+  ""answer"": ""(17.15%)"",
+  ""explanation"": ""The percentage value of indigenous raw material in the previous year is explicitly mentioned as (17.15%).""
+}
+```",(17.15%),The percentage value of indigenous raw material in the previous year is explicitly mentioned as (17.15%).
+179,"question: What is the population in the county 'Scott' ?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['34,400']","```json
+{
+    ""answer"": ""34,400"",
+    ""explanation"": ""The population of Scott county is directly listed in the first column of the table under the 'Population' heading.""
+}
+```","34,400",The population of Scott county is directly listed in the first column of the table under the 'Population' heading.

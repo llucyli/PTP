@@ -1,0 +1,465 @@
+data_id,assembled_text,label,raw_response,answer,explanation
+99,"question: Which figure of speech is used in this text?
+Sing, O goddess, the anger of Achilles son of Peleus, that brought countless ills upon the Achaeans.
+—Homer, The Iliad
+choices: A. chiasmus
+B. apostrophe
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The figure of speech used in the text 'Sing, O goddess, the anger of Achilles son of Peleus, that brought countless ills upon the Achaeans.' is an apostrophe. An apostrophe is a figure of speech in which an author addresses a person, thing, or idea as if it were present. Here, the author addresses 'O goddess,' invoking the goddess to sing the tale of Achilles' anger.""
+}
+```",0,"The figure of speech used in the text 'Sing, O goddess, the anger of Achilles son of Peleus, that brought countless ills upon the Achaeans.' is an apostrophe. An apostrophe is a figure of speech in which an author addresses a person, thing, or idea as if it were present. Here, the author addresses 'O goddess,' invoking the goddess to sing the tale of Achilles' anger."
+100,"question: Which tense does the sentence use?
+Nicole learns about her ancestors in the book.
+choices: A. future tense
+B. present tense
+C. past tense
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The sentence 'Nicole learns about her ancestors in the book.' uses the present tense. The verb 'learns' is in the present tense, indicating an action that is currently happening.""
+}
+```",1,"The sentence 'Nicole learns about her ancestors in the book.' uses the present tense. The verb 'learns' is in the present tense, indicating an action that is currently happening."
+101,"hint: Select the better estimate.
+question: What is the temperature of a pot of boiling water?
+choices: A. 100°F
+B. 100°C
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The temperature of boiling water is typically 100°C (212°F). Choice B (100°C) is the correct representation of the boiling point of water at standard atmospheric pressure.""
+}
+```",1,The temperature of boiling water is typically 100°C (212°F). Choice B (100°C) is the correct representation of the boiling point of water at standard atmospheric pressure.
+102,"question: What kind of sentence is this?
+The likelihood of two people having the same set of fingerprints is incredibly low.
+choices: A. declarative
+B. exclamatory
+C. interrogative
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The sentence 'The likelihood of two people having the same set of fingerprints is incredibly low.' is a declarative sentence. Declarative sentences make a statement or express an idea and typically end with a period.""
+}
+```",0,The sentence 'The likelihood of two people having the same set of fingerprints is incredibly low.' is a declarative sentence. Declarative sentences make a statement or express an idea and typically end with a period.
+103,"hint: Read the description of a trait.
+Michelle has wavy hair.
+question: What information supports the conclusion that Michelle inherited this trait?
+choices: A. Michelle's parents were born with wavy hair. They passed down this trait to Michelle.
+B. Michelle and her mother both have short hair.
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The first choice (A) supports the conclusion that Michelle inherited wavy hair because it states that both of her parents have wavy hair, which suggests that they passed down this genetic trait to Michelle. The second choice (B) does not provide any information about the texture of the hair, only the length.""
+}
+```",0,"The first choice (A) supports the conclusion that Michelle inherited wavy hair because it states that both of her parents have wavy hair, which suggests that they passed down this genetic trait to Michelle. The second choice (B) does not provide any information about the texture of the hair, only the length."
+104,"question: Which word does not rhyme?
+choices: A. wife
+B. hide
+C. life
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The word 'wife' does not rhyme with 'hide' or 'life'. 'Hide' and 'life' both have a similar sound in their ending syllables, whereas 'wife' has a different ending sound.""
+}
+```",0,"The word 'wife' does not rhyme with 'hide' or 'life'. 'Hide' and 'life' both have a similar sound in their ending syllables, whereas 'wife' has a different ending sound."
+105,"question: Which text uses the word factoid in its traditional sense?
+choices: A. As a geneticist, Suzie dislikes many popular sci-fi movies because they often present audiences with factoids that misrepresent her field.
+B. As a geneticist, Suzie enjoys watching science documentaries and sharing various factoids she's learned with her colleagues.
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The word 'factoid' in choice A is used in its traditional sense, where it refers to a piece of information that is presented as factual but may not be accurate or may be misleading. In choice B, 'factoid' is used to refer to interesting or noteworthy facts, which is a more general usage.""
+}
+```",0,"The word 'factoid' in choice A is used in its traditional sense, where it refers to a piece of information that is presented as factual but may not be accurate or may be misleading. In choice B, 'factoid' is used to refer to interesting or noteworthy facts, which is a more general usage."
+106,"hint: The objects are identical except for their temperatures.
+question: Which object has the most thermal energy?
+choices: A. a meatball at a temperature of 139°F
+B. a meatball at a temperature of 126°F
+C. a meatball at a temperature of 111°F
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The object with the most thermal energy is the meatball at a temperature of 139°F. Thermal energy, or heat, increases with temperature. Therefore, the meatball at the highest temperature has the most thermal energy.""
+}
+```",0,"The object with the most thermal energy is the meatball at a temperature of 139°F. Thermal energy, or heat, increases with temperature. Therefore, the meatball at the highest temperature has the most thermal energy."
+107,"hint: Mona has a garden that is sometimes visited by deer. She notices that the deer eat some plants in her garden more than others. She wonders what factors affect which plants the deer eat. So, she decides to design an experiment. She has the following supplies available:
+a garlic spray used to keep garden pests away
+four tomato plants
+four bean plants
+question: Using only these supplies, which question can Mona investigate with an experiment?
+choices: A. Do the deer eat fewer leaves from bean plants sprayed with garlic spray than from unsprayed bean plants?
+B. Do the deer eat fewer leaves from bean plants sprayed with coffee spray than from unsprayed bean plants?
+C. Do the deer eat more leaves from tomato plants or from squash plants?
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The first choice (A) is the most appropriate question for Mona to investigate with her available supplies. She has garlic spray, tomato plants, and bean plants. By using the garlic spray on some of the bean plants and leaving others unsprayed, she can determine if the deer eat fewer leaves from the sprayed bean plants compared to the unsprayed ones. This experiment directly addresses the effect of the garlic spray on the behavior of the deer in her garden.""
+}
+```",0,"The first choice (A) is the most appropriate question for Mona to investigate with her available supplies. She has garlic spray, tomato plants, and bean plants. By using the garlic spray on some of the bean plants and leaving others unsprayed, she can determine if the deer eat fewer leaves from the sprayed bean plants compared to the unsprayed ones. This experiment directly addresses the effect of the garlic spray on the behavior of the deer in her garden."
+108,"question: Which correctly shows the title of a book?
+choices: A. ***The Lion and the Mouse***
+B. ""The Lion and the Mouse""
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The title of a book is typically presented in a normal font, without quotation marks. Therefore, option A, ***The Lion and the Mouse***, is the correct way to show the title of a book.""
+}
+```",0,"The title of a book is typically presented in a normal font, without quotation marks. Therefore, option A, ***The Lion and the Mouse***, is the correct way to show the title of a book."
+109,"question: Which word would you find on a dictionary page with the following guide words?
+shot - suit
+choices: A. service
+B. stockade
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The guide words 'shot' and 'suit' indicate that the dictionary page is located roughly in the middle of the alphabet, between 'S' and 'T'. The word 'stockade' fits this range better than 'service', which would be found earlier in the alphabet, closer to 'S'.""
+}
+```",1,"The guide words 'shot' and 'suit' indicate that the dictionary page is located roughly in the middle of the alphabet, between 'S' and 'T'. The word 'stockade' fits this range better than 'service', which would be found earlier in the alphabet, closer to 'S'."
+110,"hint: Select the better estimate.
+question: What is the temperature of a warm grilled cheese sandwich?
+choices: A. 55°F
+B. 55°C
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""A grilled cheese sandwich is typically warm, which means it is likely to be around room temperature or slightly higher. 55°F (12.7°C) is a reasonable estimate for a warm sandwich, while 55°C (131°F) is much too hot and would indicate the sandwich is still very hot from being freshly grilled.""
+}
+```",0,"A grilled cheese sandwich is typically warm, which means it is likely to be around room temperature or slightly higher. 55°F (12.7°C) is a reasonable estimate for a warm sandwich, while 55°C (131°F) is much too hot and would indicate the sandwich is still very hot from being freshly grilled."
+111,"hint: If a person's body is damaged, the body can often heal itself. But sometimes, disease or injury can cause damage that is too severe to heal. When a limb is too severely damaged to heal, it may need to be amputated, or removed.
+For example, a doctor can treat an infected limb with medicine. But if the infection does not go away, it can spread to the rest of the person's body. To stop the infection from spreading, the infected limb may need to be amputated.
+In other cases, when a limb is badly injured, the skin, bones, muscles, and nerves may be severely damaged. If the damaged tissue cannot heal, it may die. The severely damaged or dead tissue then needs to be amputated.
+question: Why might a person have a limb amputated?
+choices: A. The limb has healed from a serious disease.
+B. The limb cannot recover from an infection.
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""A limb might need to be amputated when it cannot recover from an infection. Severe infections can spread and become life-threatening if not contained. Amputation is a last resort to prevent the spread of infection and save the person's life.""
+}
+```",1,A limb might need to be amputated when it cannot recover from an infection. Severe infections can spread and become life-threatening if not contained. Amputation is a last resort to prevent the spread of infection and save the person's life.
+112,"hint: Select the better estimate.
+question: How long is a hiking trail?
+choices: A. 5 meters
+B. 5 kilometers
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""A hiking trail is typically much longer than 5 meters. A length of 5 kilometers is a more reasonable estimate for a hiking trail.""
+}
+```",1,A hiking trail is typically much longer than 5 meters. A length of 5 kilometers is a more reasonable estimate for a hiking trail.
+113,"question: Which word would you find on a dictionary page with the following guide words?
+garage - goose
+choices: A. guess
+B. glow
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The guide words provided are 'garage' and 'goose'. To find a word in the dictionary, you typically look for words that fall between these two in alphabetical order. The word 'guess' comes after 'goose' and before 'garage' in the alphabet, making it a plausible choice for a word that would be found on that dictionary page. The other option, 'glow', does not fit within this range.""
+}
+```",0,"The guide words provided are 'garage' and 'goose'. To find a word in the dictionary, you typically look for words that fall between these two in alphabetical order. The word 'guess' comes after 'goose' and before 'garage' in the alphabet, making it a plausible choice for a word that would be found on that dictionary page. The other option, 'glow', does not fit within this range."
+114,"question: Would you find the word pink on a dictionary page with the following guide words?
+parrot - property
+choices: A. yes
+B. no
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The word 'pink' would likely be found in the dictionary between 'parrot' and 'property' because dictionary entries are typically alphabetical. Since 'parrot' starts with 'p' and 'property' starts with 'p', the word 'pink' would fall within this range.""
+}
+```",A,"The word 'pink' would likely be found in the dictionary between 'parrot' and 'property' because dictionary entries are typically alphabetical. Since 'parrot' starts with 'p' and 'property' starts with 'p', the word 'pink' would fall within this range."
+115,"question: Which is a complete sentence?
+choices: A. In the story, a giant hid a bag of gold and jewels.
+B. Our car was stuck in traffic, we were late.
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""Option A is a complete sentence because it has a subject (In the story), a verb (hid), and a predicate (a bag of gold and jewels). Option B is not a complete sentence because it lacks a verb. The correct form should be 'Our car was stuck in traffic, so we were late.'""
+}
+```",0,"Option A is a complete sentence because it has a subject (In the story), a verb (hid), and a predicate (a bag of gold and jewels). Option B is not a complete sentence because it lacks a verb. The correct form should be 'Our car was stuck in traffic, so we were late.'"
+116,"hint: Mia is deciding whether to go as a vampire or a superhero to a costume party. She would rather go as a vampire. But she already has a superhero costume.
+question: Suppose Mia decides to go as a superhero. Which result would be a cost?
+choices: A. Mia will give up the chance to wear the costume she is more excited about.
+B. Mia will save some time and money. She won't have to go out and get a new costume.
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The cost would be that Mia will give up the chance to wear the costume she is more excited about. Since she would rather go as a vampire, choosing to go as a superhero means she is forgoing her preference.""
+}
+```",0,"The cost would be that Mia will give up the chance to wear the costume she is more excited about. Since she would rather go as a vampire, choosing to go as a superhero means she is forgoing her preference."
+117,"hint: Crustaceans are a group of animals with similar traits. The following traits can be used to identify crustaceans:
+They have two pairs of antennae.
+They have an exoskeleton. Observe the animals and read the descriptions.
+question: Select the one animal that has all of the crustacean traits listed above.
+choices: A. Earthworms live in soil and have no limbs. Their bodies are soft, cylindrical, and made up of many segments.
+B. Blue crabs are omnivores. Omnivores are animals that are adapted to eat both plants and animals. Blue crabs have an exoskeleton and two pairs of antennae.
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The traits that identify crustaceans include having two pairs of antennae and an exoskeleton. Earthworms do not have these traits, as they lack antennae and have a soft, segmented body rather than an exoskeleton. Blue crabs, however, possess both an exoskeleton and two pairs of antennae, making them the correct choice as a crustacean.""
+}
+```",1,"The traits that identify crustaceans include having two pairs of antennae and an exoskeleton. Earthworms do not have these traits, as they lack antennae and have a soft, segmented body rather than an exoskeleton. Blue crabs, however, possess both an exoskeleton and two pairs of antennae, making them the correct choice as a crustacean."
+118,"question: Which figure of speech is used in this text?
+The salesperson tried hard to convince Franklin that the jacket was a good buy; after all, it was made of genuine imitation leather.
+choices: A. hyperbole
+B. oxymoron
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The phrase 'genuine imitation leather' is an oxymoron. An oxymoron is a figure of speech that combines contradictory terms. In this case, 'genuine' and 'imitation' are contradictory terms, making it an oxymoron.""
+}
+```",1,"The phrase 'genuine imitation leather' is an oxymoron. An oxymoron is a figure of speech that combines contradictory terms. In this case, 'genuine' and 'imitation' are contradictory terms, making it an oxymoron."
+119,"question: Would you find the word radio on a dictionary page with the following guide words?
+rescue - road
+choices: A. yes
+B. no
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The word 'radio' would not be found on a dictionary page with the guide words 'rescue - road'. The guide words indicate the range of words included on that specific page, and 'radio' falls outside this range. Therefore, it is unlikely that 'radio' would be found on that particular page.""
+}
+```",B,"The word 'radio' would not be found on a dictionary page with the guide words 'rescue - road'. The guide words indicate the range of words included on that specific page, and 'radio' falls outside this range. Therefore, it is unlikely that 'radio' would be found on that particular page."
+120,"question: Which closing is correct for a letter?
+choices: A. Love,
+Zoe
+B. love,
+Zoe
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The correct closing for a letter should have a comma after 'love' to separate it from the signature. Therefore, the correct choice is A. Love, Zoe.""
+}
+```",0,"The correct closing for a letter should have a comma after 'love' to separate it from the signature. Therefore, the correct choice is A. Love, Zoe."
+121,"question: Which figure of speech is used in this text?
+Well, that's cast rather a gloom over the evening, hasn't it?
+—Dinner guest, after a visit from the Grim Reaper, in Monty Python's The Meaning of Life
+choices: A. understatement
+B. antithesis
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The phrase 'cast rather a gloom over the evening' is an example of understatement. The speaker is downplaying the severity of the situation, which is quite dramatic given the visit from the Grim Reaper. Understatement involves saying less than what would be expected in the circumstances to create a comedic or ironic effect.""
+}
+```",0,"The phrase 'cast rather a gloom over the evening' is an example of understatement. The speaker is downplaying the severity of the situation, which is quite dramatic given the visit from the Grim Reaper. Understatement involves saying less than what would be expected in the circumstances to create a comedic or ironic effect."
+122,"question: Which figure of speech is used in this text?
+Tara swore she would never go back to Hampton, but I told her she should never say never. The city might be a very different place in ten years.
+choices: A. paradox
+B. oxymoron
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The phrase 'never say never' is a common idiomatic expression that serves as a caution against making absolute statements about the future. It is not a paradox, which involves a statement that seems self-contradictory or a logical contradiction, nor is it an oxymoron, which combines contradictory terms. Instead, it is a piece of advice often used to remind people that circumstances can change and that absolute statements about the future are often unwise.""
+}
+```",0,"The phrase 'never say never' is a common idiomatic expression that serves as a caution against making absolute statements about the future. It is not a paradox, which involves a statement that seems self-contradictory or a logical contradiction, nor is it an oxymoron, which combines contradictory terms. Instead, it is a piece of advice often used to remind people that circumstances can change and that absolute statements about the future are often unwise."
+123,"question: Which sentence uses a metaphor?
+choices: A. The tired boy was a slow turtle.
+B. The tired boy was as slow as a turtle.
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The sentence 'The tired boy was a slow turtle.' uses a metaphor. A metaphor is a figure of speech that describes something by saying it is something else, without using 'like' or 'as'. In this case, the boy is not literally a turtle, but his slow movement is being compared to that of a turtle in a metaphorical way.""
+}
+```",0,"The sentence 'The tired boy was a slow turtle.' uses a metaphor. A metaphor is a figure of speech that describes something by saying it is something else, without using 'like' or 'as'. In this case, the boy is not literally a turtle, but his slow movement is being compared to that of a turtle in a metaphorical way."
+124,"hint: Farid is baking a pie. He notices that the crust burns before the pie is fully cooked. He wonders what factors affect whether a pie crust will burn in the oven. So, he decides to design an experiment. He has the following supplies available:
+ingredients for pumpkin pie filling
+ingredients for apple pie filling
+two pie crusts made with white flour
+a glass pie pan
+an aluminum pie pan
+an oven
+question: Using only these supplies, which question can Farid investigate with an experiment?
+choices: A. Does a pie crust made with white flour burn more quickly when the pie is cooked in a glass pan or in an aluminum pan?
+B. Do pie crusts made with white flour burn less quickly when covered with aluminum foil or when left uncovered?
+C. Does a pie crust made with white flour burn more quickly than a pie crust made with whole wheat flour?
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""Choice A is the most appropriate experiment Farid can conduct using the supplies available. He has two pie crusts made with white flour and two different types of pie pans (glass and aluminum). By baking one crust in each type of pan, he can determine whether the material of the pan affects how quickly the pie crust burns. The other choices involve supplies or conditions that are not available to Farid with the given materials.""
+}
+```",0,"Choice A is the most appropriate experiment Farid can conduct using the supplies available. He has two pie crusts made with white flour and two different types of pie pans (glass and aluminum). By baking one crust in each type of pan, he can determine whether the material of the pan affects how quickly the pie crust burns. The other choices involve supplies or conditions that are not available to Farid with the given materials."
+125,"question: What is the source of the allusion in the sentence below?
+A modern-day Icarus, Miranda launched into the first stretch of the marathon at a breakneck pace.
+choices: A. Shakespeare
+B. Greek mythology
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The allusion in the sentence refers to the Greek mythological character Icarus, who flew too close to the sun with wings made of wax, causing them to melt and him to fall into the sea. This myth is used to warn against the dangers of overambition and hubris. In the context of the sentence, Miranda is compared to Icarus because she starts the marathon at a very fast pace, which could imply she is taking on a challenging task with potentially risky consequences.""
+}
+```",0,"The allusion in the sentence refers to the Greek mythological character Icarus, who flew too close to the sun with wings made of wax, causing them to melt and him to fall into the sea. This myth is used to warn against the dangers of overambition and hubris. In the context of the sentence, Miranda is compared to Icarus because she starts the marathon at a very fast pace, which could imply she is taking on a challenging task with potentially risky consequences."
+126,"question: Which greeting is correct for a letter?
+choices: A. Dear Pablo,
+B. dear Pablo,
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The correct greeting for a letter is 'Dear Pablo,' with a comma at the end. Option A is correct because it includes the comma, which is standard in formal and informal letters.""
+}
+```",0,"The correct greeting for a letter is 'Dear Pablo,' with a comma at the end. Option A is correct because it includes the comma, which is standard in formal and informal letters."
+127,"question: What do these two changes have in common?
+dry ice sublimating and becoming a gas
+burning a marshmallow over a campfire
+choices: A. Both are only physical changes.
+B. Both are caused by cooling.
+C. Both are caused by heating.
+D. Both are chemical changes.
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""Both changes involve heating. In the case of dry ice sublimating, it is heated to the point where it transitions directly from a solid to a gas. Similarly, burning a marshmallow over a campfire involves heating the marshmallow, causing it to undergo a chemical change (burning).""
+}
+```",C,"Both changes involve heating. In the case of dry ice sublimating, it is heated to the point where it transitions directly from a solid to a gas. Similarly, burning a marshmallow over a campfire involves heating the marshmallow, causing it to undergo a chemical change (burning)."
+128,"question: What does the allusion in this text suggest?
+With the gutters clogged and water rising in the streets, Lacey, who was watching the storm from her window, commented, ""We're going to need an ark to get out of here.""
+choices: A. Lacey wants to protect her possessions.
+B. Lacey thinks the storm will cause major flooding.
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The allusion to an ark suggests that Lacey is referencing the biblical story of Noah's Ark, where an ark was used to save people and animals from a great flood. This implies that Lacey thinks the storm will cause major flooding, making choice B the most appropriate interpretation.""
+}
+```",1,"The allusion to an ark suggests that Lacey is referencing the biblical story of Noah's Ark, where an ark was used to save people and animals from a great flood. This implies that Lacey thinks the storm will cause major flooding, making choice B the most appropriate interpretation."
+129,"hint: Two students get ready to leave school. The students have the same rolling backpacks. Each student has different books in her backpack.
+question: The students start rolling their backpacks at the same speed. Which backpack is pulled with a larger force?
+choices: A. a backpack carrying 9 pounds
+B. a backpack carrying 6 pounds
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The force required to pull a rolling backpack is proportional to the weight of the contents inside it. Since the backpack carrying 9 pounds is heavier than the one carrying 6 pounds, it requires a larger force to be pulled at the same speed.""
+}
+```",0,"The force required to pull a rolling backpack is proportional to the weight of the contents inside it. Since the backpack carrying 9 pounds is heavier than the one carrying 6 pounds, it requires a larger force to be pulled at the same speed."
+130,"question: Which closing is correct for a letter?
+choices: A. See you soon,
+Janet
+B. See You Soon,
+Janet
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The correct closing for a letter should have the signature in lowercase, followed by a comma. The correct format is: 'See you soon, Janet'.""
+}
+```",0,"The correct closing for a letter should have the signature in lowercase, followed by a comma. The correct format is: 'See you soon, Janet'."
+131,"question: Select the action that doesn't belong.
+choices: A. chop
+B. blend
+C. stir
+D. mix
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""While 'chop', 'stir', and 'mix' are all actions typically used in food preparation, 'blend' is more commonly associated with liquids or soft solids. 'Blend' involves combining ingredients into a smooth mixture, often using a blender, whereas 'chop', 'stir', and 'mix' are more about cutting, stirring, or combining solid ingredients.""
+}
+```",B,"While 'chop', 'stir', and 'mix' are all actions typically used in food preparation, 'blend' is more commonly associated with liquids or soft solids. 'Blend' involves combining ingredients into a smooth mixture, often using a blender, whereas 'chop', 'stir', and 'mix' are more about cutting, stirring, or combining solid ingredients."
+132,"hint: Bryant is deciding whether to take a trip to Connecticut or Iowa. He wants to enjoy his trip. But he is also trying to save money.
+question: Suppose Bryant decides to take a trip to Connecticut. Which result would be a cost?
+choices: A. Bryant will spend more money. Plane tickets for Bryant to get to Connecticut are more expensive than tickets to Iowa.
+B. Bryant will enjoy his trip to Connecticut more than he would have enjoyed a trip to Iowa.
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The cost associated with Bryant deciding to take a trip to Connecticut would be that he will spend more money. This is because plane tickets to Connecticut are more expensive than tickets to Iowa, which aligns with the concept of cost in this context.""
+}
+```",0,"The cost associated with Bryant deciding to take a trip to Connecticut would be that he will spend more money. This is because plane tickets to Connecticut are more expensive than tickets to Iowa, which aligns with the concept of cost in this context."
+133,"hint: Read the description of a trait.
+Keith is good at identifying insects.
+question: What information supports the conclusion that Keith acquired this trait?
+choices: A. Keith likes to look at butterflies and beetles.
+B. Keith learned to identify insects by reading many books about insects.
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The description of the trait states that Keith is good at identifying insects. Choice A indicates that Keith likes to look at butterflies and beetles, which suggests an interest in insects but does not provide evidence that he can identify them. Choice B states that Keith learned to identify insects by reading many books about insects, which directly supports the conclusion that he acquired this trait through learning and practice.""
+}
+```",0,"The description of the trait states that Keith is good at identifying insects. Choice A indicates that Keith likes to look at butterflies and beetles, which suggests an interest in insects but does not provide evidence that he can identify them. Choice B states that Keith learned to identify insects by reading many books about insects, which directly supports the conclusion that he acquired this trait through learning and practice."
+134,"question: Would you find the word streak on a dictionary page with the following guide words?
+serpent - skirt
+choices: A. yes
+B. no
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The word 'streak' would be found on the dictionary page with the guide words 'serpent' to 'skirt'. This is because the guide words indicate the range of words included on that page, and 'streak' comes alphabetically after 'serpent' and before 'skirt'.""
+}
+```",A,"The word 'streak' would be found on the dictionary page with the guide words 'serpent' to 'skirt'. This is because the guide words indicate the range of words included on that page, and 'streak' comes alphabetically after 'serpent' and before 'skirt'."
+135,"question: Is this a run-on sentence?
+Dust particles around nine nearby stars may have been caused by long-ago collisions between melting comets and asteroids.
+choices: A. yes
+B. no
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""A run-on sentence occurs when two independent clauses are joined together without proper punctuation or a conjunction. In this sentence, the phrase 'Dust particles around nine nearby stars may have been caused by long-ago collisions between melting comets and asteroids' is a single, complex sentence with a single subject and verb, and it is properly punctuated. Therefore, it is not a run-on sentence.""
+}
+```",B,"A run-on sentence occurs when two independent clauses are joined together without proper punctuation or a conjunction. In this sentence, the phrase 'Dust particles around nine nearby stars may have been caused by long-ago collisions between melting comets and asteroids' is a single, complex sentence with a single subject and verb, and it is properly punctuated. Therefore, it is not a run-on sentence."
+136,"question: Which figure of speech is used in this text?
+Norma's phone slipped out of her pocket, landing in the toilet with a plop.
+choices: A. verbal irony
+B. onomatopoeia
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The figure of speech used in the text is onomatopoeia. Onomatopoeia is a word that phonetically imitates, resembles, or suggests the sound that it describes. In this case, the word 'plop' imitates the sound of Norma's phone landing in the toilet.""
+}
+```",1,"The figure of speech used in the text is onomatopoeia. Onomatopoeia is a word that phonetically imitates, resembles, or suggests the sound that it describes. In this case, the word 'plop' imitates the sound of Norma's phone landing in the toilet."
+137,"question: Which logical fallacy is used in the text?
+Last year, the city of Hillsdale allocated more money to public parks. This year, however, littering increased, so the increase in park funding must have been responsible.
+choices: A. false causation: the assumption that because two things happened together, one caused the other
+B. false dichotomy: an argument that presents only two choices when more options exist
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The text uses false causation. It assumes that because two things happened together (increased park funding and increased littering), one caused the other. However, correlation does not imply causation. There could be other factors contributing to the increase in littering that are not addressed in the text.""
+}
+```",0,"The text uses false causation. It assumes that because two things happened together (increased park funding and increased littering), one caused the other. However, correlation does not imply causation. There could be other factors contributing to the increase in littering that are not addressed in the text."
+138,"question: What does the metaphor in this text suggest?
+All religions, arts, and sciences are branches of the same tree.
+—Albert Einstein
+choices: A. All religions, arts, and sciences are distant from one another.
+B. All religions, arts, and sciences are related.
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The metaphor 'All religions, arts, and sciences are branches of the same tree' suggests that all these fields are interconnected and related. A tree with branches implies a central trunk from which various parts grow, indicating that they share a common origin or fundamental connection. Therefore, the metaphor emphasizes unity and relationship rather than distance.""
+}
+```",1,"The metaphor 'All religions, arts, and sciences are branches of the same tree' suggests that all these fields are interconnected and related. A tree with branches implies a central trunk from which various parts grow, indicating that they share a common origin or fundamental connection. Therefore, the metaphor emphasizes unity and relationship rather than distance."

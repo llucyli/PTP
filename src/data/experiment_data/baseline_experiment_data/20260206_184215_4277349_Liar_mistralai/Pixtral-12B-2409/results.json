@@ -1,0 +1,46 @@
+{
+  "evaluation": {
+    "accuracy": 0.2580899763220205,
+    "mae": 1.2304656669297553,
+    "mse": 2.5564325177584846,
+    "rmse": 1.5988847731336002,
+    "spearman_correlation": 0.34889095370394896,
+    "pearson_correlation": 0.3512654162625387,
+    "question_type": "ranking",
+    "num_examples": 1267
+  },
+  "config": {
+    "llm_config": {
+      "model": "LLMModel.PIXTRAL_12B",
+      "max_tokens": 16384,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "stop_sequences": [],
+      "seed": 42,
+      "n_completions": 1,
+      "stream": false,
+      "max_model_len": 12288,
+      "gpu_memory_utilization": 0.9,
+      "quantization": null,
+      "dtype": null
+    },
+    "data_loader_config": {
+      "name": "Liar",
+      "training_dataset_size_limit": 200,
+      "test_dataset_size_limit": 40,
+      "num_inspect_examples": 1,
+      "sample_size": null,
+      "seed": 42,
+      "test_dataset_ratio": 0.3,
+      "label_existent_ratio_limit": 0.1,
+      "data_id_column": "data_id",
+      "assembled_text_column": "assembled_text",
+      "images_column": "images",
+      "text_column": "text",
+      "label_column": "label"
+    }
+  }
+}

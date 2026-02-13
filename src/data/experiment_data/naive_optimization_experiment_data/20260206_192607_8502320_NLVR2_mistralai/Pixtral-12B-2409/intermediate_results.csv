@@ -1,0 +1,321 @@
+data_id,assembled_text,label,raw_response,answer,explanation
+200,"question: there is a dog with it's mouth open showing it's tongue
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""The second image shows a dog with its mouth open, clearly displaying its tongue.""
+}
+```",True,"The second image shows a dog with its mouth open, clearly displaying its tongue."
+201,"question: Each image shows exactly one girl, who is wearing matching knitted mittens and cap, her hands pointing up towards her face, and a large pompom on her hat.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""Both images show a girl wearing matching knitted mittens and a cap, with her hands pointed up towards her face and a large pompom on her hat.""
+}
+```",True,"Both images show a girl wearing matching knitted mittens and a cap, with her hands pointed up towards her face and a large pompom on her hat."
+202,"question: Both phones are flip phones.
+
+Please respond with True or False, and provide an explanation for your answer.",False,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""The first image shows an Ericsson phone which is not a flip phone, while the second image shows a Motorola flip phone.""
+}
+```",False,"The first image shows an Ericsson phone which is not a flip phone, while the second image shows a Motorola flip phone."
+203,"question: There is a smartphone in the right image.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""The right image contains a smartphone displaying a text message conversation.""
+}
+```",True,The right image contains a smartphone displaying a text message conversation.
+204,"question: The right image contains exactly one laptop.
+
+Please respond with True or False, and provide an explanation for your answer.",False,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""The right image contains three laptops, not one.""
+}
+```",False,"The right image contains three laptops, not one."
+205,"question: None of the gloves pictured are black
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""The image shows red gloves with fur trim, but no black gloves are visible.""
+}
+```",True,"The image shows red gloves with fur trim, but no black gloves are visible."
+206,"question: An image shows a workout with only women holding a weight in each hand raised in front of their bodies.
+
+Please respond with True or False, and provide an explanation for your answer.",False,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""The image shows a man and two women holding dumbbells, not just women.""
+}
+```",False,"The image shows a man and two women holding dumbbells, not just women."
+207,"question: The left image contains exactly two dogs.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""The left image clearly shows two dogs playing together on a paved surface.""
+}
+```",True,The left image clearly shows two dogs playing together on a paved surface.
+208,"question: There is a dog sleeping with a santa hat on
+
+Please respond with True or False, and provide an explanation for your answer.",False,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""The dog in the image is not sleeping; it is standing next to a Christmas tree wearing a Santa hat.""
+}
+```",False,The dog in the image is not sleeping; it is standing next to a Christmas tree wearing a Santa hat.
+209,"question: One image contains a single laptop open to greater than 90-degrees with its screen visible, and the other image includes a rear-facing laptop open to less than 90-degrees.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""Both images show laptops that are open to greater than 90 degrees with their screens visible. The first image shows a single laptop open to a wide angle, and the second image shows two laptops, both open to wide angles.""
+}
+```",False,"Both images show laptops that are open to greater than 90 degrees with their screens visible. The first image shows a single laptop open to a wide angle, and the second image shows two laptops, both open to wide angles."
+210,"question: One of the girls is wearing a solid-colored hat, scarf and mittens.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""The girl in the image is wearing a hat, scarf, and mittens, but they are not all solid-colored. The hat and mittens are solid blue, but the scarf has a floral pattern.""
+}
+```",False,"The girl in the image is wearing a hat, scarf, and mittens, but they are not all solid-colored. The hat and mittens are solid blue, but the scarf has a floral pattern."
+211,"question: Two dogs are together in an action scene, with the dog on the left in pursuit.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""The image shows two dogs running together in the snow, but it does not depict one dog pursuing the other. Instead, they appear to be running side by side, possibly playing together.""
+}
+```",False,"The image shows two dogs running together in the snow, but it does not depict one dog pursuing the other. Instead, they appear to be running side by side, possibly playing together."
+212,"question: The left image contains no more than two cell phones.
+
+Please respond with True or False, and provide an explanation for your answer.",False,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""The left image contains more than two cell phones. It shows a mesh wastebasket filled with numerous old cell phones.""
+}
+```",False,The left image contains more than two cell phones. It shows a mesh wastebasket filled with numerous old cell phones.
+213,"question: The model in the right image wears matching mittens, scarf and pom-pom hat with a distinctive pattern of red stripes around a white stripe.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""The model in the right image is wearing a matching set that includes mittens, a scarf, and a pom-pom hat. All these items feature a distinctive pattern with red stripes around a white stripe.""
+}
+```",True,"The model in the right image is wearing a matching set that includes mittens, a scarf, and a pom-pom hat. All these items feature a distinctive pattern with red stripes around a white stripe."
+214,"question: The left image features an orange spaniel with a closed mouth sitting upright and gazing directly at the camera.
+
+Please respond with True or False, and provide an explanation for your answer.",False,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""The left image features an orange spaniel with an open mouth, not a closed mouth.""
+}
+```",False,"The left image features an orange spaniel with an open mouth, not a closed mouth."
+215,"question: In the right image, people in purple attire are lined up in front of a temple.
+
+Please respond with True or False, and provide an explanation for your answer.",False,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""In the right image, there are no people in purple attire lined up in front of the temple. The image shows a temple with colorful decorations and flags, but the people visible are not dressed in purple.""
+}
+```",False,"In the right image, there are no people in purple attire lined up in front of the temple. The image shows a temple with colorful decorations and flags, but the people visible are not dressed in purple."
+216,"question: In at least one image there are at least three rows of children in red and orange.
+
+Please respond with True or False, and provide an explanation for your answer.",False,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""In the second image, there are no rows of children in red and orange. The image shows a building structure integrated into a rocky cliff with people standing on a balcony, but they are not arranged in rows and are not children.""
+}
+```",False,"In the second image, there are no rows of children in red and orange. The image shows a building structure integrated into a rocky cliff with people standing on a balcony, but they are not arranged in rows and are not children."
+217,"question: The right image contains exactly one laptop.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""The right image contains exactly one laptop, which is placed on a wooden surface with a scenic mountain background displayed on the screen.""
+}
+```",True,"The right image contains exactly one laptop, which is placed on a wooden surface with a scenic mountain background displayed on the screen."
+218,"question: There is a red octopus.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""The image shows a white cup with a brown octopus design in it, not a red octopus.""
+}
+```",False,"The image shows a white cup with a brown octopus design in it, not a red octopus."
+219,"question: there is a mouse on a mousepad next to a keyboard
+
+Please respond with True or False, and provide an explanation for your answer.",False,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""The image shows a laptop with a keyboard and a tablet device with a stylus, but there is no mouse or mousepad visible.""
+}
+```",False,"The image shows a laptop with a keyboard and a tablet device with a stylus, but there is no mouse or mousepad visible."
+220,"question: A smiley face is in the milk foam of a latte.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""The image shows a cup of coffee with a smiley face created in the milk foam on top of the latte.""
+}
+```",True,The image shows a cup of coffee with a smiley face created in the milk foam on top of the latte.
+221,"question: There are people in exactly one of the images.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""There are people visible in the second image, standing near a building that is integrated into a cliff. The first image does not show any people.""
+}
+```",True,"There are people visible in the second image, standing near a building that is integrated into a cliff. The first image does not show any people."
+222,"question: Each image contains one spaniel, and the dog in the lefthand image has orange-brown spots above its eyes and dark ears.
+
+Please respond with True or False, and provide an explanation for your answer.",False,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""The first image contains two spaniels, not one. Therefore, the statement that each image contains one spaniel is incorrect.""
+}
+```",False,"The first image contains two spaniels, not one. Therefore, the statement that each image contains one spaniel is incorrect."
+223,"question: There is a total of four cups with handles.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""The image shows only two cups with handles.""
+}
+```",False,The image shows only two cups with handles.
+224,"question: One dog in the image on the left is standing on the grass.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""The image on the left shows a puppy standing on the grass with its front paws on a log and its hind legs on the grass.""
+}
+```",True,The image on the left shows a puppy standing on the grass with its front paws on a log and its hind legs on the grass.
+225,"question: there is a dog with it's mouth open showing it's tongue
+
+Please respond with True or False, and provide an explanation for your answer.",False,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""The image shows a dog with its mouth closed, and its tongue is not visible.""
+}
+```",False,"The image shows a dog with its mouth closed, and its tongue is not visible."
+226,"question: The model in the right image wears matching mittens, scarf and pom-pom hat with a distinctive pattern of red stripes around a white stripe.
+
+Please respond with True or False, and provide an explanation for your answer.",False,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""The model in the right image is wearing a hat, scarf, and mittens that all feature a distinctive pattern of red stripes around a white stripe.""
+}
+```",True,"The model in the right image is wearing a hat, scarf, and mittens that all feature a distinctive pattern of red stripes around a white stripe."
+227,"question: In at least one image there is a flag and flagpole in front of a monastery
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""In the second image, there is a prominent red flag and flagpole positioned in front of the monastery. This can be observed clearly, confirming the presence of the flag and flagpole.""
+}
+```",True,"In the second image, there is a prominent red flag and flagpole positioned in front of the monastery. This can be observed clearly, confirming the presence of the flag and flagpole."
+228,"question: Both dogs' front paws are visible.
+
+Please respond with True or False, and provide an explanation for your answer.",False,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""In the first image, the dog is sitting with both front paws visible. In the second image, only the head of the dog is visible, and the front paws are not shown.""
+}
+```",False,"In the first image, the dog is sitting with both front paws visible. In the second image, only the head of the dog is visible, and the front paws are not shown."
+229,"question: The right image shows a beagle that is airborne with a blue sky featured predominately in the background
+
+Please respond with True or False, and provide an explanation for your answer.",False,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""The right image shows three beagles sitting on the grass, not one beagle in the air with a blue sky in the background.""
+}
+```",False,"The right image shows three beagles sitting on the grass, not one beagle in the air with a blue sky in the background."
+230,"question: There are only two dumbbells, and at least one of them is black.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""The image shows two dumbbells, one of which is yellow and labeled with the number 3, and the other is black and labeled with the number 12. Since at least one of the dumbbells is black, the statement is true.""
+}
+```",True,"The image shows two dumbbells, one of which is yellow and labeled with the number 3, and the other is black and labeled with the number 12. Since at least one of the dumbbells is black, the statement is true."
+231,"question: One image shows multiple round shapes, and the other image features a puffy looking oblong item sprinkled with tiny black seeds.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""The first image shows multiple round shapes, while the second image features a puffy, oblong item sprinkled with tiny black seeds.""
+}
+```",True,"The first image shows multiple round shapes, while the second image features a puffy, oblong item sprinkled with tiny black seeds."
+232,"question: The right image shows a vertical stack of no more than five phones, and the left image includes multiple phones but they are not in a level vertical stack.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""The right image clearly shows a vertical stack of exactly five phones, as they are neatly placed one on top of the other. In contrast, the left image depicts multiple phones placed in a mesh container, but they are not stacked in a level vertical manner.""
+}
+```",True,"The right image clearly shows a vertical stack of exactly five phones, as they are neatly placed one on top of the other. In contrast, the left image depicts multiple phones placed in a mesh container, but they are not stacked in a level vertical manner."
+233,"question: there is a mouse on a mousepad next to a keyboard
+
+Please respond with True or False, and provide an explanation for your answer.",False,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""The image shows a laptop and a smartphone on a table, but there is no mouse or mousepad visible next to the keyboard.""
+}
+```",False,"The image shows a laptop and a smartphone on a table, but there is no mouse or mousepad visible next to the keyboard."
+234,"question: None of the gloves pictured are black
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""The image shows gloves that are brown with fur trimmings, not black gloves.""
+}
+```",True,"The image shows gloves that are brown with fur trimmings, not black gloves."
+235,"question: In at least one image there are two closed window doors.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""In the first image, there are two closed window doors visible. They are white with gold handles and are part of a set of French doors.""
+}
+```",True,"In the first image, there are two closed window doors visible. They are white with gold handles and are part of a set of French doors."
+236,"question: One image shows a spaniel in a Santa hat gazing leftward at a tree.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""The image shows a spaniel wearing a Santa hat, and the dog is gazing to the left at a Christmas tree. The presence of the Santa hat and the Christmas tree confirms the festive theme.""
+}
+```",True,"The image shows a spaniel wearing a Santa hat, and the dog is gazing to the left at a Christmas tree. The presence of the Santa hat and the Christmas tree confirms the festive theme."
+237,"question: The cups in the left image are on saucers.
+
+Please respond with True or False, and provide an explanation for your answer.",True,"```json
+{
+    ""answer"": ""True"",
+    ""explanation"": ""The cups in the left image are indeed placed on saucers, as evidenced by the visible saucers under each cup.""
+}
+```",True,"The cups in the left image are indeed placed on saucers, as evidenced by the visible saucers under each cup."
+238,"question: Two dogs are together in an action scene, with the dog on the left in pursuit.
+
+Please respond with True or False, and provide an explanation for your answer.",False,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""The image shows two dogs sitting calmly in a grassy field with a scenic background, not in an action scene where one dog is in pursuit of the other.""
+}
+```",False,"The image shows two dogs sitting calmly in a grassy field with a scenic background, not in an action scene where one dog is in pursuit of the other."
+239,"question: An image shows a large silver-framed sliding glass door that is open, revealing swivel office chairs around a table on brown carpeting.
+
+Please respond with True or False, and provide an explanation for your answer.",False,"```json
+{
+    ""answer"": ""False"",
+    ""explanation"": ""The image does not show a large silver-framed sliding glass door that is open, revealing swivel office chairs around a table on brown carpeting. Instead, it shows a modern office space with glass partitions and frosted glass elements, but no open sliding glass door or swivel office chairs around a table on brown carpeting.""
+}
+```",False,"The image does not show a large silver-framed sliding glass door that is open, revealing swivel office chairs around a table on brown carpeting. Instead, it shows a modern office space with glass partitions and frosted glass elements, but no open sliding glass door or swivel office chairs around a table on brown carpeting."

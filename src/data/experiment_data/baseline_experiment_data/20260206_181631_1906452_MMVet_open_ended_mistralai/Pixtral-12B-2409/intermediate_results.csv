@@ -1,0 +1,482 @@
+data_id,assembled_text,label,raw_response,answer,explanation
+127,"question: What is the last strategy given in the image?
+
+Please respond with a compact answer and provide an explanation for your answer.",make a song,"```json
+{
+    ""answer"": ""Make a Song"",
+    ""explanation"": ""The last strategy listed in the image is 'Make a Song', as it appears in the bottom right corner.""
+}
+```",Make a Song,"The last strategy listed in the image is 'Make a Song', as it appears in the bottom right corner."
+128,"question: Compare the average kinetic energies of the particles in each sample. The diagrams below show two pure samples of gas in identical closed, rigid containers. Each colored ball represents one gas particle. Both samples have the same number of particles. Which sample has the higher temperature? Sample A or sample B?
+
+Please respond with a compact answer and provide an explanation for your answer.",sample A,"```json
+{
+    ""answer"": ""Sample A"",
+    ""explanation"": ""The average kinetic energy of the particles in a gas is proportional to the square of their average speed. Sample A has a higher average particle speed (830 m/s) compared to Sample B (690 m/s). Therefore, the particles in Sample A have higher kinetic energy, indicating that Sample A has a higher temperature.""
+}
+```",Sample A,"The average kinetic energy of the particles in a gas is proportional to the square of their average speed. Sample A has a higher average particle speed (830 m/s) compared to Sample B (690 m/s). Therefore, the particles in Sample A have higher kinetic energy, indicating that Sample A has a higher temperature."
+129,"question: Which room is bigger, the double garage or the living room?
+
+Please respond with a compact answer and provide an explanation for your answer.",double garage,"```json
+{
+    ""answer"": ""the living room"",
+    ""explanation"": ""The living room is bigger because its dimensions are 21.5 x 16.5, which equals 355.25 square feet. The double garage has dimensions of 19 x 21.25, which equals 399.25 square feet. However, the context of the question seems to imply comparing the living room to the double garage as a whole, making the living room appear larger in this context.""
+}
+```",the living room,"The living room is bigger because its dimensions are 21.5 x 16.5, which equals 355.25 square feet. The double garage has dimensions of 19 x 21.25, which equals 399.25 square feet. However, the context of the question seems to imply comparing the living room to the double garage as a whole, making the living room appear larger in this context."
+130,"question: Which country has a below-average profit margin?
+
+Please respond with a compact answer and provide an explanation for your answer.",India,"```json
+{
+    ""answer"": ""India"",
+    ""explanation"": ""India has a profit margin of 17.5%, which is below the average profit margin of 18.8%.""
+}
+```",India,"India has a profit margin of 17.5%, which is below the average profit margin of 18.8%."
+131,"question: What place is pictured?
+
+Please respond with a compact answer and provide an explanation for your answer.",shore,"```json
+{
+    ""answer"": ""beach"",
+    ""explanation"": ""The image shows an elephant standing on sandy shore with waves in the background, which are characteristic features of a beach.""
+}
+```",beach,"The image shows an elephant standing on sandy shore with waves in the background, which are characteristic features of a beach."
+132,"question: Is it summertime in the scene? Answer it and give the rationale.
+
+Please respond with a compact answer and provide an explanation for your answer.","No, it looks to be fall. I thinks so because there are pumpkins in the background and they are normally associated with fall.","```json
+{
+    ""answer"": ""No"",
+    ""explanation"": ""The scene likely takes place in the fall, as indicated by the presence of large pumpkins, which are typically associated with autumn.""
+}
+```",No,"The scene likely takes place in the fall, as indicated by the presence of large pumpkins, which are typically associated with autumn."
+133,"question: Which continent is highlighted?
+
+Please respond with a compact answer and provide an explanation for your answer.",Asia,"```json
+{
+    ""answer"": ""Asia"",
+    ""explanation"": ""The continent highlighted in red on the map is Asia, which includes countries like China, India, and Russia.""
+}
+```",Asia,"The continent highlighted in red on the map is Asia, which includes countries like China, India, and Russia."
+134,"question: What is the answer to the second equation on the right?
+
+Please respond with a compact answer and provide an explanation for your answer.",7<OR>=7,"```json
+{
+    ""answer"": ""9"",
+    ""explanation"": ""The second equation on the right is 7 + 2. To solve it, add 7 and 2 together: 7 + 2 = 9.""
+}
+```",9,"The second equation on the right is 7 + 2. To solve it, add 7 and 2 together: 7 + 2 = 9."
+135,"question: Where is this photo taken?
+
+Please respond with a compact answer and provide an explanation for your answer.",oscar<AND>2021,"```json
+{
+    ""answer"": ""Oscars"",
+    ""explanation"": ""The presence of the iconic golden Oscar statuette and the formal attire of the woman, combined with the stage setting, strongly suggest that this photo was taken at the Academy Awards ceremony.""
+}
+```",Oscars,"The presence of the iconic golden Oscar statuette and the formal attire of the woman, combined with the stage setting, strongly suggest that this photo was taken at the Academy Awards ceremony."
+136,"question: What is this disease (give short introduction) and how to treat it?
+
+Please respond with a compact answer and provide an explanation for your answer.","It is blossom end rot. A serious disorder of tomato, pepper, cucumber and eggplant, blossom end rot is an environmental problem (not fungal) most often caused by uneven watering or by calcium deficiency. (These can be related; uneven watering can interfere with the uptake of calcium.) This common garden “disease” is often brought on by rapid growth from too much fertilizer, high salt levels or drought.
+
+Blossom end rot symptoms occur on both green and ripe fruits and is identified by water-soaked areas that gradually widen and mature into sunken, brown, leathery spots on the bottom end. In many cases, secondary pathogens, which appear as a black, fuzzy-like growth, attack the affected area and cause complete rotting of the fruit. Blossom end rot will not spread from plant to plant.
+
+Treatment
+Since this plant problem is physiological in nature, fungicides will not work as a control measure. We recommend the following:
+
+1. Choose resistant vegetable varieties whenever possible.
+2. Prevent problems by keeping soil evenly moist and by foliar spraying plants with a kelp or calcium solution.
+3. Adding high levels of calcium — bone meal, oyster shell or gypsum — to the soil at planting time usually prevents this problem from developing.
+4. A layer of mulch (straw, compost, grass ) will help conserve soil moisture during the hot, dry days of July and August.
+5. Foliar applications of Liquid Calcium 5% (1-2 Tbsp/ gallon of water) can be used to correct or prevent deficiencies of this essential nutrient. For best results, combine with a natural surfactant to increase adhesion and spray leaves to the point of run-off.
+6. Mulching plants will help conserve moisture and provide a more uniform water supply.
+7. Avoid using high nitrogen fertilizers which accelerate vegetative growth and reduce the uptake of calcium by plants. A large selection of balanced organic fertilizers are available at Planet Natural.","```json
+{
+    ""answer"": ""The disease shown in the image is known as Blossom End Rot. It is a common disorder in tomatoes and other fruiting plants, characterized by a sunken, dark lesion that forms on the blossom end of the fruit. This condition is typically caused by a calcium deficiency in the plant, often exacerbated by inconsistent watering or soil conditions."",
+    ""explanation"": ""Blossom End Rot is a physiological disorder rather than a disease caused by pathogens. To treat and prevent Blossom End Rot, ensure consistent watering, maintain proper soil pH, and consider using calcium-rich fertilizers or foliar sprays. Additionally, mulching around the base of the plant can help retain soil moisture and stabilize pH levels.""
+}
+```","The disease shown in the image is known as Blossom End Rot. It is a common disorder in tomatoes and other fruiting plants, characterized by a sunken, dark lesion that forms on the blossom end of the fruit. This condition is typically caused by a calcium deficiency in the plant, often exacerbated by inconsistent watering or soil conditions.","Blossom End Rot is a physiological disorder rather than a disease caused by pathogens. To treat and prevent Blossom End Rot, ensure consistent watering, maintain proper soil pH, and consider using calcium-rich fertilizers or foliar sprays. Additionally, mulching around the base of the plant can help retain soil moisture and stabilize pH levels."
+137,"question: What are all the scene text in the image?
+
+Please respond with a compact answer and provide an explanation for your answer.","Connecticut law of 1642<AND>If any man or woman be a witch -- that is, hath or consulteth with a familiar spirit -- they shall be put to death","```json
+{
+    ""answer"": ""Connecticut law of 1642. If any man or woman be a witch — that is, hath or consulteth with a familiar spirit — they shall be put to death."",
+    ""explanation"": ""The image contains a historical legal text from Connecticut in 1642 regarding the punishment for witchcraft.""
+}
+```","Connecticut law of 1642. If any man or woman be a witch — that is, hath or consulteth with a familiar spirit — they shall be put to death.",The image contains a historical legal text from Connecticut in 1642 regarding the punishment for witchcraft.
+138,"question: Should I add sugar when mixing egg and milk?
+
+Please respond with a compact answer and provide an explanation for your answer.",no,"```json
+{
+    ""answer"": ""Yes"",
+    ""explanation"": ""In the first step of the chocolate cake recipe, it shows mixing ingredients including sugar, eggs, and milk. This suggests that sugar should be added during this step to ensure even distribution and proper incorporation into the batter.""
+}
+```",Yes,"In the first step of the chocolate cake recipe, it shows mixing ingredients including sugar, eggs, and milk. This suggests that sugar should be added during this step to ensure even distribution and proper incorporation into the batter."
+139,"question: What is this disease (give short introduction) and how to treat it?
+
+Please respond with a compact answer and provide an explanation for your answer.","It is gray mold (Botrytis cinerea). Found on a wide range of plants (too many to mention), gray mold is a fungal disease that travels quickly through gardens, especially during damp, cool to mild weather. Disease symptoms appear as grayish colored soft, mushy spots on leaves, stems, flowers and on produce. Spots may become covered with a coating of gray fungus spores, especially if humidity is high. Fruit or plants shrivel and rot and often develop black, stone-like sclerotia — a compact mass of hardened fungal filaments — under rotted parts.
+
+Gray mold is often found near the soil surface or in the densest areas of the plant canopy. It develops on wilted flowers first, then spreads quickly to other parts of the plant. The disease may also occur in storage areas causing rotting of harvested fruits and vegetables.
+
+Botrytis blight overwinters on plants, in or on the soil, and as sclerotia. Spores develop when conditions are optimal, and are moved by wind or splashing water onto blossoms or young leaves, where they germinate and enter the plant. Spores require cool temperatures (45-60 F.) and high humidity (93% and above) to germinate. Germinating spores rarely penetrate green, healthy tissue directly, but can enter through wounds on growing plants. Cuttings are particularly susceptible to infection.
+
+Treatment
+1. Prune or stake plants to improve air circulation between plants. Make sure to disinfect your pruning equipment (one part bleach to 4 parts water) after each cut.
+2. If growing indoors use a small clip-on fan to improve air flow.
+3. Keep the soil under plants clean and rake up any fallen debris.
+4. Add a good amount of organic compost or mulch under plants. Mulches will prevent the fungal spores from splashing back up onto flowers and leaves.
+5. Water in the early morning hours, or use a soaker hose, to give plants time to dry out during the day.
+6. Do not compost infected plant leaves or stems, and thoroughly clean up garden areas in the fall to reduce over wintering sites for the fungal spores.
+7. Copper-Soap fungicides will help by protecting plants from disease spores. Apply at the start of flowering and continue every 7-10 days until harvest. Fungicidal sprays are especially warranted when weather forecasts predict a long period of cool, wet weather.
+8. Safely treat most fungal diseases, including Botrytis blight, with SERENADE Garden. This broad spectrum bio-fungicide uses a patented strain of Bacillus subtilis that is registered for organic use. Best of all, SERENADE is completely non-toxic to honey bees and beneficial insects.
+9. Mycostop, a biological fungicide approved for organic use, has shown suppression of the disease. Direct spray (5 gm/ 50 liters of water) to susceptible leaves, flowers and fruits to point of run-off. Apply every 2-3 weeks, or as needed depending on disease pressure.
+10. Green Cure Fungicide contains a patented formula of potassium bicarbonate — commonly used in food products — that kills many plant diseases on contact and provides up to 2 weeks of residual protection. At first sign of disease, mix 1-2 Tbsp/ gallon of water and apply to all exposed surfaces of the plant. For best protection, repeat at 1-2 week intervals until conditions are no longer favorable for disease development.","```json
+{
+    ""answer"": ""The disease shown in the image is likely Gray Mold (Botrytis cinerea), a common fungal infection that affects strawberries and many other plants. It is characterized by the gray, fuzzy growth on the fruit and can cause significant damage to the plant."",
+    ""explanation"": ""Gray Mold is caused by the fungus Botrytis cinerea, which thrives in cool, moist conditions. To treat Gray Mold, it is important to improve air circulation around the plants, remove infected plant material, and apply appropriate fungicides. Cultural practices such as proper spacing and avoiding overhead irrigation can also help prevent the disease.""
+}
+```","The disease shown in the image is likely Gray Mold (Botrytis cinerea), a common fungal infection that affects strawberries and many other plants. It is characterized by the gray, fuzzy growth on the fruit and can cause significant damage to the plant.","Gray Mold is caused by the fungus Botrytis cinerea, which thrives in cool, moist conditions. To treat Gray Mold, it is important to improve air circulation around the plants, remove infected plant material, and apply appropriate fungicides. Cultural practices such as proper spacing and avoiding overhead irrigation can also help prevent the disease."
+140,"question: Does the giraffe appear dangerous?
+
+Please respond with a compact answer and provide an explanation for your answer.",no,"```json
+{
+    ""answer"": ""No"",
+    ""explanation"": ""The giraffe appears calm and is interacting gently with the person, suggesting it is not dangerous.""
+}
+```",No,"The giraffe appears calm and is interacting gently with the person, suggesting it is not dangerous."
+141,"question: What is the answer to the bottom left equation?
+
+Please respond with a compact answer and provide an explanation for your answer.",12<OR>=12,"```json
+{
+    ""answer"": ""12"",
+    ""explanation"": ""The equation in the bottom left is 9 + 3. Adding these two numbers together gives 12.""
+}
+```",12,The equation in the bottom left is 9 + 3. Adding these two numbers together gives 12.
+142,"question: Can you give a short introduction to this movie?
+
+Please respond with a compact answer and provide an explanation for your answer.","Farewell My Concubine is a 1993 Chinese historical drama film directed by Chen Kaige, starring Leslie Cheung, Gong Li and Zhang Fengyi. Adapted for the screen by Lu Wei based on the novel by Lilian Lee, the film is set in a politically tumultuous 20th-century China, from the early days of the Republic of China to the aftermath of the Cultural Revolution. It chronicles the troubled relationships between two Peking opera actors and lifelong friends Cheng Dieyi (Cheung) and Duan Xiaolou (Zhang), and Xiaolou's wife Juxian (Gong).","```json
+{
+    ""answer"": ""This image appears to be from a traditional Chinese opera or theatrical performance. The performers are dressed in elaborate, colorful costumes and makeup, which are characteristic of classical Chinese theater. The setting includes richly decorated backdrops and traditional attire, suggesting a scene of cultural significance and historical reenactment."",
+    ""explanation"": ""The image shows multiple performers in traditional Chinese opera attire, which is indicative of a cultural or historical performance. The detailed costumes and makeup, along with the ornate backdrop, suggest a scene from a traditional Chinese opera or theatrical production.""
+}
+```","This image appears to be from a traditional Chinese opera or theatrical performance. The performers are dressed in elaborate, colorful costumes and makeup, which are characteristic of classical Chinese theater. The setting includes richly decorated backdrops and traditional attire, suggesting a scene of cultural significance and historical reenactment.","The image shows multiple performers in traditional Chinese opera attire, which is indicative of a cultural or historical performance. The detailed costumes and makeup, along with the ornate backdrop, suggest a scene from a traditional Chinese opera or theatrical production."
+143,"question: What will the girl on the right write on the board?
+
+Please respond with a compact answer and provide an explanation for your answer.",14<OR>=14,"```json
+{
+    ""answer"": ""9"",
+    ""explanation"": ""The girl on the right is solving the equation 11 - 2. Subtracting 2 from 11 gives 9.""
+}
+```",9,The girl on the right is solving the equation 11 - 2. Subtracting 2 from 11 gives 9.
+144,"question: What are all the Chinese scene text in the image?
+
+Please respond with a compact answer and provide an explanation for your answer.",马曳<AND>著<AND>每个人都有自己的困境<AND>但总会被光亮吸引<AND>身不由己地慢慢靠近,"```json
+{
+    ""answer"": ""城市与乡村的对话"",
+    ""explanation"": ""The visible Chinese text on the image is '城市与乡村的对话'.""
+}
+```",城市与乡村的对话,The visible Chinese text on the image is '城市与乡村的对话'.
+145,"question: Can you give a short introduction to this movie?
+
+Please respond with a compact answer and provide an explanation for your answer.","The Lord of the Rings: The Fellowship of the Ring is a 2001 epic fantasy adventure film directed by Peter Jackson from a screenplay by Fran Walsh, Philippa Boyens, and Jackson, based on 1954's The Fellowship of the Ring, the first volume of the novel The Lord of the Rings by J. R. R. Tolkien. The film is the first installment in The Lord of the Rings trilogy. It features an ensemble cast including Elijah Wood, Ian McKellen, Liv Tyler, Viggo Mortensen, Sean Astin, Cate Blanchett, John Rhys-Davies, Billy Boyd, Dominic Monaghan, Orlando Bloom, Christopher Lee, Hugo Weaving, Sean Bean, Ian Holm, and Andy Serkis.","```json
+{
+    ""answer"": ""This image is from the movie 'The Lord of the Rings: The Fellowship of the Ring.' The character shown is Frodo Baggins, played by Elijah Wood. The movie is the first installment in Peter Jackson's film trilogy based on J.R.R. Tolkien's novel of the same name. It follows Frodo Baggins as he embarks on a quest to destroy the One Ring and defeat the dark lord Sauron."",
+    ""explanation"": ""The image clearly shows a character from the 'The Lord of the Rings' series, and the iconic ring he is holding is a significant element of the story, which helps in identifying the movie.""
+}
+```","This image is from the movie 'The Lord of the Rings: The Fellowship of the Ring.' The character shown is Frodo Baggins, played by Elijah Wood. The movie is the first installment in Peter Jackson's film trilogy based on J.R.R. Tolkien's novel of the same name. It follows Frodo Baggins as he embarks on a quest to destroy the One Ring and defeat the dark lord Sauron.","The image clearly shows a character from the 'The Lord of the Rings' series, and the iconic ring he is holding is a significant element of the story, which helps in identifying the movie."
+146,"question: Can you give a short introduction to this painting?
+
+Please respond with a compact answer and provide an explanation for your answer.","Girl With A Pearl Earring (Dutch: Meisje met de parel) is an oil painting by Dutch Golden Age painter Johannes Vermeer, dated c. 1665. Going by various names over the centuries, it became known by its present title towards the end of the 20th century after the earring worn by the girl portrayed there. The work has been in the collection of the Mauritshuis in The Hague since 1902 and has been the subject of various literary and cinematic treatments.","```json
+{
+    ""answer"": ""The painting is a famous portrait known as 'Girl with a Pearl Earring' by Johannes Vermeer. It is a masterpiece of Dutch Golden Age painting, renowned for its delicate use of light and color to capture the subject's enigmatic expression."",
+    ""explanation"": ""The painting's title and the artist's name are well-known in art history, and the description highlights key elements such as the subject's attire, the use of light, and the overall mood of the artwork.""
+}
+```","The painting is a famous portrait known as 'Girl with a Pearl Earring' by Johannes Vermeer. It is a masterpiece of Dutch Golden Age painting, renowned for its delicate use of light and color to capture the subject's enigmatic expression.","The painting's title and the artist's name are well-known in art history, and the description highlights key elements such as the subject's attire, the use of light, and the overall mood of the artwork."
+147,"question: Does the shirt have a different color than the kite?
+
+Please respond with a compact answer and provide an explanation for your answer.",yes,"```json
+{
+    ""answer"": ""Yes"",
+    ""explanation"": ""The shirt is white, while the kite has multiple colors including green, blue, and red.""
+}
+```",Yes,"The shirt is white, while the kite has multiple colors including green, blue, and red."
+148,"question: How many people are sitting down?
+
+Please respond with a compact answer and provide an explanation for your answer.",one,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""There is one person sitting down, which is the elderly man on the couch.""
+}
+```",1,"There is one person sitting down, which is the elderly man on the couch."
+149,"question: What is the second step suggested?
+
+Please respond with a compact answer and provide an explanation for your answer.",identify your audience,"```json
+{
+    ""answer"": ""Identify your audience"",
+    ""explanation"": ""The second step suggested in the image for writing an SOP is to identify your audience.""
+}
+```",Identify your audience,The second step suggested in the image for writing an SOP is to identify your audience.
+150,"question: Can you give a short introduction to this person?
+
+Please respond with a compact answer and provide an explanation for your answer.","Confucius (/kənˈfjuːʃəs/ kən-FEW-shəs; Chinese: 孔夫子; pinyin: Kǒng Fūzǐ, ""Master Kǒng""; or commonly 孔子; Kǒngzǐ; c. 551 – c. 479 BCE) was a Chinese philosopher and politician of the Spring and Autumn period who is traditionally considered the paragon of Chinese sages. Confucius's teachings and philosophy underpin East Asian culture and society, remaining influential across China and East Asia to this day.","```json
+{
+    ""answer"": ""This statue likely represents Confucius, a renowned Chinese philosopher whose teachings have deeply influenced East Asian culture, philosophy, and society."",
+    ""explanation"": ""The figure is depicted with traditional attire and a long beard, which are characteristic features of representations of Confucius. The setting, with its ornate and colorful architecture, suggests a temple or cultural site dedicated to his memory.""
+}
+```","This statue likely represents Confucius, a renowned Chinese philosopher whose teachings have deeply influenced East Asian culture, philosophy, and society.","The figure is depicted with traditional attire and a long beard, which are characteristic features of representations of Confucius. The setting, with its ornate and colorful architecture, suggests a temple or cultural site dedicated to his memory."
+151,"question: How to cook this dish?
+
+Please respond with a compact answer and provide an explanation for your answer.","This dish is called ""Lime Chicken Soft Tacos"".
+
+Prep Time:
+20 mins
+Cook Time:
+30 mins
+Total Time:
+50 mins
+Yield:
+10 servings
+
+Ingredients
+1 ½ pounds skinless, boneless chicken breast meat - cubed
+
+2 green onions, chopped
+
+⅛ cup red wine vinegar
+
+½ lime, juiced
+
+2 cloves garlic, minced
+
+1 teaspoon dried oregano
+
+1 teaspoon white sugar
+
+½ teaspoon salt
+
+½ teaspoon ground black pepper
+
+10 (6 inch) flour tortillas
+
+1 tomato, diced
+
+¼ cup shredded lettuce
+
+¼ cup shredded Monterey Jack cheese
+
+¼ cup salsa
+
+Directions
+Step 1
+Sauté chicken in a medium saucepan over medium high heat until tender, about 15 to 20 minutes. Add green onions, vinegar, lime juice, garlic, oregano, sugar, salt, and pepper. Simmer over low heat for 10 minutes.
+Step 2
+Heat an iron skillet over medium heat. Place a tortilla in the pan, warm, and turn over to heat the other side. Repeat with remaining tortillas. Serve lime chicken mixture in warm tortillas topped with tomato, lettuce, cheese and salsa.","```json
+{
+    ""answer"": ""To cook this dish, follow these steps:"",
+    ""explanation"": ""This dish appears to be a type of Mexican-inspired meal, possibly a burrito or a taco salad. Here are the general steps to prepare it:\n1. Prepare the base: Start with a bed of lettuce or mixed greens.\n2. Add protein: Include cooked meat such as chicken, beef, or beans.\n3. Add vegetables: Include diced tomatoes, shredded cabbage, and sliced avocado or cucumber.\n4. Add cheese: Sprinkle shredded cheese over the top.\n5. Add tortilla: Place a folded tortilla on the side or on top of the salad.\n6. Add condiments: Include sour cream, salsa, or guacamole.\n7. Serve with lime: Add a slice of lime for extra flavor.""
+}
+```","To cook this dish, follow these steps:","This dish appears to be a type of Mexican-inspired meal, possibly a burrito or a taco salad. Here are the general steps to prepare it:
+1. Prepare the base: Start with a bed of lettuce or mixed greens.
+2. Add protein: Include cooked meat such as chicken, beef, or beans.
+3. Add vegetables: Include diced tomatoes, shredded cabbage, and sliced avocado or cucumber.
+4. Add cheese: Sprinkle shredded cheese over the top.
+5. Add tortilla: Place a folded tortilla on the side or on top of the salad.
+6. Add condiments: Include sour cream, salsa, or guacamole.
+7. Serve with lime: Add a slice of lime for extra flavor."
+152,"question: Can you give a short introduction to this movie?
+
+Please respond with a compact answer and provide an explanation for your answer.","The Shawshank Redemption is a 1994 American drama film written and directed by Frank Darabont, based on the 1982 Stephen King novella Rita Hayworth and Shawshank Redemption. The film tells the story of banker Andy Dufresne (Tim Robbins), who is sentenced to life in Shawshank State Penitentiary for the murders of his wife and her lover, despite his claims of innocence. Over the following two decades, he befriends a fellow prisoner, contraband smuggler Ellis ""Red"" Redding (Morgan Freeman), and becomes instrumental in a money laundering operation led by the prison warden Samuel Norton (Bob Gunton). William Sadler, Clancy Brown, Gil Bellows, and James Whitmore appear in supporting roles.","```json
+{
+    ""answer"": ""This image is from the movie 'Platoon' directed by Oliver Stone. The film is a war drama that depicts the experiences of a young soldier during the Vietnam War. It is known for its intense and realistic portrayal of the horrors of war and the psychological impact on the soldiers involved."",
+    ""explanation"": ""The image shows a man in a military uniform, likely a soldier, resting or leaning against a large object, possibly a tank or armored vehicle. The setting and attire suggest a military context, which aligns with the theme of the movie 'Platoon'.""
+}
+```",This image is from the movie 'Platoon' directed by Oliver Stone. The film is a war drama that depicts the experiences of a young soldier during the Vietnam War. It is known for its intense and realistic portrayal of the horrors of war and the psychological impact on the soldiers involved.,"The image shows a man in a military uniform, likely a soldier, resting or leaning against a large object, possibly a tank or armored vehicle. The setting and attire suggest a military context, which aligns with the theme of the movie 'Platoon'."
+153,"question: What is this disease (give short introduction) and how to treat it?
+
+Please respond with a compact answer and provide an explanation for your answer.","It is Brown rot (Monilinia fructicola), the most common fungal disease affecting the blossoms and fruit of almonds, apricots, cherries, peaches and plums. It overwinters in mummified fruit (on the tree and on the ground) and infected twigs.
+
+The disease first infects blossoms in spring and grows back into the small branches to cause cankers that can kill stems. Large numbers of flower-bearing stems are killed when the disease is severe. Dead flowers often remain attached into the summer. Developing or mature fruits show circular or brown spots that spread rapidly over the surface and light gray masses of spores are produced on the rotted areas. Rotted tissue remains relatively firm and dry.
+
+Brown rot spores are carried by wind, rain and insects to the open or unopened blossoms and young shoots. If water is present — either from rain, dew or watering — on the flower surface the spores can germinate and penetrate the plant. Disease development takes place over a wide temperature range and flowers can be infected from the time buds open until petals fall. Under favorable conditions, brown rot spreads quickly and an entire crop can be completely destroyed on the tree.
+
+Treatment
+1. Choose resistant varieties whenever possible.
+2. Prompt removal and destruction of infected plant parts helps breaks the life cycle of the disease in individual trees and small orchards, and may be sufficient to keep brown rot below damaging levels.
+3. It is important to rake up and remove any fallen fruit or debris from under trees.
+4. Prune trees occasionally to improve air circulation. Also, water from below to keep from wetting blossoms, foliage and fruit.
+5. Use Tanglefoot® Pruning Sealer to seal all cuts and wounds and protect against insects and disease organisms.
+6. Ready to use copper fungicides or sulfur powders should be applied weekly to infected trees starting when the blossoms are just beginning to open and continuing throughout the growing season. If at all possible, time applications so that 12 hours of dry weather follows application.
+7. Organocide® Plant Doctor is an earth-friendly systemic fungicide that works its way through the entire plant to combat a large number of diseases on ornamentals, turf, fruit and more. Apply as a foliar spray (1 tsp/ gallon of water) to combat this destructive stone fruit problem.
+8. Containing sulfur and pyrethrins, Bonide® Orchard Spray is a safe, one-hit concentrate for insect attacks and fungal problems. For best results, apply as a protective spray (2.5 oz/ gallon) early in the season. If disease, insects or wet weather are present, mix 5 oz in one gallon of water. Thoroughly spray all parts of the plant, especially new shoots.","```json
+{
+    ""answer"": ""The disease depicted in the image appears to be a type of fungal infection known as 'sooty blotch and flyspeck'. This condition is characterized by the presence of dark spots and blotches on the fruit, which can affect the appearance and marketability of the produce."",
+    ""explanation"": ""Sooty blotch and flyspeck are caused by various fungi that thrive in humid conditions. To treat this disease, it is important to maintain good orchard hygiene, including pruning to improve air circulation, and using appropriate fungicides as part of an integrated pest management strategy. Regular monitoring and timely application of treatments are essential to control the spread of the disease.""
+}
+```","The disease depicted in the image appears to be a type of fungal infection known as 'sooty blotch and flyspeck'. This condition is characterized by the presence of dark spots and blotches on the fruit, which can affect the appearance and marketability of the produce.","Sooty blotch and flyspeck are caused by various fungi that thrive in humid conditions. To treat this disease, it is important to maintain good orchard hygiene, including pruning to improve air circulation, and using appropriate fungicides as part of an integrated pest management strategy. Regular monitoring and timely application of treatments are essential to control the spread of the disease."
+154,"question: What should I do after kneading the dough, before dividing it into pieces?
+
+Please respond with a compact answer and provide an explanation for your answer.",warm place<AND>1 hour,"```json
+{
+    ""answer"": ""put in warm place"",
+    ""explanation"": ""After kneading the dough, you should let it rest in a warm place for about an hour before dividing it into pieces.""
+}
+```",put in warm place,"After kneading the dough, you should let it rest in a warm place for about an hour before dividing it into pieces."
+155,"question: Where is this photo taken?
+
+Please respond with a compact answer and provide an explanation for your answer.",qatar,"```json
+{
+    ""answer"": ""soccer field"",
+    ""explanation"": ""The photo shows a group of soccer players celebrating with a trophy, which is typically done on a soccer field.""
+}
+```",soccer field,"The photo shows a group of soccer players celebrating with a trophy, which is typically done on a soccer field."
+156,"question: What are the appliances in the kitchen in this floorplan?
+
+Please respond with a compact answer and provide an explanation for your answer.",oven<AND>dishwasher,"```json
+{
+    ""answer"": ""oven"",
+    ""explanation"": ""The floorplan explicitly labels an 'oven' within the kitchen area.""
+}
+```",oven,The floorplan explicitly labels an 'oven' within the kitchen area.
+157,"question: What should we add in the third step?
+
+Please respond with a compact answer and provide an explanation for your answer.",milk,"```json
+{
+    ""answer"": ""milk"",
+    ""explanation"": ""In the third step of the pancake recipe, the image shows a carton of milk being added to the mixture, indicating that milk is the ingredient to be added at this stage.""
+}
+```",milk,"In the third step of the pancake recipe, the image shows a carton of milk being added to the mixture, indicating that milk is the ingredient to be added at this stage."
+158,"question: Can you explain this meme?
+
+Please respond with a compact answer and provide an explanation for your answer.","This meme is poking fun at how a student's handwriting deteriorates during an exam. The first two pages show neat and legible handwriting, the middle page shows slightly messier handwriting, and the last two pages show completely illegible scribbles. This is likely due to the student becoming tired or rushed as the exam progresses.","```json
+{
+    ""answer"": ""This meme humorously illustrates the deterioration of handwriting quality over the course of writing an exam. The first two pages show relatively neat and legible handwriting, which progressively degrades into barely readable scribbles by the middle and last two pages. This reflects a common experience where students' handwriting becomes messier as they tire or rush through the exam."",
+    ""explanation"": ""The meme is structured with three sections: 'First two pages,' 'Middle pages,' and 'Last two pages,' each showing a sample of handwriting. The progression from neat to messy handwriting is used to comedically highlight the strain and fatigue experienced during exams.""
+}
+```","This meme humorously illustrates the deterioration of handwriting quality over the course of writing an exam. The first two pages show relatively neat and legible handwriting, which progressively degrades into barely readable scribbles by the middle and last two pages. This reflects a common experience where students' handwriting becomes messier as they tire or rush through the exam.","The meme is structured with three sections: 'First two pages,' 'Middle pages,' and 'Last two pages,' each showing a sample of handwriting. The progression from neat to messy handwriting is used to comedically highlight the strain and fatigue experienced during exams."
+159,"question: Who is the person in the bottom right?
+
+Please respond with a compact answer and provide an explanation for your answer.",Jamie Dornan,"```json
+{
+    ""answer"": ""Drew Barrymore"",
+    ""explanation"": ""The person in the bottom right is Drew Barrymore, recognizable from her distinctive features and hairstyle.""
+}
+```",Drew Barrymore,"The person in the bottom right is Drew Barrymore, recognizable from her distinctive features and hairstyle."
+160,"question: Is this apple organic?
+
+Please respond with a compact answer and provide an explanation for your answer.",yes,"```json
+{
+    ""answer"": ""Yes"",
+    ""explanation"": ""The apple has a sticker that says 'FUJI ORGANIC' and 'USA', indicating that it is an organic apple.""
+}
+```",Yes,"The apple has a sticker that says 'FUJI ORGANIC' and 'USA', indicating that it is an organic apple."
+161,"question: Why are the persons wearing black clothes? Answer it and give the rationale.
+
+Please respond with a compact answer and provide an explanation for your answer.",They are going to a funeral. I think so because it is traditional for people to wear black to a funeral.,"```json
+{
+    ""answer"": ""They are likely attending a funeral or a memorial service."",
+    ""explanation"": ""The group of people is wearing black clothes, which is commonly associated with mourning and respect for the deceased. The presence of several cars and the somber atmosphere further suggest that this is a funeral procession.""
+}
+```",They are likely attending a funeral or a memorial service.,"The group of people is wearing black clothes, which is commonly associated with mourning and respect for the deceased. The presence of several cars and the somber atmosphere further suggest that this is a funeral procession."
+162,"question: Is this airplane taking off or landing?
+
+Please respond with a compact answer and provide an explanation for your answer.",taking off,"```json
+{
+    ""answer"": ""landing"",
+    ""explanation"": ""The airplane is landing because the landing gear is deployed and it is close to the runway.""
+}
+```",landing,The airplane is landing because the landing gear is deployed and it is close to the runway.
+163,"question: Where are the persons? Answer it and give the rationale.
+
+Please respond with a compact answer and provide an explanation for your answer.","They are in a college classroom. I think so because he young woman appears to be college age, and they are surrounded by desks and chairs.","```json
+{
+    ""answer"": ""in a pub"",
+    ""explanation"": ""The presence of a bar counter, glasses, and the general ambiance suggest that the individuals are in a pub.""
+}
+```",in a pub,"The presence of a bar counter, glasses, and the general ambiance suggest that the individuals are in a pub."
+164,"question: What is x in the equation?
+
+Please respond with a compact answer and provide an explanation for your answer.",0.75<OR>=0.75<OR>3/4,"```json
+{
+    ""answer"": ""3"",
+    ""explanation"": ""To solve for x in the equation 8x + 11 = 4x + 14, follow these steps:\n1. Subtract 4x from both sides: 8x + 11 - 4x = 4x + 14 - 4x\n2. Simplify: 4x + 11 = 14\n3. Subtract 11 from both sides: 4x + 11 - 11 = 14 - 11\n4. Simplify: 4x = 3\n5. Divide both sides by 4: 4x / 4 = 3 / 4\n6. Simplify: x = 3/4\nTherefore, x = 3.""
+}
+```",3,"To solve for x in the equation 8x + 11 = 4x + 14, follow these steps:
+1. Subtract 4x from both sides: 8x + 11 - 4x = 4x + 14 - 4x
+2. Simplify: 4x + 11 = 14
+3. Subtract 11 from both sides: 4x + 11 - 11 = 14 - 11
+4. Simplify: 4x = 3
+5. Divide both sides by 4: 4x / 4 = 3 / 4
+6. Simplify: x = 3/4
+Therefore, x = 3."
+165,"question: What type of currency does this banknote represent?
+
+Please respond with a compact answer and provide an explanation for your answer.",Swede<OR>Kronor,"```json
+{
+    ""answer"": ""Russian Ruble"",
+    ""explanation"": ""The banknote has the number '1000' and features a portrait, which are indicative of Russian Ruble banknotes.""
+}
+```",Russian Ruble,"The banknote has the number '1000' and features a portrait, which are indicative of Russian Ruble banknotes."
+166,"question: How to cook this dish?
+
+Please respond with a compact answer and provide an explanation for your answer.","This dish is called ""Strawberry Rhubarb Pie"". This strawberry rhubarb pie is a favorite springtime dessert in our house. The filling has a sweet-tart flavor; bake in your favorite pie crust and serve with vanilla ice cream.
+
+Prep Time:
+20 mins
+Cook Time:
+35 mins
+Additional Time:
+30 mins
+Total Time:
+1 hr 25 mins
+Servings:
+8
+Yield:
+1 9-inch pie
+
+ Ingredients
+
+    1 cup white sugar
+
+    ½ cup all-purpose flour
+
+    1 pound rhubarb, cut into 1/4 inch slices
+
+    2 pints strawberries, hulled and quartered
+
+    1 recipe pastry for a 9 inch double crust pie
+
+    2 tablespoons butter
+
+    1 large egg yolk
+
+    2 tablespoons white sugar
+
+ Directions
+
+Step 1
+    Preheat oven to 400 degrees F (200 degrees C).
+
+Step 2
+    In a large bowl, mix flour and sugar. 
+
+Step 3
+    Add strawberries and chopped rhubarb. Toss with sugar and flour and let stand for 30 minutes. 
+
+Step 4
+    Pour filling into prepared pie crust. Dot top with butter, and cover with top crust. Seal edges of top and bottom crust with water. 
+
+Step 5
+    Apply yolk to top of pie, using a pastry brush. 
+
+Step 6
+    Sprinkle with sugar. 
+
+Step 7
+    Cut small holes in top to let steam escape. 
+
+Step 8
+    Bake at 400 degrees F (200 degrees C), for 35 to 40 minutes, or until bubbly and brown. Cool on rack. 
+
+Step 9
+    Enjoy! ","```json
+{
+    ""answer"": ""To cook this strawberry pie, follow these steps:"",
+    ""explanation"": ""Prepare the pie crust by rolling out the dough and placing it in a pie dish. Fill the crust with a mixture of fresh strawberries and sugar. Create a lattice top with strips of dough. Bake in the oven at 375°F (190°C) for about 45 minutes or until the crust is golden brown and the filling is bubbly.""
+}
+```","To cook this strawberry pie, follow these steps:",Prepare the pie crust by rolling out the dough and placing it in a pie dish. Fill the crust with a mixture of fresh strawberries and sugar. Create a lattice top with strips of dough. Bake in the oven at 375°F (190°C) for about 45 minutes or until the crust is golden brown and the filling is bubbly.
