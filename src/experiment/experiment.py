@@ -279,7 +279,7 @@ def _run_single_task(original_idx: int, task_config: dict, total: int, label: st
         result["original_index"] = original_idx
         result["status"] = "success"
         eval_results = result.get("evaluation", {})
-        accuracy = eval_results.get("accuracy", eval_results.get("binary_accuracy", "N/A"))
+        accuracy = eval_results.get("accuracy", "N/A")
         logger.info(f"{prefix}[{original_idx+1}/{total}] Completed: {task_name} - Accuracy: {accuracy}")
         return result
     except Exception as e:

@@ -20,9 +20,9 @@ RMSE = "rmse"
 SPEARMAN_CORR = "spearman_correlation"
 PEARSON_CORR = "pearson_correlation"
 
-# Prefixed metric keys for open-ended evaluation (overlapping fields)
-BINARY_ACCURACY = "binary_accuracy"
-RANKED_ACCURACY = "ranked_accuracy"
+# Metric keys for open-ended evaluation
+NORMALIZED_MAE = "normalized_mae"
+QWK = "qwk"
 
 # Evaluation prompt placeholders
 QUESTION_PLACEHOLDER = "question"

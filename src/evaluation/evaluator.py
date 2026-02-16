@@ -18,7 +18,7 @@ from .evaluation_constants import (
     PRECISION_MICRO, RECALL_MICRO, F1_MICRO,
     PRECISION_MACRO, RECALL_MACRO, F1_MACRO,
     MAE, MSE, RMSE, SPEARMAN_CORR, PEARSON_CORR,
-    BINARY_ACCURACY, RANKED_ACCURACY,
+    NORMALIZED_MAE, QWK,
 )
 
 logger = get_logger(__name__)
@@ -344,11 +344,15 @@ class Evaluator:
         Evaluate open-ended questions using LLM-as-Judge.
         
         Assumes binary_prediction column contains 1 (correct) or 0 (incorrect).
-        Assumes ranked_prediction column contains integer scores.
-        All expected labels are 1 (correct), so accuracy = mean(binary_prediction).
+        Assumes ranked_prediction column contains integer scores (0 to rank_max).
         
-        Returns combined binary and ranked metrics.
+        Returns:
+            - accuracy: proportion of correct predictions (from binary judgments)
+            - normalized_mae: 1 - MAE/rank_max (0 = worst, 1 = perfect)
+            - qwk: Quadratic Weighted Kappa between ranked predictions and perfect scores
         """
+        from sklearn.metrics import cohen_kappa_score
+        
         # Process predictions with LLM-as-Judge
         self._process_open_ended_predictions()
         
@@ -360,17 +364,51 @@ class Evaluator:
             logger.warning(f"Column '{RANKED_PREDICTION_COLUMN}' not found after processing, using placeholder")
             self.df[RANKED_PREDICTION_COLUMN] = 0
         
-        # Binary evaluation: accuracy = mean of binary_prediction (all labels assumed to be 1)
+        # Accuracy: proportion judged correct (from binary predictions)
         binary_preds = self.df[BINARY_PREDICTION_COLUMN].astype(float)
-        binary_accuracy = binary_preds.mean() if len(binary_preds) > 0 else 0.0
+        accuracy = binary_preds.mean() if len(binary_preds) > 0 else 0.0
         
-        # Ranked evaluation: compute mean score
-        ranked_preds = self.df[RANKED_PREDICTION_COLUMN].astype(float)
-        ranked_mean = ranked_preds.mean() if len(ranked_preds) > 0 else 0.0
+        # Ranked predictions and ideal labels (all should be rank_max = perfect)
+        rank_max = self.evaluation_config.rank_max
+        ranked_preds = self.df[RANKED_PREDICTION_COLUMN].astype(float).values
+        ranked_labels = np.full(len(ranked_preds), rank_max, dtype=float)
+        
+        # Normalized MAE: 1 - mean(|pred - label|) / rank_max
+        if len(ranked_preds) > 0 and rank_max > 0:
+            errors = ranked_preds - ranked_labels
+            mae = np.mean(np.abs(errors))
+            mse = np.mean(errors ** 2)
+            rmse = np.sqrt(mse)
+            normalized_mae = 1.0 - mae / rank_max
+        else:
+            normalized_mae = 0.0
+            mae = 0.0
+            mse = 0.0
+            rmse = 0.0
+        
+        # QWK: Quadratic Weighted Kappa
+        if len(ranked_preds) > 0:
+            ranked_preds_int = np.clip(np.round(ranked_preds), 0, rank_max).astype(int)
+            ranked_labels_int = ranked_labels.astype(int)
+            try:
+                qwk = cohen_kappa_score(
+                    ranked_labels_int, ranked_preds_int,
+                    weights='quadratic',
+                    labels=list(range(rank_max + 1)),
+                )
+            except (ValueError, ZeroDivisionError):
+                logger.warning("Could not compute QWK, defaulting to 0.0")
+                qwk = 0.0
+        else:
+            qwk = 0.0
         
         return {
-            BINARY_ACCURACY: binary_accuracy,
-            RANKED_ACCURACY: ranked_mean,
+            ACCURACY: accuracy,
+            MAE: mae,
+            MSE: mse,
+            RMSE: rmse,
+            NORMALIZED_MAE: normalized_mae,
+            QWK: qwk,
         }
     
     def _evaluate_ranking(self) -> dict[str, float]:
@@ -378,9 +416,10 @@ class Evaluator:
         Evaluate ranking/ordinal questions.
         
         Works for both discrete ordinal labels (e.g., 0-5) and continuous scores (e.g., 0.0-1.0).
-        Returns MAE, MSE, RMSE, Spearman correlation, and Pearson correlation.
+        Returns MAE, MSE, RMSE, Spearman correlation, Pearson correlation, and QWK.
         """
         from scipy.stats import spearmanr, pearsonr
+        from sklearn.metrics import cohen_kappa_score
         
         # Parse predictions and labels as numeric
         y_true = []
@@ -402,6 +441,7 @@ class Evaluator:
                 RMSE: float('nan'),
                 SPEARMAN_CORR: float('nan'),
                 PEARSON_CORR: float('nan'),
+                QWK: float('nan'),
             }
         
         y_true = np.array(y_true)
@@ -421,6 +461,17 @@ class Evaluator:
             spearman_corr = float('nan')
             pearson_corr = float('nan')
         
+        # Calculate QWK (Quadratic Weighted Kappa)
+        y_true_int = np.round(y_true).astype(int)
+        y_pred_int = np.round(y_pred).astype(int)
+        all_labels = list(range(min(y_true_int.min(), y_pred_int.min()),
+                                max(y_true_int.max(), y_pred_int.max()) + 1))
+        try:
+            qwk = cohen_kappa_score(y_true_int, y_pred_int, weights='quadratic', labels=all_labels)
+        except (ValueError, ZeroDivisionError):
+            logger.warning("Could not compute QWK for ranking, defaulting to 0.0")
+            qwk = 0.0
+        
         # Also calculate accuracy for discrete ordinal (rounded match)
         accuracy = self._calculate_accuracy()
         
@@ -431,6 +482,7 @@ class Evaluator:
             RMSE: rmse,
             SPEARMAN_CORR: spearman_corr if not np.isnan(spearman_corr) else 0.0,
             PEARSON_CORR: pearson_corr if not np.isnan(pearson_corr) else 0.0,
+            QWK: qwk,
         }
     
     def evaluate(self) -> dict[str, Any]:
@@ -489,7 +541,7 @@ def evaluate(
         Dict with evaluation metrics appropriate for the question type:
         - CATEGORICAL_CLOSE_ENDED: accuracy, micro/macro precision, recall, F1
         - CONSTRAINED: accuracy
-        - OPEN_ENDED: binary_accuracy, ranked_accuracy (via LLM-as-Judge)
+        - OPEN_ENDED: accuracy, normalized_mae, qwk (via LLM-as-Judge)
         - RANKING: accuracy, MAE, MSE, RMSE, Spearman, Pearson
     """
     evaluator = Evaluator(

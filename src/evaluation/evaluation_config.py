@@ -16,7 +16,7 @@ from .evaluation_constants import (
 
 def _default_judge_llm_config() -> LLMConfig:
     """Factory function for default judge LLM config."""
-    return LLMConfig(model=LLMModel.GPT_4O_MINI)
+    return LLMConfig(model=LLMModel.GPT_5_NANO)
 
 
 DEFAULT_EVALUATION_PROMPT = f"""You are an expert evaluator. Your task is to judge whether a model's prediction correctly answers the given question.
@@ -71,7 +71,7 @@ class EvaluationConfig:
         if self.judge_llm_config is None:
             # Default to a cheaper model for evaluation
             self.judge_llm_config = LLMConfig(
-                model=LLMModel.GPT_4O_MINI,
+                model=LLMModel.GPT_5_NANO,
                 max_tokens=1024,
                 temperature=0.0,
             )
