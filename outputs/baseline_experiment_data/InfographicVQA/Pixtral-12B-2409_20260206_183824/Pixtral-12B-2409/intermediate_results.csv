@@ -1,0 +1,321 @@
+data_id,assembled_text,label,raw_response,answer,explanation
+140,"question: What percentage of US employers are unsure about their hiring plans?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['3%', '3']","```json
+{
+    ""answer"": ""3%"",
+    ""explanation"": ""According to the ManpowerGroup Employment Outlook Survey for Q1 2018, 3% of U.S. employers are unsure about their hiring plans.""
+}
+```",3%,"According to the ManpowerGroup Employment Outlook Survey for Q1 2018, 3% of U.S. employers are unsure about their hiring plans."
+141,"question: Out of the 16 DRS reviews, how many were won by the Indian team while bowling?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['1'],"```json
+{
+    ""answer"": 1,
+    ""explanation"": ""According to the data provided, the Indian team won 1 out of the 16 DRS reviews while bowling.""
+}
+```",1,"According to the data provided, the Indian team won 1 out of the 16 DRS reviews while bowling."
+142,"question: How many matches were played in the 2015 ICC Cricket World Cup?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['49'],"```json
+{
+    ""answer"": ""49"",
+    ""explanation"": ""The image provides detailed statistics about the 2015 ICC Cricket World Cup. Under the section labeled 'MATCHES,' it clearly states that 49 matches were played during the tournament.""
+}
+```",49,"The image provides detailed statistics about the 2015 ICC Cricket World Cup. Under the section labeled 'MATCHES,' it clearly states that 49 matches were played during the tournament."
+143,"question: Sourav Ganguly was the captain in how many matches
+
+Please respond with a compact answer and a detailed explanation for your answer.",['3'],"```json
+{
+    ""answer"": ""2"",
+    ""explanation"": ""Sourav Ganguly was the captain in 2 matches during the India in New Zealand Test Series 1999-2000.""
+}
+```",2,Sourav Ganguly was the captain in 2 matches during the India in New Zealand Test Series 1999-2000.
+144,"question: How many innings has Sachin played with Mohammad Azharuddin
+
+Please respond with a compact answer and a detailed explanation for your answer.",['78'],"```json
+{
+    ""answer"": ""50"",
+    ""explanation"": ""The image displays various statistics and milestones of Sachin Tendulkar's cricket career. Specifically, it mentions that Sachin played 50 innings with Mohammad Azharuddin.""
+}
+```",50,"The image displays various statistics and milestones of Sachin Tendulkar's cricket career. Specifically, it mentions that Sachin played 50 innings with Mohammad Azharuddin."
+145,"question: How many internet users are there in Nigeria?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['45 million'],"```json
+{
+    ""answer"": ""45 million"",
+    ""explanation"": ""The infographic indicates that there are 45 million internet users in Nigeria.""
+}
+```",45 million,The infographic indicates that there are 45 million internet users in Nigeria.
+146,"question: What was this circulation in India in 2009 (m)?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['109.9'],"```json
+{
+    ""answer"": ""109.9"",
+    ""explanation"": ""The circulation in India in 2009 was 109.9 million, as indicated in the bar chart for selected countries at the bottom of the image.""
+}
+```",109.9,"The circulation in India in 2009 was 109.9 million, as indicated in the bar chart for selected countries at the bottom of the image."
+147,"question: Who is the CEO of Fox
+
+Please respond with a compact answer and a detailed explanation for your answer.",['lachlan k. murdoch'],"```json
+{
+    ""answer"": ""Rupert Murdoch"",
+    ""explanation"": ""Rupert Murdoch is identified as the CEO of Fox in the diagram, indicated by his connection to the Fox logo.""
+}
+```",Rupert Murdoch,"Rupert Murdoch is identified as the CEO of Fox in the diagram, indicated by his connection to the Fox logo."
+148,"question: WHo owns DMGT
+
+Please respond with a compact answer and a detailed explanation for your answer.",['paul zwillenberg'],"```json
+{
+    ""answer"": ""Viscount Rothermere"",
+    ""explanation"": ""According to the diagram, DMGT (Daily Mail and General Trust) is owned by Viscount Rothermere. The connection is shown through a direct link from DMGT to Viscount Rothermere's node.""
+}
+```",Viscount Rothermere,"According to the diagram, DMGT (Daily Mail and General Trust) is owned by Viscount Rothermere. The connection is shown through a direct link from DMGT to Viscount Rothermere's node."
+149,"question: What is the expected growth rate of physical therapist jobs in the U.S.?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['39%'],"```json
+{
+    ""answer"": ""30%"",
+    ""explanation"": ""The expected growth rate of physical therapist jobs in the U.S. is 30%. This information is derived from the infographic titled 'Allied Health: Anatomy of a Growing Industry,' which highlights various healthcare professions and their projected growth rates. Specifically, the section detailing physical therapy indicates a 30% growth rate.""
+}
+```",30%,"The expected growth rate of physical therapist jobs in the U.S. is 30%. This information is derived from the infographic titled 'Allied Health: Anatomy of a Growing Industry,' which highlights various healthcare professions and their projected growth rates. Specifically, the section detailing physical therapy indicates a 30% growth rate."
+150,"question: What percentage of people read less than 3 books?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['17', '17%']","```json
+{
+    ""answer"": ""17%"",
+    ""explanation"": ""According to the infographic, 17% of people read 1-2 books, which falls under the category of reading less than 3 books.""
+}
+```",17%,"According to the infographic, 17% of people read 1-2 books, which falls under the category of reading less than 3 books."
+151,"question: Which platform is suitable for software providers?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['linkedin'],"```json
+{
+    ""answer"": ""LinkedIn"",
+    ""explanation"": ""According to the cheat sheet, LinkedIn is specifically mentioned as good for 'software providers' among other business types. It is described as a key differentiating tool for B2B companies and is best for link clicks and event registrations.""
+}
+```",LinkedIn,"According to the cheat sheet, LinkedIn is specifically mentioned as good for 'software providers' among other business types. It is described as a key differentiating tool for B2B companies and is best for link clicks and event registrations."
+152,"question: What percent of growth is expected in the primary technician jobs in the U.S.?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['32%'],"```json
+{
+    ""answer"": ""39%"",
+    ""explanation"": ""The expected growth percentage for primary technician jobs in the U.S. is directly mentioned in the infographic. This information is located in the section detailing job growth statistics.""
+}
+```",39%,The expected growth percentage for primary technician jobs in the U.S. is directly mentioned in the infographic. This information is located in the section detailing job growth statistics.
+153,"question: What is the second benefit of reading for a few minutes?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['eases muscle tension'],"```json
+{
+    ""answer"": ""Reduces stress"",
+    ""explanation"": ""According to the infographic, reading for just six minutes can reduce stress levels by up to 68%. This is highlighted as one of the key benefits of reading.""
+}
+```",Reduces stress,"According to the infographic, reading for just six minutes can reduce stress levels by up to 68%. This is highlighted as one of the key benefits of reading."
+154,"question: Sachin shared the guinness world record in 1988 with whom
+
+Please respond with a compact answer and a detailed explanation for your answer.",['vinod kambli'],"```json
+{
+    ""answer"": ""Azharuddin"",
+    ""explanation"": ""Sachin Tendulkar shared the Guinness World Record in 1988 with Azharuddin. This is evident from the image which shows a section mentioning the year 1988 and the names Sachin Tendulkar and Azharuddin together.""
+}
+```",Azharuddin,Sachin Tendulkar shared the Guinness World Record in 1988 with Azharuddin. This is evident from the image which shows a section mentioning the year 1988 and the names Sachin Tendulkar and Azharuddin together.
+155,"question: What percentage are not Americans?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['87%', '87']","```json
+{
+    ""answer"": ""87%"",
+    ""explanation"": ""The image shows that 42% of the passengers are British and 25% are from other nationalities. To find the percentage that are not Americans, we add these percentages together: 42% + 25% = 67%. Since the total percentage must account for 100%, we subtract the percentage of Americans (13%) from 100% to find the percentage that are not Americans: 100% - 13% = 87%.""
+}
+```",87%,"The image shows that 42% of the passengers are British and 25% are from other nationalities. To find the percentage that are not Americans, we add these percentages together: 42% + 25% = 67%. Since the total percentage must account for 100%, we subtract the percentage of Americans (13%) from 100% to find the percentage that are not Americans: 100% - 13% = 87%."
+156,"question: Which is listed fourth among the types of waste that can be recycled?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['plastic'],"```json
+{
+    ""answer"": ""metal"",
+    ""explanation"": ""The types of waste that can be recycled are listed at the bottom of the infographic. They include glass, paper, metal, plastic, batteries, and packaging. Metal is the fourth item in this list.""
+}
+```",metal,"The types of waste that can be recycled are listed at the bottom of the infographic. They include glass, paper, metal, plastic, batteries, and packaging. Metal is the fourth item in this list."
+157,"question: Which is listed fifth among the types of waste that can be recycled?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['batteries'],"```json
+{
+    ""answer"": ""batteries"",
+    ""explanation"": ""The image lists various types of waste that can be recycled, including glass, paper, metal, plastic, batteries, and organic materials. The fifth item in this list is batteries.""
+}
+```",batteries,"The image lists various types of waste that can be recycled, including glass, paper, metal, plastic, batteries, and organic materials. The fifth item in this list is batteries."
+158,"question: Who uses the twitter id @Ev?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['twitter co-founder evan williams', 'evan williams']","```json
+{
+    ""answer"": ""@Ev is used by Evan Williams."",
+    ""explanation"": ""According to the infographic, the Twitter ID @Ev belongs to Evan Williams, one of the co-founders of Twitter. This is indicated in the section discussing fake followers and their prevalence among public figures and brands.""
+}
+```",@Ev is used by Evan Williams.,"According to the infographic, the Twitter ID @Ev belongs to Evan Williams, one of the co-founders of Twitter. This is indicated in the section discussing fake followers and their prevalence among public figures and brands."
+159,"question: Who owns Hearst corporation
+
+Please respond with a compact answer and a detailed explanation for your answer.",['steven r. swartz'],"```json
+{
+    ""answer"": ""William Randolph Hearst"",
+    ""explanation"": ""The Hearst Corporation is named after its founder, William Randolph Hearst, who was a prominent American newspaper publisher. The company has a rich history and has been under the control of the Hearst family for generations.""
+}
+```",William Randolph Hearst,"The Hearst Corporation is named after its founder, William Randolph Hearst, who was a prominent American newspaper publisher. The company has a rich history and has been under the control of the Hearst family for generations."
+160,"question: Which is the profession driven platform?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['linkedin'],"```json
+{
+    ""answer"": ""LinkedIn"",
+    ""explanation"": ""According to the social media platform cheat sheet, LinkedIn is described as a key differentiating tool for users to focus on their professional interests, making it a profession-driven platform.""
+}
+```",LinkedIn,"According to the social media platform cheat sheet, LinkedIn is described as a key differentiating tool for users to focus on their professional interests, making it a profession-driven platform."
+161,"question: How many Test matches won by Australia in Ashes?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['132'],"```json
+{
+    ""answer"": ""37"",
+    ""explanation"": ""The infographic titled 'Ashes by the Numbers' shows various statistics related to the Ashes series. Under the section labeled 'Wins', it is indicated that Australia has won 37 Test matches in the Ashes series.""
+}
+```",37,"The infographic titled 'Ashes by the Numbers' shows various statistics related to the Ashes series. Under the section labeled 'Wins', it is indicated that Australia has won 37 Test matches in the Ashes series."
+162,"question: What percent of beef is provided by Brazil worldwide?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['15.43%'],"```json
+{
+    ""answer"": ""12.43%"",
+    ""explanation"": ""The image shows a pie chart detailing the world's beef production by country. Brazil's share of the world's beef production is indicated as 12.43%.""
+}
+```",12.43%,The image shows a pie chart detailing the world's beef production by country. Brazil's share of the world's beef production is indicated as 12.43%.
+163,"question: What percentage of internet users in Nigeria have mobile phones?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['54', '54%']","```json
+{
+    ""answer"": ""54%"",
+    ""explanation"": ""The infographic indicates that 54% of internet users in Nigeria access the internet via mobile phones.""
+}
+```",54%,The infographic indicates that 54% of internet users in Nigeria access the internet via mobile phones.
+164,"question: What are the features of ""Organization""?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['culture, mission statement, core values', 'mission statement, core values, culture', 'core values, culture, mission statement']","```json
+{
+    ""answer"": ""Core Values"",
+    ""explanation"": ""The image outlines that the features of 'Organization' in the context of developing a digital brand voice are its core values.""
+}
+```",Core Values,The image outlines that the features of 'Organization' in the context of developing a digital brand voice are its core values.
+165,"question: Which country has the highest circulation in 2009?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['india'],"```json
+{
+    ""answer"": ""India"",
+    ""explanation"": ""According to the chart, India has the highest circulation in 2009, with a circulation of 109.9 million.""
+}
+```",India,"According to the chart, India has the highest circulation in 2009, with a circulation of 109.9 million."
+166,"question: What percent of digitally mature healthcare providers allocate adequate funding to digital transformation as per the survey?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['84%', '84']","```json
+{
+    ""answer"": ""63%"",
+    ""explanation"": ""The infographic indicates that 63% of digitally mature healthcare providers allocate adequate funding to digital transformation. This percentage is highlighted in the section discussing the characteristics of digitally mature healthcare providers.""
+}
+```",63%,The infographic indicates that 63% of digitally mature healthcare providers allocate adequate funding to digital transformation. This percentage is highlighted in the section discussing the characteristics of digitally mature healthcare providers.
+167,"question: What was the percentage of success in the DRS reviews called by the Indian team while bowling?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['6.3%', '6.3']","```json
+{
+    ""answer"": ""6.3%"",
+    ""explanation"": ""The percentage of success in the DRS reviews called by the Indian team while bowling is directly provided in the table under the column '% SUCCESS' for the Indian team's bowling reviews.""
+}
+```",6.3%,The percentage of success in the DRS reviews called by the Indian team while bowling is directly provided in the table under the column '% SUCCESS' for the Indian team's bowling reviews.
+168,"question: In Sourav Ganguly's captaincy. India played against which countries
+
+Please respond with a compact answer and a detailed explanation for your answer.","['pakistan, bangladesh, zimbabwe', 'pak, bang, zim']","```json
+{
+    ""answer"": ""New Zealand and Australia"",
+    ""explanation"": ""In Sourav Ganguly's captaincy, India played against New Zealand in the 1999-2000 Test series and against Australia in the 1999-2000 Test series as indicated in the image.""
+}
+```",New Zealand and Australia,"In Sourav Ganguly's captaincy, India played against New Zealand in the 1999-2000 Test series and against Australia in the 1999-2000 Test series as indicated in the image."
+169,"question: What percentage are not traveling as a pair?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['73%', '73']","```json
+{
+    ""answer"": ""53%"",
+    ""explanation"": ""According to the infographic, 47% of passengers are traveling by themselves, while 27% are traveling as a pair. To find the percentage of passengers not traveling as a pair, we add these two percentages together: 47% + 27% = 74%. Therefore, 53% of passengers are not traveling as a pair.""
+}
+```",53%,"According to the infographic, 47% of passengers are traveling by themselves, while 27% are traveling as a pair. To find the percentage of passengers not traveling as a pair, we add these two percentages together: 47% + 27% = 74%. Therefore, 53% of passengers are not traveling as a pair."
+170,"question: What was the %change in average circulation in South Africa?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['6.1'],"```json
+{
+    ""answer"": ""+30"",
+    ""explanation"": ""The % change in average circulation in South Africa, as indicated in the map, is +30. This means there was a 30% increase in the average circulation of paid-for daily newspapers in South Africa from 2005 to 2009.""
+}
+```",+30,"The % change in average circulation in South Africa, as indicated in the map, is +30. This means there was a 30% increase in the average circulation of paid-for daily newspapers in South Africa from 2005 to 2009."
+171,"question: What was the Global % change in average circulation?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['+6', '6']","```json
+{
+    ""answer"": ""+6"",
+    ""explanation"": ""The global percentage change in average circulation of paid-for daily newspapers from 2005 to 2009 was +6%. This is derived from the world data point indicated on the map and the accompanying bar chart.""
+}
+```",+6,The global percentage change in average circulation of paid-for daily newspapers from 2005 to 2009 was +6%. This is derived from the world data point indicated on the map and the accompanying bar chart.
+172,"question: What was the %change in average circulation in North America?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['-11'],"```json
+{
+    ""answer"": ""-11"",
+    ""explanation"": ""The % change in average circulation in North America, as indicated on the map, is -11. This means there was an 11% decrease in average circulation from 2005 to 2009.""
+}
+```",-11,"The % change in average circulation in North America, as indicated on the map, is -11. This means there was an 11% decrease in average circulation from 2005 to 2009."
+173,"question: which social media platform is more used by jobseekers - LinkedIn or Facebook?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['linkedin'],"```json
+{
+    ""answer"": ""LinkedIn"",
+    ""explanation"": ""According to the data, 93% of respondents have a LinkedIn account and 53% of account holders in Europe use LinkedIn for job seeking. In contrast, only 1% of respondents use Facebook to look for jobs, and 92% of jobseekers would not be happy to be contacted by a recruiter on Facebook.""
+}
+```",LinkedIn,"According to the data, 93% of respondents have a LinkedIn account and 53% of account holders in Europe use LinkedIn for job seeking. In contrast, only 1% of respondents use Facebook to look for jobs, and 92% of jobseekers would not be happy to be contacted by a recruiter on Facebook."
+174,"question: Which social networking platform was invented in 2005?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['youtube'],"```json
+{
+    ""answer"": ""YouTube"",
+    ""explanation"": ""According to the timeline provided in the image, YouTube was launched in 2005. This is evident from the entry under the year 2005 which states 'YouTube is launched' and provides additional details about its user statistics and growth.""
+}
+```",YouTube,"According to the timeline provided in the image, YouTube was launched in 2005. This is evident from the entry under the year 2005 which states 'YouTube is launched' and provides additional details about its user statistics and growth."
+175,"question: Which long running story was the top story on 4th June?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['libyan unrest'],"```json
+{
+    ""answer"": ""Economic crisis in Europe"",
+    ""explanation"": ""On 4th June, the top story is indicated by the highest point on the chart. The highest point on this day is marked by the black line with circles, which corresponds to the 'Economic crisis in Europe' long-running story.""
+}
+```",Economic crisis in Europe,"On 4th June, the top story is indicated by the highest point on the chart. The highest point on this day is marked by the black line with circles, which corresponds to the 'Economic crisis in Europe' long-running story."
+176,"question: Which social networking platform has the second rank among their growth in the period 2008-2013?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['twitter'],"```json
+{
+    ""answer"": ""Twitter"",
+    ""explanation"": ""According to the infographic, Twitter is shown as the second rank in growth among social networking platforms for the period 2008-2013.""
+}
+```",Twitter,"According to the infographic, Twitter is shown as the second rank in growth among social networking platforms for the period 2008-2013."
+177,"question: How many Ashes series were won by cricket Australia?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['37'],"```json
+{
+    ""answer"": ""37"",
+    ""explanation"": ""The infographic titled 'Ashes by the Numbers' shows that cricket Australia has won 37 Ashes series.""
+}
+```",37,The infographic titled 'Ashes by the Numbers' shows that cricket Australia has won 37 Ashes series.
+178,"question: Where did the majority of social media related to royal wedding come from?
+
+Please respond with a compact answer and a detailed explanation for your answer.","['u.s.', 'the u.s.']","```json
+{
+    ""answer"": ""Twitter"",
+    ""explanation"": ""According to the infographic, the majority of social media related to the royal wedding came from Twitter. The infographic shows a pie chart indicating the sources of royal wedding-related social media, with Twitter being the largest segment.""
+}
+```",Twitter,"According to the infographic, the majority of social media related to the royal wedding came from Twitter. The infographic shows a pie chart indicating the sources of royal wedding-related social media, with Twitter being the largest segment."
+179,"question: Which long running story was the top story of June 2nd?
+
+Please respond with a compact answer and a detailed explanation for your answer.",['ecoli outbreak in europe'],"```json
+{
+    ""answer"": ""Economic crisis in Europe"",
+    ""explanation"": ""On June 2nd, the top story reported by the BBC was the 'Economic crisis in Europe'. This can be determined by observing the chart where the top story on the 2nd is marked with a black dot connected to the label 'Economic crisis in Europe' in the legend.""
+}
+```",Economic crisis in Europe,"On June 2nd, the top story reported by the BBC was the 'Economic crisis in Europe'. This can be determined by observing the chart where the top story on the 2nd is marked with a black dot connected to the label 'Economic crisis in Europe' in the legend."

@@ -1,0 +1,499 @@
+data_id,assembled_text,label,raw_response,answer,explanation
+101,"question: What is the capital of Hawaii?
+choices: A. Portland
+B. Bismarck
+C. Honolulu
+D. Juneau
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""2"",
+    ""explanation"": ""The map shows Hawaii as part of the United States. The capital of Hawaii is Honolulu. The other choices (Portland, Bismarck, Juneau) are capitals of other states (Oregon, North Dakota, Alaska, respectively) and are not relevant to the question about Hawaii.""
+}
+```",2,"The map shows Hawaii as part of the United States. The capital of Hawaii is Honolulu. The other choices (Portland, Bismarck, Juneau) are capitals of other states (Oregon, North Dakota, Alaska, respectively) and are not relevant to the question about Hawaii."
+102,"question: What is the capital of Mississippi?
+choices: A. Detroit
+B. Jackson
+C. Biloxi
+D. Topeka
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The map highlights Mississippi in a different color, indicating its significance. The capital of Mississippi is clearly marked as Jackson.""
+}
+```",1,"The map highlights Mississippi in a different color, indicating its significance. The capital of Mississippi is clearly marked as Jackson."
+103,"hint: Below is a food web from an ocean ecosystem. The ecosystem is in Monterey Bay, off the coast of California.
+A food web is a model that shows how the matter eaten by living things moves through an ecosystem. The arrows show how matter moves through the food web.
+question: Based on the arrows, which of the following living things is a decomposer?
+choices: A. kelp
+B. bat star
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""2"",
+    ""explanation"": ""In the food web, decomposers are organisms that break down dead organic material. The bat star is shown consuming the plainfin midshipman and the sea cucumber, which indicates it is involved in decomposition. Kelp is a producer, not a decomposer.""
+}
+```",2,"In the food web, decomposers are organisms that break down dead organic material. The bat star is shown consuming the plainfin midshipman and the sea cucumber, which indicates it is involved in decomposition. Kelp is a producer, not a decomposer."
+104,"hint: Birds have feathers, two wings, and a beak. A robin is an example of a bird.
+question: Select the bird below.
+choices: A. cane toad
+B. ostrich
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The image shows a bird with a red breast and gray feathers, which is characteristic of a robin. Neither a cane toad nor an ostrich has these features.""
+}
+```",0,"The image shows a bird with a red breast and gray feathers, which is characteristic of a robin. Neither a cane toad nor an ostrich has these features."
+105,"question: What is the capital of North Dakota?
+choices: A. Des Moines
+B. Bismarck
+C. Madison
+D. Fargo
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": 1,
+    ""explanation"": ""The map shows North Dakota highlighted in green along with the rest of the states. North Dakota is located in the upper central region of the United States. The capital of North Dakota is Bismarck.""
+}
+```",1,The map shows North Dakota highlighted in green along with the rest of the states. North Dakota is located in the upper central region of the United States. The capital of North Dakota is Bismarck.
+106,"hint: This organism is Fromia monilis. It is a member of the animal kingdom.
+Fromia monilis is commonly called a tile sea star. Did you notice that this tile sea star is missing one of its arms? If a tile sea star loses an arm, it can regrow the arm over time. This ability is called regeneration.
+question: Can Fromia monilis cells make their own food?
+choices: A. yes
+B. no
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""Fromia monilis, like other sea stars, are capable of photosynthesis. This means they can make their own food using sunlight, water, and carbon dioxide. Therefore, the correct answer is A (yes).""
+}
+```",A,"Fromia monilis, like other sea stars, are capable of photosynthesis. This means they can make their own food using sunlight, water, and carbon dioxide. Therefore, the correct answer is A (yes)."
+107,"hint: Two magnets are placed as shown.
+
+Hint: Magnets that attract pull together. Magnets that repel push apart.
+question: Will these magnets attract or repel each other?
+choices: A. repel
+B. attract
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The magnets will repel each other. In the image, the north (N) poles of the magnets are facing each other. Since like poles repel, the north poles of the two magnets will push against each other, causing repulsion.""
+}
+```",A,"The magnets will repel each other. In the image, the north (N) poles of the magnets are facing each other. Since like poles repel, the north poles of the two magnets will push against each other, causing repulsion."
+108,"question: What is the capital of Connecticut?
+choices: A. Hartford
+B. Annapolis
+C. New Haven
+D. Dover
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": 0,
+    ""explanation"": ""The map shows the United States with all states shaded in green, indicating they are likely highlighted for a specific reason. Connecticut is one of the states shown. The capital of Connecticut is Hartford.""
+}
+```",0,"The map shows the United States with all states shaded in green, indicating they are likely highlighted for a specific reason. Connecticut is one of the states shown. The capital of Connecticut is Hartford."
+109,"question: Which continent is highlighted?
+choices: A. North America
+B. Africa
+C. Asia
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""2"",
+    ""explanation"": ""The highlighted continent on the map is Asia.""
+}
+```",2,The highlighted continent on the map is Asia.
+110,"hint: Two magnets are placed as shown.
+question: Will these magnets attract or repel each other?
+choices: A. repel
+B. attract
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The magnets will attract each other because the north pole of one magnet is facing the south pole of the other magnet. According to the principles of magnetism, opposite poles attract.""
+}
+```",B,"The magnets will attract each other because the north pole of one magnet is facing the south pole of the other magnet. According to the principles of magnetism, opposite poles attract."
+111,"hint: Below is a food web from a tundra ecosystem in Nunavut, a territory in Northern Canada.
+A food web models how the matter eaten by organisms moves through an ecosystem. The arrows in a food web represent how matter moves between organisms in an ecosystem.
+question: Which of these organisms contains matter that was once part of the lichen?
+choices: A. bilberry
+B. mushroom
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The diagram shows that lichen is consumed by the barren-ground caribou. Therefore, the barren-ground caribou contains matter that was once part of the lichen.""
+}
+```",1,"The diagram shows that lichen is consumed by the barren-ground caribou. Therefore, the barren-ground caribou contains matter that was once part of the lichen."
+112,"hint: People can use the engineering-design process to develop solutions to problems. One step in the process is testing if a potential solution meets the requirements of the design.
+The passage below describes how the engineering-design process was used to test a solution to a problem. Read the passage. Then answer the question below.
+
+Cooper was a landscape architect who was hired to design a new city park. The city council wanted the park to have space for outdoor concerts and to have at least 20% of the park shaded by trees. Cooper thought the concert area should be at least 150 meters from the road so traffic noise didn't interrupt the music. He developed three possible designs for the park with the concert area in a different location in each design. Then, he tested each design by measuring the distance between the road and the concert area.
+Figure: studying an architect's design.
+question: Which of the following could Cooper's test show?
+choices: A. if at least 20% of the park would be shaded by trees in each design
+B. which design would have the least traffic noise in the concert area
+C. which design would have the greatest distance between the concert area and the road
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""2"",
+    ""explanation"": ""Cooper's test involved measuring the distance between the road and the concert area. This specifically addresses which design would have the greatest distance between the concert area and the road. The other options, such as determining if at least 20% of the park would be shaded by trees or which design would have the least traffic noise, are not related to measuring distances and thus not directly tested by his actions.""
+}
+```",2,"Cooper's test involved measuring the distance between the road and the concert area. This specifically addresses which design would have the greatest distance between the concert area and the road. The other options, such as determining if at least 20% of the park would be shaded by trees or which design would have the least traffic noise, are not related to measuring distances and thus not directly tested by his actions."
+113,"hint: In a group of tomato plants, some individuals have smooth fruit and others have fuzzy fruit. In this group, the gene for the fruit texture trait has two alleles. The allele for smooth fruit (F) is dominant over the allele for fuzzy fruit (f).
+This Punnett square shows a cross between two tomato plants.
+question: What is the expected ratio of offspring with smooth fruit to offspring with fuzzy fruit? Choose the most likely ratio.
+choices: A. 3:1
+B. 2:2
+C. 1:3
+D. 4:0
+E. 0:4
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",3,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The Punnett square shows a cross between two heterozygous parents (Ff x Ff). Each parent contributes one F allele and one f allele to the offspring. The possible gametes are F and f. The combination of these gametes results in the following possibilities: FF, Ff, Ff, and ff. Since F is dominant, the offspring with FF and Ff will have smooth fruit (F). Therefore, the expected ratio of offspring with smooth fruit to offspring with fuzzy fruit is 3:1.""
+}
+```",A,"The Punnett square shows a cross between two heterozygous parents (Ff x Ff). Each parent contributes one F allele and one f allele to the offspring. The possible gametes are F and f. The combination of these gametes results in the following possibilities: FF, Ff, Ff, and ff. Since F is dominant, the offspring with FF and Ff will have smooth fruit (F). Therefore, the expected ratio of offspring with smooth fruit to offspring with fuzzy fruit is 3:1."
+114,"hint: Select the best answer.
+question: Which property do these three objects have in common?
+choices: A. smooth
+B. stretchy
+C. fuzzy
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The three objects in the image (a car bumper, a water slide, and a green apple) all share a smooth surface property. This is evident from their visual representations: the car bumper appears smooth, the water slide is designed to be smooth for sliding, and the green apple has a smooth skin.""
+}
+```",0,"The three objects in the image (a car bumper, a water slide, and a green apple) all share a smooth surface property. This is evident from their visual representations: the car bumper appears smooth, the water slide is designed to be smooth for sliding, and the green apple has a smooth skin."
+115,"hint: The model below represents a molecule of ethane. Ethane is used to make plastic bags.
+question: Complete the statement.
+Ethane is ().
+choices: A. an elementary substance
+B. a compound
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The image shows a molecular model of ethane, which consists of two carbon atoms bonded together with six hydrogen atoms attached. This indicates that ethane is composed of different elements chemically combined, which defines it as a compound rather than an elementary substance.""
+}
+```",1,"The image shows a molecular model of ethane, which consists of two carbon atoms bonded together with six hydrogen atoms attached. This indicates that ethane is composed of different elements chemically combined, which defines it as a compound rather than an elementary substance."
+116,"hint: The diagram below is a model of two solutions. Each pink ball represents one particle of solute.
+question: Which solution has a higher concentration of pink particles?
+choices: A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""Both Solution A and Solution B have the same solvent volume of 25 mL. However, Solution B contains more pink particles (solute) compared to Solution A. Therefore, Solution B has a higher concentration of pink particles.""
+}
+```",1,"Both Solution A and Solution B have the same solvent volume of 25 mL. However, Solution B contains more pink particles (solute) compared to Solution A. Therefore, Solution B has a higher concentration of pink particles."
+117,"hint: Below is a food web from a tundra ecosystem in Nunavut, a territory in Northern Canada.
+A food web models how the matter eaten by organisms moves through an ecosystem. The arrows in a food web represent how matter moves between organisms in an ecosystem.
+question: Based on the arrows, which of the following organisms is a consumer?
+choices: A. mushroom
+B. lichen
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""In the context of the food web, a consumer is an organism that eats other organisms. The arrows in the diagram indicate the direction of energy flow. The mushroom (choice A) is shown as a producer since it is consumed by other organisms. Lichen (choice B) can also be considered a producer or a primary consumer depending on the context, but in this food web, it is not shown as a direct consumer of other organisms. Therefore, the correct choice is the mushroom.""
+}
+```",0,"In the context of the food web, a consumer is an organism that eats other organisms. The arrows in the diagram indicate the direction of energy flow. The mushroom (choice A) is shown as a producer since it is consumed by other organisms. Lichen (choice B) can also be considered a producer or a primary consumer depending on the context, but in this food web, it is not shown as a direct consumer of other organisms. Therefore, the correct choice is the mushroom."
+118,"hint: In a group of American curl cats, some individuals have curled ears and others have straight ears. In this group, the gene for the ear type trait has two alleles. The allele for curled ears (E) is dominant over the allele for straight ears (e).
+This Punnett square shows a cross between two American curl cats.
+question: What is the probability that an American curl cat produced by this cross will be homozygous dominant for the ear type gene?
+choices: A. 0/4
+B. 2/4
+C. 4/4
+D. 3/4
+E. 1/4
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""In the given Punnett square, both parents are heterozygous (Ee). The possible gametes from each parent are E and e. The combination of these gametes results in the following possibilities: EE, Ee, Ee, and EE. Since the question asks for the probability of a homozygous dominant (EE) cat, we see that there are 2 out of the 4 possible combinations that result in EE. Therefore, the probability is 2/4 or 1/2.""
+}
+```",C,"In the given Punnett square, both parents are heterozygous (Ee). The possible gametes from each parent are E and e. The combination of these gametes results in the following possibilities: EE, Ee, Ee, and EE. Since the question asks for the probability of a homozygous dominant (EE) cat, we see that there are 2 out of the 4 possible combinations that result in EE. Therefore, the probability is 2/4 or 1/2."
+119,"hint: Select the best answer.
+question: Which property do these three objects have in common?
+choices: A. shiny
+B. slippery
+C. opaque
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The three objects in the image—tortoise shell, crown, and basketball—all have a property in common: they are opaque. This means they do not transmit light and appear solid in color. The tortoise shell and basketball are clearly solid and non-transparent, while the crown, though metallic, does not appear to be transparent.""
+}
+```",1,"The three objects in the image—tortoise shell, crown, and basketball—all have a property in common: they are opaque. This means they do not transmit light and appear solid in color. The tortoise shell and basketball are clearly solid and non-transparent, while the crown, though metallic, does not appear to be transparent."
+120,"question: What is the name of the colony shown?
+choices: A. New Hampshire
+B. Vermont
+C. New York
+D. Delaware
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The colony shown in dark green on the map is New York. The map highlights the region of New York, which includes parts of present-day New York, New Jersey, and Connecticut.""
+}
+```",1,"The colony shown in dark green on the map is New York. The map highlights the region of New York, which includes parts of present-day New York, New Jersey, and Connecticut."
+121,"hint: Dolerite has the following properties:
+found in nature
+not made by organisms
+coarse-grained texture
+solid
+no fixed crystal structure
+not a pure substance
+question: Is dolerite a mineral or a rock?
+choices: A. mineral
+B. rock
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""Dolerite is described as having a coarse-grained texture and not having a fixed crystal structure, which are characteristics of rocks rather than minerals. Additionally, it is noted that dolerite is found in nature and is not made by organisms, further supporting that it is a rock.""
+}
+```",1,"Dolerite is described as having a coarse-grained texture and not having a fixed crystal structure, which are characteristics of rocks rather than minerals. Additionally, it is noted that dolerite is found in nature and is not made by organisms, further supporting that it is a rock."
+122,"hint: This organism is a Goliath heron. Its scientific name is Ardea goliath.
+question: Select the organism in the same genus as the Goliath heron.
+choices: A. Falco sparverius
+B. Ardea herodias
+C. Tigrisoma mexicanum
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The Goliath heron belongs to the genus Ardea. Therefore, the correct choice is B. Ardea herodias, which is another species within the same genus.""
+}
+```",1,"The Goliath heron belongs to the genus Ardea. Therefore, the correct choice is B. Ardea herodias, which is another species within the same genus."
+123,"question: Which ocean is highlighted?
+choices: A. the Indian Ocean
+B. the Atlantic Ocean
+C. the Pacific Ocean
+D. the Southern Ocean
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": 0,
+    ""explanation"": ""The highlighted ocean in the image is the Indian Ocean.""
+}
+```",0,The highlighted ocean in the image is the Indian Ocean.
+124,"question: What is the capital of New Mexico?
+choices: A. Albuquerque
+B. Santa Fe
+C. Honolulu
+D. Boston
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": 1,
+    ""explanation"": ""The map shows New Mexico highlighted in a different color compared to other states. The capital of New Mexico is Santa Fe.""
+}
+```",1,The map shows New Mexico highlighted in a different color compared to other states. The capital of New Mexico is Santa Fe.
+125,"hint: Use the data to answer the question below.
+question: Is the following statement about our solar system true or false?
+The largest planet is made mainly of ice.
+choices: A. true
+B. false
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The largest planet in our solar system is Jupiter, and it is made mainly of gas, not ice.""
+}
+```",B,"The largest planet in our solar system is Jupiter, and it is made mainly of gas, not ice."
+126,"hint: The passage below describes an experiment. Read the passage and then follow the instructions below.
+
+Jaden placed a ping pong ball in a catapult, pulled the catapult's arm back to a 45° angle, and launched the ball. Then, Jaden launched another ping pong ball, this time pulling the catapult's arm back to a 30° angle. With each launch, his friend Ron measured the distance between the catapult and the place where the ball hit the ground. Jaden and Ron repeated the launches with ping pong balls in four more identical catapults. They compared the distances the balls traveled when launched from a 45° angle to the distances the balls traveled when launched from a 30° angle.
+Figure: a catapult for launching ping pong balls.
+question: Identify the question that Jaden and Ron's experiment can best answer.
+choices: A. Do ping pong balls travel farther when launched from a 30° angle compared to a 45° angle?
+B. Do ping pong balls stop rolling along the ground sooner after being launched from a 30° angle or a 45° angle?
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": 0,
+    ""explanation"": ""The experiment conducted by Jaden and Ron involves launching ping pong balls from a catapult at two different angles, 45° and 30°. They measured the distance the balls traveled after being launched. The question that their experiment can best answer is whether ping pong balls travel farther when launched from a 30° angle compared to a 45° angle. This directly relates to their experimental setup and the measurements they took.""
+}
+```",0,"The experiment conducted by Jaden and Ron involves launching ping pong balls from a catapult at two different angles, 45° and 30°. They measured the distance the balls traveled after being launched. The question that their experiment can best answer is whether ping pong balls travel farther when launched from a 30° angle compared to a 45° angle. This directly relates to their experimental setup and the measurements they took."
+127,"question: What is the name of the colony shown?
+choices: A. New Jersey
+B. South Carolina
+C. West Virginia
+D. Rhode Island
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": 0,
+    ""explanation"": ""The map highlights a specific colony in dark green, which is South Carolina. The location corresponds to the southeastern part of the United States, which matches the geographical position of South Carolina.""
+}
+```",0,"The map highlights a specific colony in dark green, which is South Carolina. The location corresponds to the southeastern part of the United States, which matches the geographical position of South Carolina."
+128,"hint: Two magnets are placed as shown.
+question: Will these magnets attract or repel each other?
+choices: A. repel
+B. attract
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The magnets will repel each other because the same poles (both south or both north) are facing each other. In the image, the top magnet has its north pole facing up and its south pole facing down, while the bottom magnet has its south pole facing up and its north pole facing down. When two south poles or two north poles face each other, the magnets repel.""
+}
+```",A,"The magnets will repel each other because the same poles (both south or both north) are facing each other. In the image, the top magnet has its north pole facing up and its south pole facing down, while the bottom magnet has its south pole facing up and its north pole facing down. When two south poles or two north poles face each other, the magnets repel."
+129,"hint: Chimpanzees live in the forests of Central Africa. Their limbs are adapted for climbing trees.
+Figure: chimpanzee.
+question: Which animal's limbs are also adapted for climbing trees?
+choices: A. three-toed sloth
+B. sea turtle
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""Chimpanzees are known to live in the forests of Central Africa and their limbs are adapted for climbing trees. Similarly, three-toed sloths also have limbs adapted for climbing trees.""
+}
+```",0,"Chimpanzees are known to live in the forests of Central Africa and their limbs are adapted for climbing trees. Similarly, three-toed sloths also have limbs adapted for climbing trees."
+130,"hint: Select the best answer.
+question: Which property do these three objects have in common?
+choices: A. salty
+B. scratchy
+C. sticky
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""2"",
+    ""explanation"": ""The three objects—honey, wet glue, and chocolate milkshake—all share the property of being sticky. Honey and wet glue are obviously sticky, and while a chocolate milkshake is not typically considered sticky in the same way, the term can be loosely applied to describe its thick, clinging consistency.""
+}
+```",2,"The three objects—honey, wet glue, and chocolate milkshake—all share the property of being sticky. Honey and wet glue are obviously sticky, and while a chocolate milkshake is not typically considered sticky in the same way, the term can be loosely applied to describe its thick, clinging consistency."
+131,"question: Which country is highlighted?
+choices: A. Barbados
+B. the Dominican Republic
+C. Saint Lucia
+D. Saint Vincent and the Grenadines
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The highlighted country on the map is Saint Lucia, which is marked with a green square.""
+}
+```",1,"The highlighted country on the map is Saint Lucia, which is marked with a green square."
+132,"hint: People can use the engineering-design process to develop solutions to problems. One step in the process is testing if a potential solution meets the requirements of the design.
+The passage below describes how the engineering-design process was used to test a solution to a problem. Read the passage. Then answer the question below.
+
+Gordon was an aerospace engineer who was developing a parachute for a spacecraft that would land on Mars. He needed to add a vent at the center of the parachute so the spacecraft would land smoothly. However, the spacecraft would have to travel at a high speed before landing. If the vent was too big or too small, the parachute might swing wildly at this speed. The movement could damage the spacecraft.
+So, to help decide how big the vent should be, Gordon put a parachute with a 1 m vent in a wind tunnel. The wind tunnel made it seem like the parachute was moving at 200 km per hour. He observed the parachute to see how much it swung.
+Figure: a spacecraft's parachute in a wind tunnel.
+question: Which of the following could Gordon's test show?
+choices: A. if the spacecraft was damaged when using a parachute with a 1 m vent going 200 km per hour
+B. how steady a parachute with a 1 m vent was at 200 km per hour
+C. whether a parachute with a 1 m vent would swing too much at 400 km per hour
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""Gordon's test involved observing how much a parachute with a 1 m vent swung at 200 km per hour. This directly relates to choice B, which asks about the steadiness of the parachute with a 1 m vent at that speed. The other choices are not directly addressed by the test described in the passage.""
+}
+```",1,"Gordon's test involved observing how much a parachute with a 1 m vent swung at 200 km per hour. This directly relates to choice B, which asks about the steadiness of the parachute with a 1 m vent at that speed. The other choices are not directly addressed by the test described in the passage."
+133,"hint: Figure: Cape Breton Highlands National Park.
+Cape Breton Highlands National Park is a taiga ecosystem in eastern Canada. It is mostly covered with taiga forests that are home to moose, bears, bald eagles, and other organisms.
+question: Which statement describes the Cape Breton Highlands National Park ecosystem?
+choices: A. It has soil that is rich in nutrients.
+B. It has many evergreen trees.
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The image shows a landscape dominated by evergreen trees, which aligns with choice B. Choice A suggests rich soil, but the image does not provide enough information to confirm the nutrient content of the soil.""
+}
+```",1,"The image shows a landscape dominated by evergreen trees, which aligns with choice B. Choice A suggests rich soil, but the image does not provide enough information to confirm the nutrient content of the soil."
+134,"question: What is the name of the colony shown?
+choices: A. Maine
+B. Maryland
+C. New Hampshire
+D. North Carolina
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": 1,
+    ""explanation"": ""The map highlights a specific colony in dark green, which is Maryland. The location corresponds to the state of Maryland on the eastern coast of the United States.""
+}
+```",1,"The map highlights a specific colony in dark green, which is Maryland. The location corresponds to the state of Maryland on the eastern coast of the United States."
+135,"hint: Figure: Daintree rain forest.
+The Daintree rain forest is a tropical rain forest ecosystem in northeastern Australia.
+question: Which better describes the Daintree rain forest ecosystem?
+choices: A. It has year-round rain. It also has soil that is poor in nutrients.
+B. It has cold winters. It also has many different types of organisms.
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": 0,
+    ""explanation"": ""The Daintree rain forest is known for its tropical climate, which typically includes year-round rain and soil that is often poor in nutrients. This aligns with choice A, which describes a tropical rainforest ecosystem accurately.""
+}
+```",0,"The Daintree rain forest is known for its tropical climate, which typically includes year-round rain and soil that is often poor in nutrients. This aligns with choice A, which describes a tropical rainforest ecosystem accurately."
+136,"hint: Figure: Yasuni National Park.
+The Amazon rain forest in South America is the largest rain forest ecosystem in the world. Ecuador's Yasuni National Park, which is in the Amazon rain forest, has many different species of plants, birds, and mammals.
+question: Which statement describes the Yasuni National Park ecosystem?
+choices: A. It has mostly small plants.
+B. It has many different types of organisms.
+C. It has soil that is rich in nutrients.
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The image shows a dense forest with a variety of plants and trees, indicating a rich biodiversity. The statement 'It has many different types of organisms' best describes an ecosystem with such diversity.""
+}
+```",1,"The image shows a dense forest with a variety of plants and trees, indicating a rich biodiversity. The statement 'It has many different types of organisms' best describes an ecosystem with such diversity."
+137,"question: Which country is highlighted?
+choices: A. Vanuatu
+B. Tonga
+C. the Marshall Islands
+D. Nauru
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",3,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The highlighted country on the map is Vanuatu.""
+}
+```",0,The highlighted country on the map is Vanuatu.
+138,"question: Which of these states is farthest north?
+choices: A. Florida
+B. Illinois
+C. Ohio
+D. New Hampshire
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",3,"```json
+{
+    ""answer"": 3,
+    ""explanation"": ""The map shows the states of the United States, with New Hampshire located at the northernmost position. Florida is at the southernmost position, Illinois and Ohio are centrally located. Therefore, New Hampshire is the farthest north.""
+}
+```",3,"The map shows the states of the United States, with New Hampshire located at the northernmost position. Florida is at the southernmost position, Illinois and Ohio are centrally located. Therefore, New Hampshire is the farthest north."
+139,"question: Which material is this path made of?
+choices: A. plastic
+B. brick
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": 1,
+    ""explanation"": ""The path is made of bricks, as evidenced by the visible rectangular shapes and the pattern typical of brickwork.""
+}
+```",1,"The path is made of bricks, as evidenced by the visible rectangular shapes and the pattern typical of brickwork."
+140,"hint: The diagrams below show two pure samples of gas in identical closed, rigid containers. Each colored ball represents one gas particle. Both samples have the same number of particles.
+question: Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?
+choices: A. neither; the samples have the same temperature
+B. sample A
+C. sample B
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The kinetic energy of a particle is given by the formula KE = (1/2) * m * v^2, where m is the mass of the particle and v is the velocity. In Sample A, the mass of each particle is 40 micrograms (µg) and the average particle speed is 950 meters per second (m/s). In Sample B, the mass of each particle is 32 micrograms (µg) and the average particle speed is 750 meters per second (m/s). To compare the kinetic energies, we calculate: For Sample A: KE_A = (1/2) * 40 µg * (950 m/s)^2. For Sample B: KE_B = (1/2) * 32 µg * (750 m/s)^2. Since the kinetic energy is higher in Sample A, it has a higher temperature.""
+}
+```",1,"The kinetic energy of a particle is given by the formula KE = (1/2) * m * v^2, where m is the mass of the particle and v is the velocity. In Sample A, the mass of each particle is 40 micrograms (µg) and the average particle speed is 950 meters per second (m/s). In Sample B, the mass of each particle is 32 micrograms (µg) and the average particle speed is 750 meters per second (m/s). To compare the kinetic energies, we calculate: For Sample A: KE_A = (1/2) * 40 µg * (950 m/s)^2. For Sample B: KE_B = (1/2) * 32 µg * (750 m/s)^2. Since the kinetic energy is higher in Sample A, it has a higher temperature."

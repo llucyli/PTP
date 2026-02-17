@@ -1,0 +1,1168 @@
+data_id,assembled_text,label,raw_response,answer,explanation
+200,"question: Based on the continuum scale, which of the following blood types is more common that B+?
+choices: A. Option A
+B. Option B
+C. None of the options are correct for this question.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"{
+  ""answer"": ""B"",
+  ""explanation"": ""On the continuum, A+ is shown as more common than B+ (whereas B- is less common). Among the given options, A+ corresponds to option B, which is the blood type more common than B+.""
+}",B,"On the continuum, A+ is shown as more common than B+ (whereas B- is less common). Among the given options, A+ corresponds to option B, which is the blood type more common than B+."
+201,"question: If you had to select one option as the correct answer for the Intermediate Algebra problem shown in the picture, which one would you choose and why?
+choices: A. option B in the image is the appropriate response.
+B. All given choices given in the text are wrong.
+C. the solution is option D in the image.
+D. the correct choice is option C in the image.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",D,"{
+  ""answer"": ""C"",
+  ""explanation"": ""Let the square ABCD have top side AB on the x-axis (y = 0). Then A = (x1, 0), B = (x2, 0) with side length s = x2 - x1. The bottom side DC lies on the parabola y = f(x) = x^2 - 8x + 12, so D = (x1, f(x1)) and C = (x2, f(x2)). Since DC is horizontal (same y-coordinate), f(x1) = f(x2) = -s (the vertical distance from y = 0 to the bottom equals the side length s).
+
+Thus x1 and x2 are the roots of x^2 - 8x + (12 + s) = 0, so:
+- x1 + x2 = 8
+- x2 - x1 = s
+
+Let x1 = (8 - s)/2, x2 = (8 + s)/2. Then their product must satisfy x1 x2 = 12 + s, giving:
+[(8 - s)(8 + s)]/4 = 12 + s
+16 - s^2/4 = 12 + s
+s^2 + 4s - 16 = 0
+
+Solving yields s = -2 + 2√5 (positive root). The area of the square is s^2 = (2√5 - 2)^2 = 24 - 8√5.
+
+Therefore, the correct choice is C: 24 − 8√5.""
+}","{
+  ""answer"": ""C"",
+  ""explanation"": ""Let the square ABCD have top side AB on the x-axis (y = 0). Then A = (x1, 0), B = (x2, 0) with side length s = x2 - x1. The bottom side DC lies on the parabola y = f(x) = x^2 - 8x + 12, so D = (x1, f(x1)) and C = (x2, f(x2)). Since DC is horizontal (same y-coordinate), f(x1) = f(x2) = -s (the vertical distance from y = 0 to the bottom equals the side length s).
+
+Thus x1 and x2 are the roots of x^2 - 8x + (12 + s) = 0, so:
+- x1 + x2 = 8
+- x2 - x1 = s
+
+Let x1 = (8 - s)/2, x2 = (8 + s)/2. Then their product must satisfy x1 x2 = 12 + s, giving:
+[(8 - s)(8 + s)]/4 = 12 + s
+16 - s^2/4 = 12 + s
+s^2 + 4s - 16 = 0
+
+Solving yields s = -2 + 2√5 (positive root). The area of the square is s^2 = (2√5 - 2)^2 = 24 - 8√5.
+
+Therefore, the correct choice is C: 24 − 8√5.""
+}",
+202,"question: Which word does not rhyme?
+choices: A. Option A in the image
+B. Option B in the image
+C. None of the options are correct.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""C"",
+  ""explanation"": ""Ring and thing rhyme (both end with the 'ing' sound). Jump ends with 'ump' and does not rhyme with 'ring' or 'thing'. Therefore the word that does not rhyme is 'jump', which corresponds to option C.""
+}
+</json>",C,"Ring and thing rhyme (both end with the 'ing' sound). Jump ends with 'ump' and does not rhyme with 'ring' or 'thing'. Therefore the word that does not rhyme is 'jump', which corresponds to option C."
+203,"question: What might the woman at the casual dining restaurant be doing?
+choices: A. Laughing
+B. Taking a selfie
+C. Eating
+D. Drinking water
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The woman is holding a fork with food near her mouth and has a plate of spaghetti in front of her, indicating she is about to eat.""
+}
+</json>",C,"The woman is holding a fork with food near her mouth and has a plate of spaghetti in front of her, indicating she is about to eat."
+204,"context: The diagrams below show two pure samples of gas in identical closed, rigid containers. Each colored ball represents one gas particle. Both samples have the same number of particles.
+question: Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?
+choices: A. neither; the samples have the same temperature
+B. sample A
+C. sample B
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""C"",
+  ""explanation"": ""Temperature is proportional to the average kinetic energy per particle, KE = 1/2 m v^2. Both samples have the same average speed (v = 1,600 m/s) but Sample B’s particles have greater mass (34 u) than Sample A (30 u). Therefore KE_B = 1/2 * 34 * v^2 > KE_A = 1/2 * 30 * v^2, so Sample B has the higher average kinetic energy and thus the higher temperature.""
+}
+</json>",C,"Temperature is proportional to the average kinetic energy per particle, KE = 1/2 m v^2. Both samples have the same average speed (v = 1,600 m/s) but Sample B’s particles have greater mass (34 u) than Sample A (30 u). Therefore KE_B = 1/2 * 34 * v^2 > KE_A = 1/2 * 30 * v^2, so Sample B has the higher average kinetic energy and thus the higher temperature."
+205,"context: The image represents the economic status for some countries.
+question: How many nations experiences fiscal surpluses during 2016?
+choices: A. 2
+B. 5
+C. 6
+D. 7
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"{
+  ""answer"": ""A"",
+  ""explanation"": ""In 2016 (represented as 2015.0 on the charts), both Country 4 and Country 5 show export values that exceed their import values, which indicates fiscal surpluses for both nations in that year. Therefore, two nations experienced surpluses in 2016.""
+}",A,"In 2016 (represented as 2015.0 on the charts), both Country 4 and Country 5 show export values that exceed their import values, which indicates fiscal surpluses for both nations in that year. Therefore, two nations experienced surpluses in 2016."
+206,"question: What can be inferred about the scene?
+choices: A. They are at a university library
+B. It is nighttime outside
+C. They are coworkers at a company dinner
+D. They are relaxing at a restaurant
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",D,"{
+  ""answer"": ""D"",
+  ""explanation"": ""The image shows a casual dining/bar setting with drinks on the table and people chatting and smiling, indicating a relaxed social scene at a restaurant. It does not resemble a university library, and the vibe is more informal than a company dinner; the lighting and environment suggest evening dining rather than daytime activities.""
+}",D,"The image shows a casual dining/bar setting with drinks on the table and people chatting and smiling, indicating a relaxed social scene at a restaurant. It does not resemble a university library, and the vibe is more informal than a company dinner; the lighting and environment suggest evening dining rather than daytime activities."
+207,"context: The images below show two pairs of magnets. The magnets in different pairs do not affect each other. All the magnets shown are made of the same material.
+question: Think about the magnetic force between the magnets in each pair. Which of the following statements is true?
+choices: A. The magnetic force is stronger in Pair 1.
+B. The magnetic force is stronger in Pair 2.
+C. The strength of the magnetic force is the same in both pairs.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"<json>
+{
+  ""answer"": ""A"",
+  ""explanation"": ""The magnetic force between two dipoles depends strongly on the distance between them: the closer they are, the stronger the force. Pair 1 magnets are about 3 inches apart, while Pair 2 magnets are about 5 inches apart. Since all magnets are made of the same material and have similar strength, Pair 1 will exert a stronger force on each other. The fact that they attract or repel (opposite vs same poles) does not change the conclusion about the relative magnitudes here.""
+}
+</json>",A,"The magnetic force between two dipoles depends strongly on the distance between them: the closer they are, the stronger the force. Pair 1 magnets are about 3 inches apart, while Pair 2 magnets are about 5 inches apart. Since all magnets are made of the same material and have similar strength, Pair 1 will exert a stronger force on each other. The fact that they attract or repel (opposite vs same poles) does not change the conclusion about the relative magnitudes here."
+208,"question: Look at the following schedule. When does the volleyball game end?
+choices: A. 11:00 AM
+B. 11:05 AM
+C. 11:35 AM
+D. 3:30 PM
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"{
+  ""answer"": ""C"",
+  ""explanation"": ""From the schedule, the volleyball game begins at 11:05 A.M. and ends at 11:35 A.M. Therefore, the game ends at 11:35 A.M., which corresponds to option C.""
+}",C,"From the schedule, the volleyball game begins at 11:05 A.M. and ends at 11:35 A.M. Therefore, the game ends at 11:35 A.M., which corresponds to option C."
+209,"context: There are several items listed in the picture.It's worth noting that we assume that the room temperature is 25 ° C at this time.
+question: Which object in the given options in the image will first appear water droplets when placed at room temperature?
+choices: A. Option A in the image
+B. Option B in the image
+C. across the board, there won't be any dew appearing on any object's surfaces.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""C"",
+  ""explanation"": ""Dew forms when a surface is cooled to or below the dew point of the surrounding air. In a room at 25°C, typical dew point is well below 25°C (depending on humidity). Object C (46°C) and Object E (62°C) are both hotter than the dew point, so water vapor will not condense on their surfaces. Therefore, none of the objects will develop dew droplets; option C is correct.""
+}
+</json>",C,"Dew forms when a surface is cooled to or below the dew point of the surrounding air. In a room at 25°C, typical dew point is well below 25°C (depending on humidity). Object C (46°C) and Object E (62°C) are both hotter than the dew point, so water vapor will not condense on their surfaces. Therefore, none of the objects will develop dew droplets; option C is correct."
+210,"question: What can be inferred from the image?
+choices: A. The building has a parking lot
+B. The building is a residential complex
+C. There is a garden on the roof
+D. The building is empty
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""A"",
+  ""explanation"": ""The image shows a village storefront with a paved area in front, which commonly serves parking or vehicle access. The other options are not supported: the building is a functioning shop/post office, not a residential complex, not empty, and there is no garden on the roof.""
+}
+</json>",A,"The image shows a village storefront with a paved area in front, which commonly serves parking or vehicle access. The other options are not supported: the building is a functioning shop/post office, not a residential complex, not empty, and there is no garden on the roof."
+211,"context: Two magnets are placed as shown.
+question: Will these magnets attract or repel each other?
+choices: A. repel
+B. attract
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"{
+  ""answer"": ""A"",
+  ""explanation"": ""The facing poles are both N poles: the left magnet has N on its right face, and the right magnet has N on its left face. Like poles repel, so the magnets will repel each other.""
+}",A,"The facing poles are both N poles: the left magnet has N on its right face, and the right magnet has N on its left face. Like poles repel, so the magnets will repel each other."
+212,"context: This graph displays data on both precipitation and temperature within a particular geographic area.
+question: Can you describe the climate shown in the picture?
+choices: A. tropical desert climate
+B. temperate monsoon climate
+C. subarctic continental climate
+D. polar tundra climate
+E. savannah climate
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"{
+  ""answer"": ""C"",
+  ""explanation"": ""The graph shows long, very cold winters with temperatures around -12 to -14°C (e.g., January and December) and a short, cool summer with the warmest month around 12°C (July). Precipitation is moderate and peaks in the warmer months (May–August), typical of a subarctic continental climate, which features long cold winters, short cool summers, and seasonal (often summer) precipitation. The other options describe climates with either much hotter summers (tropical/desert/savannah) or tundra/polar conditions not matching the observed warm-month temperature (>10°C) and winter temperatures.""
+}",C,"The graph shows long, very cold winters with temperatures around -12 to -14°C (e.g., January and December) and a short, cool summer with the warmest month around 12°C (July). Precipitation is moderate and peaks in the warmer months (May–August), typical of a subarctic continental climate, which features long cold winters, short cool summers, and seasonal (often summer) precipitation. The other options describe climates with either much hotter summers (tropical/desert/savannah) or tundra/polar conditions not matching the observed warm-month temperature (>10°C) and winter temperatures."
+213,"question: Which of the following contains a vague pronoun reference?
+choices: A. Option A in the image
+B. Option B in the image
+C. None of the options are correct.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"{
+  ""answer"": ""A"",
+  ""explanation"": ""Sentence A contains a vague pronoun reference: 'his' could refer to Nick or Tyler, making it ambiguous. Sentence B uses 'him' to clearly refer to Tyler.""
+}",A,"Sentence A contains a vague pronoun reference: 'his' could refer to Nick or Tyler, making it ambiguous. Sentence B uses 'him' to clearly refer to Tyler."
+214,"question: How did the sediment deposited in this area change over time?
+choices: A. First, a layer of sand was deposited. Later, a layer of sand and pebbles was deposited.
+B. Only a layer of sand and pebbles was deposited.
+C. Only a layer of sand was deposited.
+D. First, a layer of sand and pebbles was deposited. Later, a layer of sand was deposited.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",D,"<json>
+{
+  ""answer"": ""D"",
+  ""explanation"": ""Figure 1 shows a fast-flowing river depositing heavy sediment grains along its banks, with lighter mud carried away, indicating an initial deposition of coarser material such as sand and pebbles. Figure 2 describes a desert environment where sediment is deposited by wind over thousands of years, forming a later layer of sand. Therefore the sequence is first a layer of sand and pebbles, followed by a layer of sand.""
+}
+</json>",D,"Figure 1 shows a fast-flowing river depositing heavy sediment grains along its banks, with lighter mud carried away, indicating an initial deposition of coarser material such as sand and pebbles. Figure 2 describes a desert environment where sediment is deposited by wind over thousands of years, forming a later layer of sand. Therefore the sequence is first a layer of sand and pebbles, followed by a layer of sand."
+215,"context: Select the best answer.
+question: Which property do these three objects have in common?
+choices: A. hard
+B. bouncy
+C. stretchy
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"<json>
+{
+    ""answer"": ""A"",
+    ""explanation"": ""All three objects are hard materials: a magnifying glass with a glass lens, a rainbow lollipop which is hard candy, and a car bumper made of rigid material. They are not bouncy or stretchy.""
+}
+</json>",A,"All three objects are hard materials: a magnifying glass with a glass lens, a rainbow lollipop which is hard candy, and a car bumper made of rigid material. They are not bouncy or stretchy."
+216,"context: The image provides an overview of the economic situation in Country 2 and Country 5.
+question: What are the per capita GDP of Country 2 and Country 5 in 2021?
+choices: A. $ 27477.74, $ 46349.48
+B. $ 46349.48, $ 27477.74
+C. $ 27477.74, $ 231562.50
+D. $ 231562.50, $ 27477.74
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"<json>
+{
+  ""answer"": ""A"",
+  ""explanation"": ""From the 2021 data: Country 2 GDP = 37.04 (billion USD) and Population = 13.48 hundred millions = 1.348 billion. Per capita GDP = 37.04 / 1.348 ≈ 27,477.74 USD. Country 5 GDP = 26.79 and Population = 5.78 hundred millions = 0.578 billion. Per capita GDP = 26.79 / 0.578 ≈ 46,349.48 USD. Thus the pair is $27,477.74 for Country 2 and $46,349.48 for Country 5, matching option A.""
+}
+</json>",A,"From the 2021 data: Country 2 GDP = 37.04 (billion USD) and Population = 13.48 hundred millions = 1.348 billion. Per capita GDP = 37.04 / 1.348 ≈ 27,477.74 USD. Country 5 GDP = 26.79 and Population = 5.78 hundred millions = 0.578 billion. Per capita GDP = 26.79 / 0.578 ≈ 46,349.48 USD. Thus the pair is $27,477.74 for Country 2 and $46,349.48 for Country 5, matching option A."
+217,"context: The image provides an overview of the economic situation in Country 1, Country 2.
+question: Using the provided image, could you determine the per capita GDP of Country 1, Country 2 for the year 2018?
+choices: A. $ 20464.45, $ 42749.72
+B. $ 25776.52, $ 42749.72
+C. $ 42749.72, $ 20464.45
+D. $ 42749.72, $ 25776.52
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"{
+  ""answer"": ""C"",
+  ""explanation"": ""From the 2018 row: Country 1 GDP = 38.09 (assumed in trillions) and Population = 8.91 (hundred millions) = 0.891 billion. Per capita GDP = 38.09e12 / 0.891e9 = 42,749.72 dollars. Country 2 GDP = 21.59 and Population = 10.55 (hundred millions) = 1.055 billion. Per capita GDP = 21.59e12 / 1.055e9 = 20,464.45 dollars. Therefore, Country 1: 42,749.72; Country 2: 20,464.45, which corresponds to option C.""
+}",C,"From the 2018 row: Country 1 GDP = 38.09 (assumed in trillions) and Population = 8.91 (hundred millions) = 0.891 billion. Per capita GDP = 38.09e12 / 0.891e9 = 42,749.72 dollars. Country 2 GDP = 21.59 and Population = 10.55 (hundred millions) = 1.055 billion. Per capita GDP = 21.59e12 / 1.055e9 = 20,464.45 dollars. Therefore, Country 1: 42,749.72; Country 2: 20,464.45, which corresponds to option C."
+218,"context: In the image, you can observe numerous items.What's more, it is our working hypothesis that the room temperature currently resides at 25 °C.
+question: When placed at room temperature, which container from the options in the image will be the first to show droplets on the inner wall?
+choices: A. Since all liquid temperatures are lower than the room temperature of 25°C, no containers given from the image options will exhibit inner wall condensation.
+B. Option A in the image
+C. Option C in the image
+D. Option B in the image
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"{
+  ""answer"": ""C"",
+  ""explanation"": ""Condensation on the inner wall occurs when the surface temperature is at or below the dew point of the water vapor in contact with the surface. The inner surface temperature roughly follows the liquid’s temperature. The coldest liquid is Container C (5°C), giving the lowest headspace dew point and the most favorable condition for droplets to form on the inner wall first as the system equilibrates with room temperature (25°C). The hotter liquids (98°C, 65°C, 32°C) have inner walls far above the dew point for a longer time, delaying condensation.""
+}",C,"Condensation on the inner wall occurs when the surface temperature is at or below the dew point of the water vapor in contact with the surface. The inner surface temperature roughly follows the liquid’s temperature. The coldest liquid is Container C (5°C), giving the lowest headspace dew point and the most favorable condition for droplets to form on the inner wall first as the system equilibrates with room temperature (25°C). The hotter liquids (98°C, 65°C, 32°C) have inner walls far above the dew point for a longer time, delaying condensation."
+219,"question: Study the image given and determine the scientific name of the organism depicted.
+choices: A. Ovis canadensis
+B. Hystrix cristata
+C. Alouatta caraya
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"{
+  ""answer"": ""A"",
+  ""explanation"": ""The animal shown is a ram with large curved horns, characteristic of the wild bighorn sheep. Among the options, Ovis canadensis corresponds to the bighorn sheep; the other options are a crested porcupine (Hystrix cristata) and a howler monkey (Alouatta caraya).""
+}",A,"The animal shown is a ram with large curved horns, characteristic of the wild bighorn sheep. Among the options, Ovis canadensis corresponds to the bighorn sheep; the other options are a crested porcupine (Hystrix cristata) and a howler monkey (Alouatta caraya)."
+220,"context: Select the best answer.
+question: Which property do these three objects have in common?
+choices: A. rough
+B. fuzzy
+C. sticky
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"<json>
+{
+  ""answer"": ""B"",
+  ""explanation"": ""All three objects have a fuzzy texture: the tennis ball is covered in fuzzy felt, the yarn pom pom is fluffy and fuzzy, and the boots have a fuzzy fur lining.""
+}
+</json>",B,"All three objects have a fuzzy texture: the tennis ball is covered in fuzzy felt, the yarn pom pom is fluffy and fuzzy, and the boots have a fuzzy fur lining."
+221,"context: This is the image about the economics status for several countries.
+question: Can you describe the changes that took place in the Export Value ($) within Country 5 from 2014 to 2016?
+choices: A. 0.88
+B. -0.88
+C. 2.48
+D. -2.48
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"{
+  ""answer"": ""B"",
+  ""explanation"": ""From the Country 5 plot, the Export Value ($) in 2014 is 2.39 and in 2016 is 1.51. The change = 1.51 - 2.39 = -0.88, indicating a decrease of 0.88.""
+}",B,"From the Country 5 plot, the Export Value ($) in 2014 is 2.39 and in 2016 is 1.51. The change = 1.51 - 2.39 = -0.88, indicating a decrease of 0.88."
+222,"context: The graph depicts precipitation and temperature in a certain area.
+question: What kind of climate is portrayed in the image?
+choices: A. savannah climate
+B. polar tundra climate
+C. temperate continental climate
+D. tropical desert climate
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",D,"<json>
+{
+  ""answer"": ""D"",
+  ""explanation"": ""The chart shows consistently hot temperatures throughout the year (roughly 28–43°C) with very low and sparse monthly precipitation. This combination—hot year-round climate with limited rainfall—is characteristic of a tropical desert climate, rather than savannah (which has more rainfall), polar tundra (much colder), or temperate continental (seasonal variation and colder winters).""
+}
+</json>",D,"The chart shows consistently hot temperatures throughout the year (roughly 28–43°C) with very low and sparse monthly precipitation. This combination—hot year-round climate with limited rainfall—is characteristic of a tropical desert climate, rather than savannah (which has more rainfall), polar tundra (much colder), or temperate continental (seasonal variation and colder winters)."
+223,"context: This image illustrates the economic condition of Country 3, Country 4 and Country 1.
+question: Can you determine the per capita GDP of Country 3, Country 4 and Country 1 for the year 2023?
+choices: A. $ 1400.78, $ 14184.40, $ 17161.84
+B. $ 17161.84, $ 10225.67, $ 1400.78
+C. $ 1400.78, $ 10225.67, $ 17161.84
+D. $ 17161.84, $ 14184.40, $ 1400.78
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"<json>
+{
+  ""answer"": ""A"",
+  ""explanation"": ""From the per-capita GDP plots for Country 3, Country 4 and Country 1, the data point corresponding to the year 2023 (the fourth year on the x-axis) shows approximately: Country 3 ≈ 1,400.78 USD, Country 4 ≈ 14,184.40 USD, and Country 1 ≈ 17,161.84 USD. Therefore the ordered triple (Country 3, Country 4, Country 1) is (1400.78, 14184.40, 17161.84), which matches option A.""
+}
+</json>",A,"From the per-capita GDP plots for Country 3, Country 4 and Country 1, the data point corresponding to the year 2023 (the fourth year on the x-axis) shows approximately: Country 3 ≈ 1,400.78 USD, Country 4 ≈ 14,184.40 USD, and Country 1 ≈ 17,161.84 USD. Therefore the ordered triple (Country 3, Country 4, Country 1) is (1400.78, 14184.40, 17161.84), which matches option A."
+224,"context: The diagrams below show two pure samples of gas in identical closed, rigid containers. Each colored ball represents one gas particle. Both samples have the same number of particles.
+question: Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?
+choices: A. sample B
+B. neither; the samples have the same temperature
+C. sample A
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""C"",
+  ""explanation"": ""Both samples have the same number of particles and the same mass per particle (44 u). The average kinetic energy per particle is KE = 1/2 m v^2. Sample A has an average speed of 880 m/s, while Sample B has 850 m/s, so KE_A > KE_B (since KE ∝ v^2). Temperature in an ideal gas is proportional to the average kinetic energy, so Sample A has the higher temperature.""
+}
+</json>",C,"Both samples have the same number of particles and the same mass per particle (44 u). The average kinetic energy per particle is KE = 1/2 m v^2. Sample A has an average speed of 880 m/s, while Sample B has 850 m/s, so KE_A > KE_B (since KE ∝ v^2). Temperature in an ideal gas is proportional to the average kinetic energy, so Sample A has the higher temperature."
+225,"question: Look at the following schedule. When does Word Processing class end?
+choices: A. 12:35 PM
+B. 3:25 PM
+C. 9:35 AM
+D. 11:15 AM
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""C"",
+  ""explanation"": ""According to the schedule, Word Processing runs from 7:55 A.M. to 9:35 A.M., so it ends at 9:35 AM. This corresponds to option C.""
+}
+</json>",C,"According to the schedule, Word Processing runs from 7:55 A.M. to 9:35 A.M., so it ends at 9:35 AM. This corresponds to option C."
+226,"context: This image illustrates the economic condition for several countries.
+question: I need the balances of trade information for Country 2, Country 1, Country 5 and Country 4 in 2020. Can you provide it?
+choices: A. $-0.52 trillion, $3.85 trillion, $0.43 trillion, $-1.11 trillion
+B. $-1.11 trillion, $3.85 trillion, $0.43 trillion, $-0.52 trillion
+C. $-1.11 trillion, $-1.03 trillion, $0.43 trillion, $-0.52 trillion
+D. $0.43 trillion, $-1.03 trillion, $-1.11 trillion, $-0.52 trillion
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",D,"{
+  ""answer"": ""D"",
+  ""explanation"": ""Trade balance = Exports − Imports for 2020. From the table: Country 2: 1.89 − 1.46 = 0.43; Country 1: 3.66 − 4.69 = −1.03; Country 5: 1.26 − 2.37 = −1.11; Country 4: 3.62 − 4.14 = −0.52. Thus the sequence for Country 2, Country 1, Country 5, Country 4 is 0.43, −1.03, −1.11, −0.52, which matches option D.""
+}",D,"Trade balance = Exports − Imports for 2020. From the table: Country 2: 1.89 − 1.46 = 0.43; Country 1: 3.66 − 4.69 = −1.03; Country 5: 1.26 − 2.37 = −1.11; Country 4: 3.62 − 4.14 = −0.52. Thus the sequence for Country 2, Country 1, Country 5, Country 4 is 0.43, −1.03, −1.11, −0.52, which matches option D."
+227,"context: The image represents the economic status for some countries.
+question: Can you tell me the count of countries with fiscal surpluses in 2021?
+choices: A. 5
+B. 4
+C. 0
+D. 6
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"{
+  ""answer"": ""C"",
+  ""explanation"": ""The image presents export and import values for different countries across years, but it does not provide any direct measurement of a fiscal balance (fiscal surplus). To determine a fiscal surplus, we would need government revenues minus expenditures for each country, which is not shown. Additionally, even if interpreting 'surplus' as a trade surplus (exports > imports), the data do not pair export and import values for the same country in 2021, so we cannot establish any country with a surplus in 2021 from this chart set. Therefore, based on the available information, the count cannot be determined as nonzero; the safest answer given the options is 0.""
+}",C,"The image presents export and import values for different countries across years, but it does not provide any direct measurement of a fiscal balance (fiscal surplus). To determine a fiscal surplus, we would need government revenues minus expenditures for each country, which is not shown. Additionally, even if interpreting 'surplus' as a trade surplus (exports > imports), the data do not pair export and import values for the same country in 2021, so we cannot establish any country with a surplus in 2021 from this chart set. Therefore, based on the available information, the count cannot be determined as nonzero; the safest answer given the options is 0."
+228,"question: Which is a compound sentence?
+choices: A. Option A in the image
+B. Option B in the image
+C. None of the provided options seems to be the correct answer.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"<json>
+{
+  ""answer"": ""A"",
+  ""explanation"": ""Option A is a compound sentence because it contains two independent clauses ('I feel tired and hot' and 'I don't have a fever') joined by the coordinating conjunction 'but'. Option B is a simple sentence with one independent clause.""
+}
+</json>",A,Option A is a compound sentence because it contains two independent clauses ('I feel tired and hot' and 'I don't have a fever') joined by the coordinating conjunction 'but'. Option B is a simple sentence with one independent clause.
+229,"context: This image illustrates the economic condition of some countries.
+question: Can you tell me the count of countries with fiscal surpluses in 2015?
+choices: A. 5
+B. 4
+C. 2
+D. 1
+E. 3
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",D,"<json>
+{
+  ""answer"": ""E"",
+  ""explanation"": ""In 2015, all three countries shown (Country 2, Country 3, and Country 5) have export values higher than import values, indicating a surplus for each. Therefore, the number of countries with a surplus is 3, corresponding to option E.""
+}
+</json>",E,"In 2015, all three countries shown (Country 2, Country 3, and Country 5) have export values higher than import values, indicating a surplus for each. Therefore, the number of countries with a surplus is 3, corresponding to option E."
+230,"context: The image provides an overview of the economic situation in Country 5, Country 1 and Country 3.
+question: Based on the image provided, can you determine the per capita GDP of Country 5, Country 1 and Country 3 for the year 2020?
+choices: A. $ 161458.33, $ 13141.03, $ 8280.39
+B. $ 161458.33, $ 17771.70, $ 8280.39
+C. $ 8280.39, $ 13141.03, $ 161458.33
+D. $ 8280.39, $ 17771.70, $ 161458.33
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"<json>
+{
+  ""answer"": ""B"",
+  ""explanation"": ""From the six subplots, the 2020 data points for per capita GDP read as follows: Country 5 ≈ 161,458.33, Country 1 ≈ 17,771.70, and Country 3 ≈ 8,280.39. Therefore, the correct choice is B: $161,458.33, $17,771.70, $8,280.39.""
+}
+</json>",B,"From the six subplots, the 2020 data points for per capita GDP read as follows: Country 5 ≈ 161,458.33, Country 1 ≈ 17,771.70, and Country 3 ≈ 8,280.39. Therefore, the correct choice is B: $161,458.33, $17,771.70, $8,280.39."
+231,"question: Based on the time line, which book was published later?
+choices: A. Option A
+B. Option B
+C. None of the options are correct for this question.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"<json>
+{
+  ""answer"": ""A"",
+  ""explanation"": ""The Horse and His Boy (1954) is later than The Silver Chair (1953) on the timeline, so Option A is the correct choice.""
+}
+</json>",A,"The Horse and His Boy (1954) is later than The Silver Chair (1953) on the timeline, so Option A is the correct choice."
+232,"context: Select the best answer.
+question: Which property do these three objects have in common?
+choices: A. hard
+B. blue
+C. sticky
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""C"",
+  ""explanation"": ""All three items can be sticky: caramel corn has a caramel coating that can stick to fingers and teeth, bubble gum is adhesive and sticky, and tape is inherently sticky. Therefore, the common property is 'sticky'.""
+}
+</json>",C,"All three items can be sticky: caramel corn has a caramel coating that can stick to fingers and teeth, bubble gum is adhesive and sticky, and tape is inherently sticky. Therefore, the common property is 'sticky'."
+233,"question: Look at the following schedule. When does the band concert begin?
+choices: A. 7:10 PM
+B. 8:35 PM
+C. 1:10 PM
+D. 2:10 PM
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"{
+  ""answer"": ""A"",
+  ""explanation"": ""The band concert begins at 7:10 PM according to the schedule (Begin column for the band concert row). This time corresponds to option A.""
+}",A,The band concert begins at 7:10 PM according to the schedule (Begin column for the band concert row). This time corresponds to option A.
+234,"context: There are several items listed in the picture.What's more, it is our working hypothesis that the room temperature currently resides at 25 °C.
+question: Among the options given in the image, which container will exhibit droplets on its inner wall first when left at room temperature?
+choices: A. Option B in the image
+B. Option A in the image
+C. As every temperature below the room temperature threshold of 25°C, there will be no moisture droplets forming on any container's inner wall within the given image options.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"{
+  ""answer"": ""A"",
+  ""explanation"": ""At room temperature (25°C), condensation (droplets on the inner wall) occurs on the coolest inner surface. Container B has oil at 17°C, which makes its inner wall the coldest among the given containers (A: 30°C water, C: 85°C oil). Therefore, condensation will occur first on Container B's inner wall, which corresponds to option A in the image choices.""
+}",A,"At room temperature (25°C), condensation (droplets on the inner wall) occurs on the coolest inner surface. Container B has oil at 17°C, which makes its inner wall the coldest among the given containers (A: 30°C water, C: 85°C oil). Therefore, condensation will occur first on Container B's inner wall, which corresponds to option A in the image choices."
+235,"question: Which sentence states a fact?
+choices: A. Option A in the image
+B. Option B in the image
+C. It seems like there's an error in all the provided options.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"<json>
+{
+  ""answer"": ""B"",
+  ""explanation"": ""Sentence B states a factual astronomical phenomenon (days near the Arctic Circle when the sun does not completely rise or set). Sentence A expresses an opinion about misery, which is subjective rather than a fact.""
+}
+</json>",B,"Sentence B states a factual astronomical phenomenon (days near the Arctic Circle when the sun does not completely rise or set). Sentence A expresses an opinion about misery, which is subjective rather than a fact."
+236,"context: In the picture, you can see multiple purchased items. It's worth noting that we assume that the water temperature is 4 ° C at this time.
+question: Within the image, can you identify the count of items among the provided options that will go below the waterline?
+choices: A. 0
+B. 2
+C. 1
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"{
+  ""answer"": ""C"",
+  ""explanation"": ""At 4°C, water density is about 1000 kg/m^3. Calculate object densities (weight/volume): A ≈ 1874.41/14.27 ≈ 131 kg/m^3; B ≈ 4124.48/17.85 ≈ 231 kg/m^3; C ≈ 3504.74/9.51 ≈ 368 kg/m^3; D ≈ 6161.37/6.8 ≈ 906 kg/m^3; E ≈ 5722.73/7.99 ≈ 716 kg/m^3; F ≈ 5870.38/9.91 ≈ 593 kg/m^3; G ≈ 6856.05/2.59 ≈ 2647 kg/m^3. Objects with density < 1000 kg/m^3 float; object with density > 1000 kg/m^3 sinks. Only Object G sinks, so 1 item will go below the waterline.""
+}",C,"At 4°C, water density is about 1000 kg/m^3. Calculate object densities (weight/volume): A ≈ 1874.41/14.27 ≈ 131 kg/m^3; B ≈ 4124.48/17.85 ≈ 231 kg/m^3; C ≈ 3504.74/9.51 ≈ 368 kg/m^3; D ≈ 6161.37/6.8 ≈ 906 kg/m^3; E ≈ 5722.73/7.99 ≈ 716 kg/m^3; F ≈ 5870.38/9.91 ≈ 593 kg/m^3; G ≈ 6856.05/2.59 ≈ 2647 kg/m^3. Objects with density < 1000 kg/m^3 float; object with density > 1000 kg/m^3 sinks. Only Object G sinks, so 1 item will go below the waterline."
+237,"question: Which activity was most likely happening in this room before the photo was taken?
+choices: A. Sleeping
+B. Watching TV
+C. Cooking
+D. Reading
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",D,"{
+  ""answer"": ""A"",
+  ""explanation"": ""The chair has a blanket and pillow draped over it as if someone settled in to rest. There are no visible cooking appliances or a TV, and while a laptop is present, the most plausible prior activity suggested by the cozy setup is sleeping in the chair rather than cooking, watching TV, or reading at that moment.""
+}",A,"The chair has a blanket and pillow draped over it as if someone settled in to rest. There are no visible cooking appliances or a TV, and while a laptop is present, the most plausible prior activity suggested by the cozy setup is sleeping in the chair rather than cooking, watching TV, or reading at that moment."
+238,"question: The following picture is a test of a Algebra problem. Which of the following choices given in the text is correct?
+choices: A. option D in the image is the correct answer.
+B. It seems like there's an error in all the provided choices given in the text.
+C. the answer is option C in the image
+D. the answer is option B in the image.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"{
+  ""answer"": ""A"",
+  ""explanation"": ""Let y1(k) = k^2 + 6k + 5 and y2(k) = mk + b. On the vertical line x = k, the two intersection points are (k, y1(k)) and (k, y2(k)); their distance is |y1(k) - y2(k)| = 5. Define f(k) = y1(k) - y2(k) = k^2 + (6 - m)k + (5 - b). Since the line passes through (1,6), b = 6 - m. Then f(k) = k^2 + (6 - m)k + (m - 1), and |f(k)| = 5, i.e. f(k) = 5 or f(k) = -5. This gives two quadratics in k:
+  (i) k^2 + (6 - m)k + (m - 6) = 0
+  (ii) k^2 + (6 - m)k + (m + 4) = 0
+To have only one value of k, one quadratic must have a double root and the other must have no real roots. If (i) has a double root, its discriminant D1 = (6 - m)^2 - 4(m - 6) = m^2 - 16m + 60 = 0, yielding m = 6 or m = 10. If m = 6, then b = 0, which is not allowed, so m = 10. Check (ii) with m = 10: its discriminant is D2 = (6 - 10)^2 - 4(10 + 4) = 16 - 56 = -40 < 0, so no extra k. Thus the unique k comes from (i) with m = 10, and the corresponding b = 6 - m = -4. The line is y = 10x - 4, which is option A.""
+}","{
+  ""answer"": ""A"",
+  ""explanation"": ""Let y1(k) = k^2 + 6k + 5 and y2(k) = mk + b. On the vertical line x = k, the two intersection points are (k, y1(k)) and (k, y2(k)); their distance is |y1(k) - y2(k)| = 5. Define f(k) = y1(k) - y2(k) = k^2 + (6 - m)k + (5 - b). Since the line passes through (1,6), b = 6 - m. Then f(k) = k^2 + (6 - m)k + (m - 1), and |f(k)| = 5, i.e. f(k) = 5 or f(k) = -5. This gives two quadratics in k:
+  (i) k^2 + (6 - m)k + (m - 6) = 0
+  (ii) k^2 + (6 - m)k + (m + 4) = 0
+To have only one value of k, one quadratic must have a double root and the other must have no real roots. If (i) has a double root, its discriminant D1 = (6 - m)^2 - 4(m - 6) = m^2 - 16m + 60 = 0, yielding m = 6 or m = 10. If m = 6, then b = 0, which is not allowed, so m = 10. Check (ii) with m = 10: its discriminant is D2 = (6 - 10)^2 - 4(10 + 4) = 16 - 56 = -40 < 0, so no extra k. Thus the unique k comes from (i) with m = 10, and the corresponding b = 6 - m = -4. The line is y = 10x - 4, which is option A.""
+}",
+239,"context: Here is a image showcasing the economic status of some countries.
+question: Can you tell me the count of countries with fiscal deficits in 2019?
+choices: A. 0
+B. 8
+C. 3
+D. 1
+E. 2
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""C"",
+  ""explanation"": ""In 2019, there are three countries: Country 1 (Export 3.21, Import 3.99), Country 2 (Export 1.68, Import 3.29), and Country 3 (Export 1.9, Import 2.48). For all three, Import Value > Export Value, indicating deficits. Therefore, the count of countries with deficits in 2019 is 3.""
+}
+</json>",C,"In 2019, there are three countries: Country 1 (Export 3.21, Import 3.99), Country 2 (Export 1.68, Import 3.29), and Country 3 (Export 1.9, Import 2.48). For all three, Import Value > Export Value, indicating deficits. Therefore, the count of countries with deficits in 2019 is 3."
+240,"context: Here is a image showcasing the economic status of Country 1 and Country 4.
+question: Can you determine the average hourly wages of Country 1 and Country 4 for the year 2016?
+choices: A. 68.20 $ per h, 67.35 $ per h
+B. 68.20 $ per h, 96.64 $ per h
+C. 67.35 $ per h, 68.20 $ per h
+D. 96.64 $ per h, 68.20 $ per h
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"<json>
+{
+  ""answer"": ""A"",
+  ""explanation"": ""From the chart values for 2016: Country 1 has Weekly Per Capita Wage = 2627.93 and Weekly Working Hours = 38.53. Average hourly wage = 2627.93 / 38.53 ≈ 68.20 $/h. Country 4 has Weekly Per Capita Wage = 2317.59 and Weekly Working Hours = 34.41. Average hourly wage = 2317.59 / 34.41 ≈ 67.35 $/h. Hence the pair is (68.20, 67.35), which corresponds to option A.""
+}
+</json>",A,"From the chart values for 2016: Country 1 has Weekly Per Capita Wage = 2627.93 and Weekly Working Hours = 38.53. Average hourly wage = 2627.93 / 38.53 ≈ 68.20 $/h. Country 4 has Weekly Per Capita Wage = 2317.59 and Weekly Working Hours = 34.41. Average hourly wage = 2317.59 / 34.41 ≈ 67.35 $/h. Hence the pair is (68.20, 67.35), which corresponds to option A."
+241,"context: Within the image, there are various items.Additionally, it is our working hypothesis that the room temperature currently resides at 25 °C.
+question: If you put these containers in a room at normal temperature, which one will develop droplets on its inner wall first?
+choices: A. All temperatures are lower than room temperature (25°C), so no water droplets will appear on the inner wall of the container given from image options.
+B. Option A in the image
+C. Option B in the image
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"<json>
+{
+  ""answer"": ""B"",
+  ""explanation"": ""Condensation (droplets) occurs on surfaces cooler than the dew point of the surrounding air. The container with the coldest liquid will have its inner wall at the lowest temperature when placed in a 25 °C room, making it the first to reach below the dew point and start condensing water vapor. Among the given containers, Container A has the coldest liquid (3 °C), so it would condense first. However, the image options shown at the bottom label the choices as (A) Container D and (B) Container E. The best available choice that corresponds to selecting the first-condensation scenario among the image options is option B (Option A in the image).""
+}
+</json>",B,"Condensation (droplets) occurs on surfaces cooler than the dew point of the surrounding air. The container with the coldest liquid will have its inner wall at the lowest temperature when placed in a 25 °C room, making it the first to reach below the dew point and start condensing water vapor. Among the given containers, Container A has the coldest liquid (3 °C), so it would condense first. However, the image options shown at the bottom label the choices as (A) Container D and (B) Container E. The best available choice that corresponds to selecting the first-condensation scenario among the image options is option B (Option A in the image)."
+242,"context: This is the image about the economics status for Country 4, Country 1 and Country 2.
+question: Using the provided image, could you determine the per capita GDP of Country 4, Country 1 and Country 2 for the year 2018?
+choices: A. $ 16591.08, $ 168888.89, $ 64015.54
+B. $ 3684.90, $ 168888.89, $ 64015.54
+C. $ 64015.54, $ 168888.89, $ 16591.08
+D. $ 64015.54, $ 168888.89, $ 3684.90
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",D,"<json>
+{
+  ""answer"": ""A"",
+  ""explanation"": ""From the image, the 2018 per-capita GDP values for the three countries (in the order Country 4, Country 1, Country 2) align with the triplet (16,591.08, 168,888.89, 64,015.54). Among the given options, option A matches this exact set. Therefore, the correct choice is A.""
+}
+</json>",A,"From the image, the 2018 per-capita GDP values for the three countries (in the order Country 4, Country 1, Country 2) align with the triplet (16,591.08, 168,888.89, 64,015.54). Among the given options, option A matches this exact set. Therefore, the correct choice is A."
+243,"question: Look at the following schedule. Danielle just missed the 11.00 AM boat at Lobster Pier. How long does she have to wait until the next boat?
+choices: A. 15 minutes
+B. 1 hour
+C. 45 minutes
+D. 30 minutes
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",D,"{
+  ""answer"": ""D"",
+  ""explanation"": ""The Lobster Pier schedule shows boats at 11:00 AM, 11:30 AM, 12:00 PM, and 12:15 PM. If she misses the 11:00 AM boat, the next boat leaves at 11:30 AM, which is 30 minutes later.""
+}",D,"The Lobster Pier schedule shows boats at 11:00 AM, 11:30 AM, 12:00 PM, and 12:15 PM. If she misses the 11:00 AM boat, the next boat leaves at 11:30 AM, which is 30 minutes later."
+244,"context: The image comprises a background image and multiple image options. Based on the provided image, the background image will mention a certain organism.
+question: Your objective is to pick an option that showcases an organism with analogous adaptations to its environment.
+choices: A. Figure 1
+B. Figure 2
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"{
+  ""answer"": ""B"",
+  ""explanation"": ""The background image depicts an opalescent nudibranch, which uses aposematic (warning) coloration to signal toxicity and deter predators. Among the options, Figure 2 shows a fish with bright color patterns that can serve a similar role—warning or signaling in a marine environment—demonstrating analogous adaptations to predation pressure in different habitats. Figure 1 (the deer) relies more on camouflage, not warning coloration. Therefore B (Figure 2) is the correct choice.""
+}",B,"The background image depicts an opalescent nudibranch, which uses aposematic (warning) coloration to signal toxicity and deter predators. Among the options, Figure 2 shows a fish with bright color patterns that can serve a similar role—warning or signaling in a marine environment—demonstrating analogous adaptations to predation pressure in different habitats. Figure 1 (the deer) relies more on camouflage, not warning coloration. Therefore B (Figure 2) is the correct choice."
+245,"question: Consider each of the following questions and determine if option B in the image 25° satisfies the requirements or conditions stated.
+choices: A. True
+B. False
+C. Not sure
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"{
+  ""answer"": ""B"",
+  ""explanation"": ""In right triangle ABC with ∠A = 90°, DE ∥ BC and D on AC. The angle ∠1 at D between AD (vertical) and DE (parallel to BC) equals 90° + ∠B. Given ∠1 = 145°, ∠B = 55°. The option B claims ∠B = 25°, which is false. The correct degree for ∠B is 55°, which corresponds to option D.""
+}",B,"In right triangle ABC with ∠A = 90°, DE ∥ BC and D on AC. The angle ∠1 at D between AD (vertical) and DE (parallel to BC) equals 90° + ∠B. Given ∠1 = 145°, ∠B = 55°. The option B claims ∠B = 25°, which is false. The correct degree for ∠B is 55°, which corresponds to option D."
+246,"context: This image depicts the distribution of ocean depths in a specific ocean. This image includes a contour map.
+question: Please specify the depths for each of the points in Point D, Point C and Point B.
+choices: A. 2.1, 3.7, 0.9
+B. 2.1, 3.7, 8.1
+C. 2.1, 0.9, 3.7
+D. 2.1, 3.7, 2.7
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"{
+  ""answer"": ""A"",
+  ""explanation"": ""From the contour map, Point D lies in a light blue area corresponding to roughly 2.1 km depth. Point C is in a darker blue region indicating a deeper depth around 3.7 km. Point B sits in the shallow, near-white region corresponding to about 0.9 km. The option that matches D=2.1, C=3.7, B=0.9 is A.""
+}",A,"From the contour map, Point D lies in a light blue area corresponding to roughly 2.1 km depth. Point C is in a darker blue region indicating a deeper depth around 3.7 km. Point B sits in the shallow, near-white region corresponding to about 0.9 km. The option that matches D=2.1, C=3.7, B=0.9 is A."
+247,"context: In this image, you can observe the distribution of ocean depths in a specific body of water. The illustration displays both a contour map and a directional guide marker.
+question: In the image, can you identify the specific location with the greatest depth?
+choices: A. Point A in the image
+B. Point C in the image
+C. Point B in the image
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"{
+  ""answer"": ""B"",
+  ""explanation"": ""Contour map shading shows depth with darker blue indicating greater depth. Point B lies in a darker blue region compared to A and C, indicating it is at a greater depth than the other two points.""
+}",B,"Contour map shading shows depth with darker blue indicating greater depth. Point B lies in a darker blue region compared to A and C, indicating it is at a greater depth than the other two points."
+248,"context: The image provides an overview of the economic situation in Country 1, Country 4.
+question: Based on the image provided, can you determine the per capita GDP of Country 1, Country 4 for the year 2017?
+choices: A. $ 60739.60, $ 25285.71
+B. $ 24451.71, $ 60739.60
+C. $ 60739.60, $ 24451.71
+D. $ 25285.71, $ 60739.60
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"{
+  ""answer"": ""C"",
+  ""explanation"": ""From the 2017 row: Country 1 has GDP = 39.42 (assumed trillion) and Population = 6.49 hundred millions = 0.649 billion. Per-capita GDP = 39.42 / 0.649 ≈ 60.739 thousand USD = $60,739.60. Country 4 has GDP = 33.67 and Population = 13.77 hundred millions = 1.377 billion. Per-capita GDP = 33.67 / 1.377 ≈ 24.451 thousand USD = $24,451.71. The pair is ($60,739.60, $24,451.71), which corresponds to option C.""
+}",C,"From the 2017 row: Country 1 has GDP = 39.42 (assumed trillion) and Population = 6.49 hundred millions = 0.649 billion. Per-capita GDP = 39.42 / 0.649 ≈ 60.739 thousand USD = $60,739.60. Country 4 has GDP = 33.67 and Population = 13.77 hundred millions = 1.377 billion. Per-capita GDP = 33.67 / 1.377 ≈ 24.451 thousand USD = $24,451.71. The pair is ($60,739.60, $24,451.71), which corresponds to option C."
+249,"context: The image provides an overview of the economic situation in some countries.
+question: How many nations experiences fiscal surpluses during 2015?
+choices: A. 5
+B. 4
+C. 3
+D. 1
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",D,"<json>
+{
+  ""answer"": ""C"",
+  ""explanation"": ""In 2015, three of the four nations show a positive balance (exports exceed imports) as indicated by higher export values compared to import values for that year across the panels. This implies three fiscal surpluses in 2015.""
+}
+</json>",C,"In 2015, three of the four nations show a positive balance (exports exceed imports) as indicated by higher export values compared to import values for that year across the panels. This implies three fiscal surpluses in 2015."
+250,"context: The image represents the economic status for some countries.
+question: Can you tell me the count of countries with fiscal surpluses in 2022?
+choices: A. 3
+B. 1
+C. 2
+D. 0
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"<json>
+{
+  ""answer"": ""A"",
+  ""explanation"": ""In 2022, all three countries show export values higher than their import values on the chart: Country 1 exports ≈3.04 vs imports ≈2.19; Country 2 exports ≈4.10 vs imports ≈2.61; Country 3 exports ≈3.81 vs imports ≈3.76. Since exports exceed imports for each country, there are 3 fiscal surpluses.""
+}
+</json>",A,"In 2022, all three countries show export values higher than their import values on the chart: Country 1 exports ≈3.04 vs imports ≈2.19; Country 2 exports ≈4.10 vs imports ≈2.61; Country 3 exports ≈3.81 vs imports ≈3.76. Since exports exceed imports for each country, there are 3 fiscal surpluses."
+251,"context: This image depicts the distribution of ocean depths in a specific ocean. The illustration displays both a contour map and a directional indicator.
+question: Could you tell me the depth of the easternmost point?
+choices: A. 10.0 km
+B. 8.9 km
+C. 4.8 km
+D. 2.7 km
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"<json>
+{
+  ""answer"": ""B"",
+  ""explanation"": ""The easternmost labeled point is C. The depth at C corresponds to the deeper blue region near about 8.8–8.9 km, which matches the tick mark around 8.81 km on the colorbar. Among the options, 8.9 km (B) is the closest value.""
+}
+</json>",B,"The easternmost labeled point is C. The depth at C corresponds to the deeper blue region near about 8.8–8.9 km, which matches the tick mark around 8.81 km on the colorbar. Among the options, 8.9 km (B) is the closest value."
+252,"question: After carefully considering the questions below, can you confidently state if option B in the image is the correct answer in each case?
+choices: A. False
+B. Not sure
+C. True
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""C"",
+  ""explanation"": ""Since ∠ACB = 40°, it subtends arc AB, so the central angle ∠AOB = 2×40° = 80°. In triangle AOB (OA = OB), the angles at A and B are equal: ∠OAB = ∠ABO = (180° − 80°)/2 = 50°. Therefore ∠OBA = 50°, which means option B is the correct answer. The statement 'option B is the correct answer' is True, hence 'C' (True) is the correct selection.""
+}
+</json>",C,"Since ∠ACB = 40°, it subtends arc AB, so the central angle ∠AOB = 2×40° = 80°. In triangle AOB (OA = OB), the angles at A and B are equal: ∠OAB = ∠ABO = (180° − 80°)/2 = 50°. Therefore ∠OBA = 50°, which means option B is the correct answer. The statement 'option B is the correct answer' is True, hence 'C' (True) is the correct selection."
+253,"context: The image provides an overview of the economic situation in several countries.
+question: Among the nations in Country 4, Country 3 and Country 2, which one records the highest GDP per capita in 2012?
+choices: A. Country 2 boasts a superior GDP per capita.
+B. Country 4 has the highest GDP per capita.
+C. Country 5 boasts a superior GDP per capita.
+D. Country 3 records the highest GDP per capita.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"<json>
+{
+  ""answer"": ""A"",
+  ""explanation"": ""In 2012 among the three countries, Country 2 has the highest GDP per capita. The top-row GDP-per-capita plots show Country 2 around the high 30s to low 40s (roughly 41k USD), while Country 3 is lower (around mid-30k USD, ~33.8k), and Country 4 remains much lower (roughly in the low tens of thousands or less). Therefore, Country 2 records the highest GDP per capita in 2012.""
+}
+</json>",A,"In 2012 among the three countries, Country 2 has the highest GDP per capita. The top-row GDP-per-capita plots show Country 2 around the high 30s to low 40s (roughly 41k USD), while Country 3 is lower (around mid-30k USD, ~33.8k), and Country 4 remains much lower (roughly in the low tens of thousands or less). Therefore, Country 2 records the highest GDP per capita in 2012."
+254,"question: What is happening in the given picture?
+choices: A. The most important person is performing
+B. People are dancing with waves
+C. The performers are wearing crowns
+D. There is a decoration of waves and people are performing
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",D,"{
+  ""answer"": ""D"",
+  ""explanation"": ""The image shows a decorative wave-themed float with people performing on it (including a crowned figure and mermaid-like character). The scene emphasizes the waves in the background and the performers on the float, matching the description in option D.""
+}",D,"The image shows a decorative wave-themed float with people performing on it (including a crowned figure and mermaid-like character). The scene emphasizes the waves in the background and the performers on the float, matching the description in option D."
+255,"question: What can be inferred about the train cars in the picture?
+choices: A. They are in use for transporting goods
+B. They have been diverted and are no longer able to move along the tracks
+C. They have been cleaned and prepared for future use
+D. They are still on the train tracks
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"{
+  ""answer"": ""D"",
+  ""explanation"": ""The train cars are stationary in a rail yard and sit directly on the tracks with maintenance equipment around them, indicating they are not currently in operation. This supports the inference that they are still on the train tracks rather than in active use or diverted.""
+}",D,"The train cars are stationary in a rail yard and sit directly on the tracks with maintenance equipment around them, indicating they are not currently in operation. This supports the inference that they are still on the train tracks rather than in active use or diverted."
+256,"context: In the image, you will find a background image alongside several picture choices. Within the context of the given image, the background references a specific organism.
+question: Your task is to select an option in which the organism depicted shares similar environmental adaptations.
+choices: A. Figure A
+B. Figure B
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"<json>
+{
+  ""answer"": ""A"",
+  ""explanation"": ""The background depicts a bull shark, a top predator with sharp teeth and jaws adapted for tearing flesh. Figure A shows a predatory fish with long jaws and sharp teeth, matching the bull shark's carnivorous feeding adaptations and marine predatory lifestyle. Figure B depicts a reef fish with a slender snout likely used for probing or specialized feeding, not tearing flesh.""
+}
+</json>",A,"The background depicts a bull shark, a top predator with sharp teeth and jaws adapted for tearing flesh. Figure A shows a predatory fish with long jaws and sharp teeth, matching the bull shark's carnivorous feeding adaptations and marine predatory lifestyle. Figure B depicts a reef fish with a slender snout likely used for probing or specialized feeding, not tearing flesh."
+257,"question: What are the options or choices given in the text provided for this Geometry problem?
+choices: A. option B in the image is the answer.
+B. the answer is option C in the image.
+C. option D in the image is the right option.
+D. All given choices given in the text are wrong.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"{
+  ""answer"": ""B"",
+  ""explanation"": ""From AOB = 40°, arc AB = 40°. Given ∠APB = ∠CBD (angles subtending chords AB and CD are equal), arc AB = arc CD = 40°. Since AD is a diameter, arc AB + arc BC + arc CD = 180°, so arc BC = 180° - 40° - 40° = 100°. The angle ∠BPC subtends arc BC, so ∠BPC = 1/2 × 100° = 50°.""
+}",B,"From AOB = 40°, arc AB = 40°. Given ∠APB = ∠CBD (angles subtending chords AB and CD are equal), arc AB = arc CD = 40°. Since AD is a diameter, arc AB + arc BC + arc CD = 180°, so arc BC = 180° - 40° - 40° = 100°. The angle ∠BPC subtends arc BC, so ∠BPC = 1/2 × 100° = 50°."
+258,"context: The image represents the economic status for some countries.
+question: Can you tell me the count of countries with fiscal surpluses in 2023?
+choices: A. 3
+B. 5
+C. 1
+D. 4
+E. 2
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""C"",
+  ""explanation"": ""In 2023, only Country 2 had exports exceeding imports (2.35 vs 2.01), yielding a trade surplus of +0.34. Country 4 had imports greater than exports (4.56 vs 1.72) and Country 5 also had imports greater than exports (4.52 vs 4.36), both deficits. Therefore, 1 country had a surplus.""
+}
+</json>",C,"In 2023, only Country 2 had exports exceeding imports (2.35 vs 2.01), yielding a trade surplus of +0.34. Country 4 had imports greater than exports (4.56 vs 1.72) and Country 5 also had imports greater than exports (4.52 vs 4.36), both deficits. Therefore, 1 country had a surplus."
+259,"context: Here is a image showcasing the economic status of several countries.
+question: How did the Import Value ($) in Country 5 evolve between 2013 and 2018?
+choices: A. 2.41
+B. -2.41
+C. -3.30
+D. 3.30
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"<json>
+{
+  ""answer"": ""B"",
+  ""explanation"": ""For Country 5, the Import Value ($) over 2013–2018 is: 2013 = 3.43, 2014 = 4.32, 2015 = 4.56, 2016 = 1.66, 2017 = 2.72, 2018 = 1.02. The change from 2013 to 2018 is 1.02 − 3.43 = −2.41, i.e., a decrease of 2.41. Therefore, the correct option is B.""
+}
+</json>",B,"For Country 5, the Import Value ($) over 2013–2018 is: 2013 = 3.43, 2014 = 4.32, 2015 = 4.56, 2016 = 1.66, 2017 = 2.72, 2018 = 1.02. The change from 2013 to 2018 is 1.02 − 3.43 = −2.41, i.e., a decrease of 2.41. Therefore, the correct option is B."
+260,"context: The image represents the economic status for some countries.
+question: Using the provided image, 2015 saw which country from Country 5, Country 1 with a higher GDP per capita?
+choices: A. Country 3 exhibits a higher GDP per capita.
+B. Country 1 records the highest GDP per capita.
+C. Country 5 boasts a superior GDP per capita.
+D. Country 2 records the highest GDP per capita.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""B"",
+  ""explanation"": ""In 2015, Country 1 has a GDP per capita of about 35.02, while Country 5 has around 6.76. Therefore, Country 1 has a higher GDP per capita in 2015.""
+}
+</json>",B,"In 2015, Country 1 has a GDP per capita of about 35.02, while Country 5 has around 6.76. Therefore, Country 1 has a higher GDP per capita in 2015."
+261,"context: This image displays a topographical map of a specific location. The figure contains a contour map and a directional marker.
+question: In the image, can you identify the specific location with the highest altitude?
+choices: A. Point C in the image
+B. Point A in the image
+C. Point B in the image
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"{
+  ""answer"": ""C"",
+  ""explanation"": ""Point C lies in the red/orange region of the map, which corresponds to the highest altitude on the color scale (near 8.87 km). Points A and B are in cooler colors indicating lower altitudes, so C has the highest altitude among the three.""
+}",C,"Point C lies in the red/orange region of the map, which corresponds to the highest altitude on the color scale (near 8.87 km). Points A and B are in cooler colors indicating lower altitudes, so C has the highest altitude among the three."
+262,"question: Look at the following schedule. When does the ski jumping event begin?
+choices: A. 3:20 PM
+B. 11:35 AM
+C. 9:20 AM
+D. 10:55 PM
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""C"",
+  ""explanation"": ""The schedule shows ski jumping Begin at 9:20 A.M. This corresponds to option C.""
+}
+</json>",C,The schedule shows ski jumping Begin at 9:20 A.M. This corresponds to option C.
+263,"context: This image illustrates the economic condition for several countries.
+question: Can you provide the balances of trade figures for Country 3, Country 1, Country 2 and Country 5 in 2011?
+choices: A. -0.74 x 10^12 $, 0.87 x 10^12 $, -3.69 x 10^12 $, -2.37 x 10^12 $
+B. 1.72 x 10^12 $, 0.87 x 10^12 $, -3.69 x 10^12 $, -2.37 x 10^12 $
+C. -2.37 x 10^12 $, 1.72 x 10^12 $, -3.69 x 10^12 $, 0.87 x 10^12 $
+D. -2.37 x 10^12 $, 0.87 x 10^12 $, -3.69 x 10^12 $, -0.74 x 10^12 $
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+    ""answer"": ""C"",
+    ""explanation"": ""Trade balance is Export Value minus Import Value for 2011 for each country. From the charts: \n- Country 3: Export ≈ 1.98, Import ≈ 4.35 ⇒ Balance ≈ -2.37 × 10^12\n- Country 1: Export ≈ 4.59, Import ≈ 2.87 ⇒ Balance ≈ +1.72 × 10^12\n- Country 2: Export ≈ 1.27, Import ≈ 4.96 ⇒ Balance ≈ -3.69 × 10^12\n- Country 5: Export ≈ 2.02, Import ≈ 1.15 ⇒ Balance ≈ +0.87 × 10^12\nThus the sequence (Country 3, Country 1, Country 2, Country 5) is (-2.37, 1.72, -3.69, 0.87) × 10^12, which matches option C.""
+}
+</json>",C,"Trade balance is Export Value minus Import Value for 2011 for each country. From the charts: 
+- Country 3: Export ≈ 1.98, Import ≈ 4.35 ⇒ Balance ≈ -2.37 × 10^12
+- Country 1: Export ≈ 4.59, Import ≈ 2.87 ⇒ Balance ≈ +1.72 × 10^12
+- Country 2: Export ≈ 1.27, Import ≈ 4.96 ⇒ Balance ≈ -3.69 × 10^12
+- Country 5: Export ≈ 2.02, Import ≈ 1.15 ⇒ Balance ≈ +0.87 × 10^12
+Thus the sequence (Country 3, Country 1, Country 2, Country 5) is (-2.37, 1.72, -3.69, 0.87) × 10^12, which matches option C."
+264,"context: The table image displays numerous items.Additionally, it is our working hypothesis that the room temperature currently resides at 25 °C.
+question: Which object in the given options in the image will first appear water droplets when placed at room temperature?
+choices: A. Option A in the image
+B. Option B in the image
+C. Since all temperatures are above room temperature (25°C), there will be no dew forming on any object's surface.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""C"",
+  ""explanation"": ""Dew forms on a surface only when that surface is cooled below the air's dew point. Here, room temperature is 25°C and all objects start hotter than that. In a normal room, objects will cool to 25°C and not go below it without active cooling. Unless the dew point is at or above 25°C (which would require extremely high humidity), none of the objects will reach the dew point. Therefore, no water droplets will form on any object's surface under these conditions, making option C correct.""
+}
+</json>",C,"Dew forms on a surface only when that surface is cooled below the air's dew point. Here, room temperature is 25°C and all objects start hotter than that. In a normal room, objects will cool to 25°C and not go below it without active cooling. Unless the dew point is at or above 25°C (which would require extremely high humidity), none of the objects will reach the dew point. Therefore, no water droplets will form on any object's surface under these conditions, making option C correct."
+265,"context: Select the better answer.
+question: Which property do these two objects have in common?
+choices: A. slippery
+B. salty
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"<json>
+{
+  ""answer"": ""B"",
+  ""explanation"": ""Both ocean water and many crackers are salty. Ocean water is saline by nature, and crackers typically contain added salt for flavor, so the common property is 'salty'. The option 'slippery' is not a typical shared property.""
+}
+</json>",B,"Both ocean water and many crackers are salty. Ocean water is saline by nature, and crackers typically contain added salt for flavor, so the common property is 'salty'. The option 'slippery' is not a typical shared property."
+266,"context: In the picture, you can see multiple glass that have nearly identical quality liquid.
+question: If you were to place both liquids in the fridge at the exact same moment, which of them would solidify faster?
+choices: A. Option A in the image
+B. Option C in the image
+C. Option B in the image
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"<json>
+{
+  ""answer"": ""A"",
+  ""explanation"": ""Container A has the highest freezing point among the liquids listed (-2.36°C), so it would begin to solidify first in a standard fridge (which is around 0–4°C). The other containers freeze at much lower temperatures (-2.66°C, -16.63°C, -19.25°C, -14.8°C), so they would solidify later as the temperature drops.""
+}
+</json>",A,"Container A has the highest freezing point among the liquids listed (-2.36°C), so it would begin to solidify first in a standard fridge (which is around 0–4°C). The other containers freeze at much lower temperatures (-2.66°C, -16.63°C, -19.25°C, -14.8°C), so they would solidify later as the temperature drops."
+267,"context: This is the image about the economics status for some countries.
+question: Using the provided image, could you determine the trade balances of Country 3 and Country 2 for the year 2019?
+choices: A. $0.26 Trillion, $-0.15 Trillion
+B. $-0.15 Trillion, $0.26 Trillion
+C. $-0.15 Trillion, $-1.42 Trillion
+D. $-1.42 Trillion, $-0.15 Trillion
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"{
+  ""answer"": ""C"",
+  ""explanation"": ""Trade balance = Exports - Imports. For 2019: Country 3 exports = 4.49, imports = 4.64, balance = -0.15 trillion. Country 2 exports = 1.68, imports = 3.10, balance = -1.42 trillion. Therefore Country 3: -0.15 Trillion, Country 2: -1.42 Trillion. Option C.""
+}",C,"Trade balance = Exports - Imports. For 2019: Country 3 exports = 4.49, imports = 4.64, balance = -0.15 trillion. Country 2 exports = 1.68, imports = 3.10, balance = -1.42 trillion. Therefore Country 3: -0.15 Trillion, Country 2: -1.42 Trillion. Option C."
+268,"question: Look at the following schedule. When does the sporting group competition end?
+choices: A. 7:55 PM
+B. 3:00 PM
+C. 5:10 PM
+D. 6:30 PM
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"{
+  ""answer"": ""A"",
+  ""explanation"": ""From the schedule, the sporting group runs from 7:00 PM to 7:55 PM. Therefore, the sporting group competition ends at 7:55 PM, which corresponds to option A.""
+}",A,"From the schedule, the sporting group runs from 7:00 PM to 7:55 PM. Therefore, the sporting group competition ends at 7:55 PM, which corresponds to option A."
+269,"question: Where is the double-decker bus located?
+choices: A. Asia
+B. Africa
+C. Europe
+D. Australia
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The visible double-decker bus and the surrounding brick houses and street layout resemble a European, likely British, street scene. Therefore, the location is Europe (option C).""
+}
+</json>",C,"The visible double-decker bus and the surrounding brick houses and street layout resemble a European, likely British, street scene. Therefore, the location is Europe (option C)."
+270,"question: Examine the image and then state the scientific name of the organism shown.
+choices: A. Diodon nicthemerus
+B. Procambarus clarkii
+C. Amphiprion perideraion
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""C"",
+  ""explanation"": ""The central image shows a small orange clownfish among sea anemone tentacles, which corresponds to Amphiprion perideraion (the pink anemonefish). The other options represent a porcupinefish (Diodon nicthemerus) and a crayfish (Procambarus clarkii), which do not match the image.""
+}
+</json>",C,"The central image shows a small orange clownfish among sea anemone tentacles, which corresponds to Amphiprion perideraion (the pink anemonefish). The other options represent a porcupinefish (Diodon nicthemerus) and a crayfish (Procambarus clarkii), which do not match the image."
+271,"question: Evaluate the questions provided and ascertain if option B in the image is the correct response for any or all of them.
+choices: A. Not sure
+B. False
+C. True
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"{
+  ""answer"": ""C"",
+  ""explanation"": ""Solving f(x) = (2x-1)/(x+5) for x in terms of y gives y(x+5) = 2x-1 → yx+5y = 2x-1 → x(y-2) = -(1+5y) → f^{-1}(x) = -(1+5x)/(x-2). This can be written as (5x+1)/(-x+2), so a=5, b=1, c=-1, d=2 and a/c = 5/(-1) = -5. Among the given choices, -5 corresponds to option B, which is correct for the problem. Therefore the meta-statement “option B is the correct response” is True, which corresponds to option C in the A/B/C/D mapping.""
+}",C,"Solving f(x) = (2x-1)/(x+5) for x in terms of y gives y(x+5) = 2x-1 → yx+5y = 2x-1 → x(y-2) = -(1+5y) → f^{-1}(x) = -(1+5x)/(x-2). This can be written as (5x+1)/(-x+2), so a=5, b=1, c=-1, d=2 and a/c = 5/(-1) = -5. Among the given choices, -5 corresponds to option B, which is correct for the problem. Therefore the meta-statement “option B is the correct response” is True, which corresponds to option C in the A/B/C/D mapping."
+272,"context: The image comprises a background image and image choices. Within the context of the given image, the background references a specific organism.
+question: Your objective is to pick an option that showcases an organism with analogous adaptations to its environment.
+choices: A. Figure A
+B. Figure B
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"{
+  ""answer"": ""A"",
+  ""explanation"": ""The background describes black-bellied whistling ducks with feet adapted for swimming. Figure A shows a bird with webbed feet, illustrating an analogous adaptation to an aquatic environment. Figure B shows a hand gripping bark, which is unrelated to swimming adaptations.""
+}",A,"The background describes black-bellied whistling ducks with feet adapted for swimming. Figure A shows a bird with webbed feet, illustrating an analogous adaptation to an aquatic environment. Figure B shows a hand gripping bark, which is unrelated to swimming adaptations."
+273,"context: Select the best answer.
+question: Which property do these three objects have in common?
+choices: A. bouncy
+B. yellow
+C. flexible
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""C"",
+  ""explanation"": ""All three objects can be bent or shaped: paper can be folded, a towel is flexible, and balloons are made of a flexible material that can be stretched and deformed.""
+}
+</json>",C,"All three objects can be bent or shaped: paper can be folded, a towel is flexible, and balloons are made of a flexible material that can be stretched and deformed."
+274,"context: Select the best answer.
+question: Which property do these three objects have in common?
+choices: A. fuzzy
+B. rough
+C. sticky
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""C"",
+  ""explanation"": ""All three can be described as sticky: tape is sticky and adheres to surfaces, glue is a sticky substance, and an ice pop can leave a sticky residue on fingers or lips after melting or being eaten.""
+}
+</json>",C,"All three can be described as sticky: tape is sticky and adheres to surfaces, glue is a sticky substance, and an ice pop can leave a sticky residue on fingers or lips after melting or being eaten."
+275,"question: What conclusions can you draw based on the pictures?
+choices: A. In the early morning, people are fleeing in the forest
+B. At noon, people are running on the playground
+C. In the late afternoon, people are enjoying picnics in the park
+D. At night, people are running in the forest
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"{
+  ""answer"": ""A"",
+  ""explanation"": ""The image depicts a large group of people moving quickly through a forest, many carrying belongings in baskets, with expressions and movements suggesting urgency or fear. This aligns with the idea of fleeing in the forest. The scene is daytime but not a playground or picnic setting, and it isn’t clearly night time, so the other options don’t fit as well.""
+}",A,"The image depicts a large group of people moving quickly through a forest, many carrying belongings in baskets, with expressions and movements suggesting urgency or fear. This aligns with the idea of fleeing in the forest. The scene is daytime but not a playground or picnic setting, and it isn’t clearly night time, so the other options don’t fit as well."
+276,"question: What is happening in the picture?
+choices: A. A group of elders are having a book club
+B. A group of elders are attending a training session
+C. A group of elders are waiting to check out books
+D. A group of elders are sitting in the library enjoying leisure time
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"<json>
+{
+  ""answer"": ""B"",
+  ""explanation"": ""The image shows a group of elderly people seated around desks with computers in a classroom-like setup, which resembles a computer training session rather than a book club, checking out books, or leisurely reading.""
+}
+</json>",B,"The image shows a group of elderly people seated around desks with computers in a classroom-like setup, which resembles a computer training session rather than a book club, checking out books, or leisurely reading."
+277,"question: What can you infer about the girl from the image?
+choices: A. She is an experienced skier
+B. She is wearing the wrong size helmet
+C. She is skiing with her parents
+D. She is posing for a photo
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"<json>
+{
+  ""answer"": ""D"",
+  ""explanation"": ""The girl is standing still with arms slightly extended and looking toward the camera, which suggests she is posing for a photo. There is no clear evidence of advanced skiing experience, parental companions, or helmet size issues in the image.""
+}
+</json>",D,"The girl is standing still with arms slightly extended and looking toward the camera, which suggests she is posing for a photo. There is no clear evidence of advanced skiing experience, parental companions, or helmet size issues in the image."
+278,"question: What can be inferred from the image?
+choices: A. The store sells only books
+B. The store is exclusively for children
+C. The step stool is used by employees to rest
+D. The store caters to customers of all ages
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",D,"{
+  ""answer"": ""D"",
+  ""explanation"": ""The image shows a bookstore with a wide variety of books on shelves and tables, including colorful children's titles and likely adult titles. This suggests the shop serves readers of different ages, rather than specializing only in children or only selling books.""
+}",D,"The image shows a bookstore with a wide variety of books on shelves and tables, including colorful children's titles and likely adult titles. This suggests the shop serves readers of different ages, rather than specializing only in children or only selling books."
+279,"question: Find the correct molecular name based on the legend.
+choices: A. All of the answer choices are wrong.
+B. Option B in the image
+C. Option A in the image
+D. Option C in the image
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""A"",
+  ""explanation"": ""In the legend, blue corresponds to nitrogen (N). The middle molecule is a diatomic nitrogen molecule (N2). The left and right structures do not correspond to the names listed in the options (A: bromomethane, B: bromine, C: dichloromethane). Therefore, none of the provided names match the depicted molecules, so all answer choices are wrong, and the correct pick is A.""
+}
+</json>",A,"In the legend, blue corresponds to nitrogen (N). The middle molecule is a diatomic nitrogen molecule (N2). The left and right structures do not correspond to the names listed in the options (A: bromomethane, B: bromine, C: dichloromethane). Therefore, none of the provided names match the depicted molecules, so all answer choices are wrong, and the correct pick is A."
+280,"question: What are the options or choices given in the text provided for this Intermediate Algebra problem?
+choices: A. It seems like there's an error in all the provided options in the given text.
+B. the answer is option C in the image.
+C. option B in the image is the appropriate response.
+D. option A in the image is the right option.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"<json>
+{
+  ""answer"": ""D"",
+  ""explanation"": ""Let a, b, c be the roots of x^3 - x - 1 = 0. Then a + b + c = 0, ab + bc + ca = -1, and abc = 1. Consider S = a(b - c)^2 + b(c - a)^2 + c(a - b)^2. Expanding gives S = a^2(b + c) + b^2(a + c) + c^2(a + b) - 6abc. Since b + c = -a, etc., S = -(a^3 + b^3 + c^3) - 6abc. For each root, a^3 = a + 1, so a^3 + b^3 + c^3 = (a + b + c) + 3 = 3. With abc = 1, S = -3 - 6 = -9. Therefore the correct option is D.""
+}
+</json>",D,"Let a, b, c be the roots of x^3 - x - 1 = 0. Then a + b + c = 0, ab + bc + ca = -1, and abc = 1. Consider S = a(b - c)^2 + b(c - a)^2 + c(a - b)^2. Expanding gives S = a^2(b + c) + b^2(a + c) + c^2(a + b) - 6abc. Since b + c = -a, etc., S = -(a^3 + b^3 + c^3) - 6abc. For each root, a^3 = a + 1, so a^3 + b^3 + c^3 = (a + b + c) + 3 = 3. With abc = 1, S = -3 - 6 = -9. Therefore the correct option is D."
+281,"context: The diagrams below show two pure samples of gas in identical closed, rigid containers. Each colored ball represents one gas particle. Both samples have the same number of particles.
+question: Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?
+choices: A. neither; the samples have the same temperature
+B. sample B
+C. sample A
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"{
+  ""answer"": ""C"",
+  ""explanation"": ""Kinetic energy per particle is KE = (1/2) m v^2. Both samples have the same average speed (v = 1700 m/s), but Sample A particles have greater mass (26 u) than Sample B (17 u). Therefore, Sample A has a higher average kinetic energy, and since temperature in an ideal gas is proportional to the average kinetic energy, Sample A is at a higher temperature.""
+}",C,"Kinetic energy per particle is KE = (1/2) m v^2. Both samples have the same average speed (v = 1700 m/s), but Sample A particles have greater mass (26 u) than Sample B (17 u). Therefore, Sample A has a higher average kinetic energy, and since temperature in an ideal gas is proportional to the average kinetic energy, Sample A is at a higher temperature."
+282,"question: What does the image represent?
+choices: A. A unicorn jumping over a rainbow
+B. A dragon in flight
+C. A llama standing straight
+D. A wolf howling at the moon
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""A"",
+  ""explanation"": ""The image uses bright, rainbow-like colors on the left and a horn-like turquoise triangle at the top, forming a stylized unicorn leaping over a rainbow. The red geometric figure resembles a horse's body in mid-jump, and the overall arrangement evokes a unicorn jumping over a rainbow.""
+}
+</json>",A,"The image uses bright, rainbow-like colors on the left and a horn-like turquoise triangle at the top, forming a stylized unicorn leaping over a rainbow. The red geometric figure resembles a horse's body in mid-jump, and the overall arrangement evokes a unicorn jumping over a rainbow."
+283,"question: Your objective is to recognize the scientific name of the organism based on the provided image.
+choices: A. Lynx rufus
+B. Felis silvestris
+C. Lynx pardinus
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"{
+  ""answer"": ""A"",
+  ""explanation"": ""The pictured wild cat resembles a bobcat (Lynx rufus) with a stout body, short tail, and ear tufts, along with a brownish fur pattern and dark markings. Felis silvestris (European wildcat) has a different facial structure and coat pattern, while Lynx pardinus (Iberian lynx) has a lighter, more orange-tawny color with distinct spot patterns. The combination of features aligns best with Lynx rufus.""
+}",A,"The pictured wild cat resembles a bobcat (Lynx rufus) with a stout body, short tail, and ear tufts, along with a brownish fur pattern and dark markings. Felis silvestris (European wildcat) has a different facial structure and coat pattern, while Lynx pardinus (Iberian lynx) has a lighter, more orange-tawny color with distinct spot patterns. The combination of features aligns best with Lynx rufus."
+284,"context: The diagrams below show two pure samples of gas in identical closed, rigid containers. Each colored ball represents one gas particle. Both samples have the same number of particles.
+question: Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?
+choices: A. sample B
+B. neither; the samples have the same temperature
+C. sample A
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"<json>
+{
+  ""answer"": ""A"",
+  ""explanation"": ""For each sample, average kinetic energy per particle is KE = (1/2) m v^2. Using m in atomic mass units (mass cancels in comparison) and given values: Sample A → KE_A ∝ 26 × 600^2 = 9.36 × 10^6. Sample B → KE_B ∝ 46 × 770^2 = 27.27 × 10^6. Since KE_B > KE_A, sample B has higher average kinetic energy, and thus higher temperature (temperature ∝ average KE for an ideal gas). Therefore, the correct choice is A (Sample B).""
+}
+</json>",A,"For each sample, average kinetic energy per particle is KE = (1/2) m v^2. Using m in atomic mass units (mass cancels in comparison) and given values: Sample A → KE_A ∝ 26 × 600^2 = 9.36 × 10^6. Sample B → KE_B ∝ 46 × 770^2 = 27.27 × 10^6. Since KE_B > KE_A, sample B has higher average kinetic energy, and thus higher temperature (temperature ∝ average KE for an ideal gas). Therefore, the correct choice is A (Sample B)."
+285,"context: In the image, you can observe numerous items.It's worth noting that we assume that the room temperature is 25 ° C at this time.
+question: Among the options provided in the image, which container will exhibit droplets on its inner wall first when left at room temperature?
+choices: A. Option B in the image
+B. Since all liquid temperatures are lower than the room temperature of 25°C, no containers given from the image options will exhibit inner wall condensation.
+C. Option A in the image
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""A"",
+  ""explanation"": ""Condensation on the inner wall will occur first for the coldest liquid, since it cools the inner surface below the dew point faster. Among the options, Container B has the coldest liquid at 10°C, so its inner wall will reach condensation conditions before the others (35°C, 71°C, 100°C). Therefore, the option corresponding to Container B (which is labeled A in the choices) is the first to exhibit droplets.""
+}
+</json>",A,"Condensation on the inner wall will occur first for the coldest liquid, since it cools the inner surface below the dew point faster. Among the options, Container B has the coldest liquid at 10°C, so its inner wall will reach condensation conditions before the others (35°C, 71°C, 100°C). Therefore, the option corresponding to Container B (which is labeled A in the choices) is the first to exhibit droplets."
+286,"context: The picture illustrates how the depths are distributed within a particular ocean. Within the image, you can see a contour map alongside a directional pointer.
+question: What's the depth of the most eastern point?
+choices: A. 19.1 km
+B. 16.0 km
+C. 16.3 km
+D. 22.2 km
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",D,"<json>
+{
+  ""answer"": ""C"",
+  ""explanation"": ""The most eastern point among the labeled locations is C (it sits farthest to the right on the map). The color at C corresponds to a depth just above 16 km, near the 16.42 km contour line, so the closest given value is 16.3 km.""
+}
+</json>",C,"The most eastern point among the labeled locations is C (it sits farthest to the right on the map). The color at C corresponds to a depth just above 16 km, near the 16.42 km contour line, so the closest given value is 16.3 km."
+287,"question: Which logical fallacy is used in the text?
+Since Laura Ellis became vice president of the parent-teacher association, student performance has declined and teacher morale is down. We on the school board believe that Ellis bears sole responsibility for the downtrend.
+choices: A. Option A in the image
+B. Option B in the image
+C. All answer options are incorrect
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"{
+  ""answer"": ""B"",
+  ""explanation"": ""The passage commits false causation (post hoc). It attributes the decline in student performance and teacher morale solely to Laura Ellis because the decline occurred after she became VP, implying causation from mere correlation and ignoring other potential factors.""
+}",B,"The passage commits false causation (post hoc). It attributes the decline in student performance and teacher morale solely to Laura Ellis because the decline occurred after she became VP, implying causation from mere correlation and ignoring other potential factors."
+288,"question: The following picture is a test of a Counting & Probability problem. Which of the following choices given in the text is correct?
+choices: A. option A in the image is the answer.
+B. the solution is option B in the image.
+C. All answer choices given in the text are incorrect
+D. the correct choice is option C in the image.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"{
+  ""answer"": ""A"",
+  ""explanation"": ""We count numbers n with 0 ≤ n < 10^7 whose digits sum to 12. Treat n as a 7-digit string with leading zeros: d1+...+d7 = 12, each 0 ≤ di ≤ 9. Without the upper bound, number of solutions is C(12+7-1,7-1) = C(18,6) = 18564. Subtract solutions where some di ≥ 10. By inclusion-exclusion, for one variable ≥10: choose which di (7 choices) and set di' = di-10, so sum becomes 2 across 7 variables, giving C(8,6) = 28 solutions. Thus subtract 7*28 = 196. No higher terms since 12-20 < 0. Therefore m = 18564 - 196 = 18368. Then star(m) is the sum of digits of 18368: 1+8+3+6+8 = 26. So the correct choice is A (26).""
+}",A,"We count numbers n with 0 ≤ n < 10^7 whose digits sum to 12. Treat n as a 7-digit string with leading zeros: d1+...+d7 = 12, each 0 ≤ di ≤ 9. Without the upper bound, number of solutions is C(12+7-1,7-1) = C(18,6) = 18564. Subtract solutions where some di ≥ 10. By inclusion-exclusion, for one variable ≥10: choose which di (7 choices) and set di' = di-10, so sum becomes 2 across 7 variables, giving C(8,6) = 28 solutions. Thus subtract 7*28 = 196. No higher terms since 12-20 < 0. Therefore m = 18564 - 196 = 18368. Then star(m) is the sum of digits of 18368: 1+8+3+6+8 = 26. So the correct choice is A (26)."
+289,"question: Look at the following schedule. Dominic is at Adams Boulevard at 11.30 AM How soon can he get to Church Boulevard?
+choices: A. 11:00 AM.
+B. 3:00 PM.
+C. 10:30 AM.
+D. 1:30 PM.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",D,"{
+  ""answer"": ""D"",
+  ""explanation"": ""From the schedule, Adams Boulevard has train times at 8:45 AM, 11:15 AM, and 11:45 AM. Dominic is at Adams at 11:30 AM, so he cannot catch 11:15 AM. The next train is at 11:45 AM. The corresponding Church Boulevard time for that same train is 1:30 PM. Therefore, the earliest arrival at Church Boulevard is 1:30 PM, which is option D.""
+}",D,"From the schedule, Adams Boulevard has train times at 8:45 AM, 11:15 AM, and 11:45 AM. Dominic is at Adams at 11:30 AM, so he cannot catch 11:15 AM. The next train is at 11:45 AM. The corresponding Church Boulevard time for that same train is 1:30 PM. Therefore, the earliest arrival at Church Boulevard is 1:30 PM, which is option D."
+290,"context: In the picture, you can see multiple items.It's worth noting that we should consider the room temperature to be 25 °C at this moment.
+question: Among the options provided in the image, which container will exhibit droplets on the inner wall first when left at room temperature?
+choices: A. Option A in the image
+B. Because all temperatures are lower than the room temperature of 25°C, no containers will exhibit inner wall condensation within the given image options.
+C. Option B in the image
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"<json>
+{
+  ""answer"": ""A"",
+  ""explanation"": ""Condensation on the inner wall will occur when the vapor from the hot liquid inside the container contacts the cooler inner surface (25°C). The hotter the liquid, the more vapor is produced and the faster condensation will occur. Among the given two mapped options, Container C has a higher temperature (47°C) than Container D (30°C), so Container C will show droplets on the inner wall first. Therefore, Choice A (Option A in the image, corresponding to Container C) is correct.""
+}
+</json>",A,"Condensation on the inner wall will occur when the vapor from the hot liquid inside the container contacts the cooler inner surface (25°C). The hotter the liquid, the more vapor is produced and the faster condensation will occur. Among the given two mapped options, Container C has a higher temperature (47°C) than Container D (30°C), so Container C will show droplets on the inner wall first. Therefore, Choice A (Option A in the image, corresponding to Container C) is correct."
+291,"context: This image illustrates the economic condition of Country 2, Country 1 and Country 5.
+question: Can you determine the average hourly wages of Country 2, Country 1 and Country 5 for the year 2023?
+choices: A. 119.94 $ per h, 124.65 $ per h, 94.47 $ per h
+B. 95.34 $ per h, 124.65 $ per h, 119.94 $ per h
+C. 119.94 $ per h, 124.65 $ per h, 95.34 $ per h
+D. 94.47 $ per h, 124.65 $ per h, 119.94 $ per h
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"<json>
+{
+  ""answer"": ""C"",
+  ""explanation"": ""From the chart, the 2023 values are: Country 2 weekly wage = 4561.30; Country 1 weekly wage = 4504.79; Country 5 weekly wage = 4273.59. The 2023 weekly working hours are: Country 2 = 38.03 h, Country 1 = 36.14 h, Country 5 approximately 44.8 h (rounded). Compute hourly wages: Country 2 ≈ 4561.30 / 38.03 ≈ 119.94 $/h; Country 1 ≈ 4504.79 / 36.14 ≈ 124.65 $/h; Country 5 ≈ 4273.59 / 44.81 ≈ 95.34 $/h. Among the provided options, the closest match is C: 119.94 $ per h, 124.65 $ per h, 95.34 $ per h.""
+}
+</json>",C,"From the chart, the 2023 values are: Country 2 weekly wage = 4561.30; Country 1 weekly wage = 4504.79; Country 5 weekly wage = 4273.59. The 2023 weekly working hours are: Country 2 = 38.03 h, Country 1 = 36.14 h, Country 5 approximately 44.8 h (rounded). Compute hourly wages: Country 2 ≈ 4561.30 / 38.03 ≈ 119.94 $/h; Country 1 ≈ 4504.79 / 36.14 ≈ 124.65 $/h; Country 5 ≈ 4273.59 / 44.81 ≈ 95.34 $/h. Among the provided options, the closest match is C: 119.94 $ per h, 124.65 $ per h, 95.34 $ per h."
+292,"question: What shape does the beige part in the tangram image represent?
+choices: A. Burial Tomb
+B. Pyramid
+C. Staircase
+D. Sand
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",B,"<json>
+{
+  ""answer"": ""B"",
+  ""explanation"": ""The beige piece is a small triangle positioned at the top of the tangram configuration. In this arrangement, it contributes to the overall pyramid-like silhouette formed by the surrounding pieces, so it represents a pyramid. The other options do not match the geometric composition shown.""
+}
+</json>",B,"The beige piece is a small triangle positioned at the top of the tangram configuration. In this arrangement, it contributes to the overall pyramid-like silhouette formed by the surrounding pieces, so it represents a pyramid. The other options do not match the geometric composition shown."
+293,"context: The picture illustrates the topography of a specific place through a map. In the graphic, there's a contour map paired with a directional symbol.
+question: What's the elevation of the easternmost point?
+choices: A. 2.3 km
+B. 1.7 km
+C. 0.2 km
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""A"",
+  ""explanation"": ""The easternmost point is labeled A. Its color matches the green–yellow region on the colorbar around 2.18–2.3 km. Among the given choices, 2.3 km best corresponds to that color, so the elevation is approximately 2.3 km.""
+}
+</json>",A,"The easternmost point is labeled A. Its color matches the green–yellow region on the colorbar around 2.18–2.3 km. Among the given choices, 2.3 km best corresponds to that color, so the elevation is approximately 2.3 km."
+294,"context: In the image, you'll find both a background image and various picture choices. Within the image, there exists both a background image and a selection of pictures.
+question: Your goal is to choose an option featuring an organism with comparable environmental adaptions.
+choices: A. Figure 1
+B. Figure 2
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"{
+  ""answer"": ""A"",
+  ""explanation"": ""Figure 1 depicts a heron, an aquatic bird that feeds on fish and inhabits wetlands, marshes, or lakes—similar environmental adaptations to the common kingfisher. Figure 2 shows a blue songbird with a different feeding strategy and habitat, making it less comparable in environmental adaptations.""
+}",A,"Figure 1 depicts a heron, an aquatic bird that feeds on fish and inhabits wetlands, marshes, or lakes—similar environmental adaptations to the common kingfisher. Figure 2 shows a blue songbird with a different feeding strategy and habitat, making it less comparable in environmental adaptations."
+295,"question: Which text uses the word travesty in its traditional sense?
+choices: A. Option A in the image
+B. Option B in the image
+C. The given choices are misleading.
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"{
+  ""answer"": ""A"",
+  ""explanation"": ""Traditional sense of travesty refers to a grotesque parody or debased imitation of something serious. In option A, the translation is described as 'a travesty of the original story,' meaning it distorts Cervantes's tale as a mockery. In option B, travesty is used to lament a regrettable outcome (survival of only 33 pages), which is closer to modern usage rather than the traditional sense.""
+}",A,"Traditional sense of travesty refers to a grotesque parody or debased imitation of something serious. In option A, the translation is described as 'a travesty of the original story,' meaning it distorts Cervantes's tale as a mockery. In option B, travesty is used to lament a regrettable outcome (survival of only 33 pages), which is closer to modern usage rather than the traditional sense."
+296,"context: This visual representation provides insight into how depths vary across a certain ocean. In the graphic, there's a contour map paired with a directional symbol.
+question: What is the westernmost point's depth?
+choices: A. 19.3 km
+B. 13.3 km
+C. 3.2 km
+D. 12.3 km
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"{
+  ""answer"": ""C"",
+  ""explanation"": ""The westernmost point A is depicted in the lightest color on the depth contour, corresponding to the shallowest depths on the color bar (around ~3 km). The other options refer to much deeper depths that are not at A. Therefore, the correct choice is C (3.2 km).""
+}",C,"The westernmost point A is depicted in the lightest color on the depth contour, corresponding to the shallowest depths on the color bar (around ~3 km). The other options refer to much deeper depths that are not at A. Therefore, the correct choice is C (3.2 km)."
+297,"question: After thoroughly reviewing the picture, can you confidently pick the right option that solves the Algebra problem?
+choices: A. All given choices given in the text are wrong.
+B. option B in the image should be selected.
+C. the correct choice is option D in the image.
+D. the answer is option C in the image
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",D,"{
+  ""answer"": ""C"",
+  ""explanation"": ""Let A0 = a and B0 = b with a + b = 30. After 5 days, A5 = 32a and B5 = 243b, so 32a + 243b = 3281. Substituting a = 30 − b gives 32(30 − b) + 243b = 3281 => 960 + 211b = 3281 => b = 11, a = 19. Therefore A5 = 32 × 19 = 608. The correct choice is (C) 608.""
+}",C,"Let A0 = a and B0 = b with a + b = 30. After 5 days, A5 = 32a and B5 = 243b, so 32a + 243b = 3281. Substituting a = 30 − b gives 32(30 − b) + 243b = 3281 => 960 + 211b = 3281 => b = 11, a = 19. Therefore A5 = 32 × 19 = 608. The correct choice is (C) 608."
+298,"question: Based on the choices available in the image, identify the scientific name of the organism depicted in the main image.
+choices: A. All given choices are wrong.
+B. Ardea herodias
+C. Cyanocitta cristata
+D. Chroicocephalus scopulinus
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",A,"{
+  ""answer"": ""A"",
+  ""explanation"": ""The main image depicts a sea urchin (an echinoderm). None of the given options (B: Ardea herodias, C: Cyanocitta cristata, D: Chroicocephalus scopulinus) are sea urchins; they are birds. Therefore, the correct choice is A: All given choices are wrong.""
+}",A,"The main image depicts a sea urchin (an echinoderm). None of the given options (B: Ardea herodias, C: Cyanocitta cristata, D: Chroicocephalus scopulinus) are sea urchins; they are birds. Therefore, the correct choice is A: All given choices are wrong."
+299,"question: Based on the choices available in the image, identify the scientific name of the organism depicted in the main image.
+choices: A. Neofelis nebulosa
+B. Haliaeetus pelagicus
+C. Larus michahellis
+D. Strix varia
+
+Please respond with an answer from the following options: A, B, C, D (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",C,"<json>
+{
+  ""answer"": ""C"",
+  ""explanation"": ""The main image depicts a white gull-like seabird with yellow legs and a yellow beak, standing on water. Among the options, Larus michahellis corresponds to the yellow-legged gull, a gull species. The other choices refer to non-gull species: Neofelis nebulosa (clouded leopard), Haliaeetus pelagicus (Steller's sea eagle), and Strix varia (barred owl). Therefore the correct scientific name is Larus michahellis (option C).""
+}
+</json>",C,"The main image depicts a white gull-like seabird with yellow legs and a yellow beak, standing on water. Among the options, Larus michahellis corresponds to the yellow-legged gull, a gull species. The other choices refer to non-gull species: Neofelis nebulosa (clouded leopard), Haliaeetus pelagicus (Steller's sea eagle), and Strix varia (barred owl). Therefore the correct scientific name is Larus michahellis (option C)."

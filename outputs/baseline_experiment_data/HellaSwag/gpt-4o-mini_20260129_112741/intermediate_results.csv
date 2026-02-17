@@ -1,0 +1,481 @@
+data_id,assembled_text,label,raw_response,answer,explanation
+200,"ctx: [header] How to feed bees [title] Pick a frame feeder. [step] This is the most common feeder to use. These can be wood or plastic.
+endings: A. You want to pick a feeder in the 1-2 gallon range. Some models come with coarse siding to let the bees climb along the sides.
+B. Feeders that are also water-based are best because they are lightweight enough to keep the bees' food from sloshing around, and they are also easier to handle. [substeps] Some beekeeping stores and online sellers are also specializing in making walnut feeders.
+C. Plastic frames come in both sizes, and are often labeled as being pyrethrin or brabstoglobin-free. These feeders should fit the size of your colony.
+D. [substeps] On the downside, this is the least optimal type for attracting bees. Their soft, powdery shells add an additional element of comfort to the feeder.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",0,"<json>
+{
+    ""answer"": ""0"",
+    ""explanation"": ""Option A is the most relevant continuation of the step about picking a frame feeder. It provides specific guidance on the size of the feeder and mentions features that are beneficial for bees, such as coarse siding that allows bees to climb. The other options either introduce unrelated concepts (B and D) or focus on specific materials without addressing the size and usability of the feeder (C). Therefore, option A is the best fit.""
+}
+</json>",0,"Option A is the most relevant continuation of the step about picking a frame feeder. It provides specific guidance on the size of the feeder and mentions features that are beneficial for bees, such as coarse siding that allows bees to climb. The other options either introduce unrelated concepts (B and D) or focus on specific materials without addressing the size and usability of the feeder (C). Therefore, option A is the best fit."
+201,"ctx: [header] How to cook white rice without a rice cooker [title] Place the rice in a colander. [step] For the recipe, you'll need 1 cup (225 g) of white rice, though you can adjust the amount based on how many people you're cooking for. In general, you should have ½ cup (112 ½ g) of uncooked rice per person.
+endings: A. [substeps] If you are cooking 2 people, you can only cook the whole rice. If you are cooking more people, you may need to boil extra rice for each person.
+B. If you're cooking less, plan to do less and add more white rice, instead. [substeps] For example, you might use cooked rice instead of uncooked rice.
+C. Add the rice to a colander or strainer so water can easily pass over it. [title] Run cold water over the rice to rinse it.
+D. [substeps] It's important to use uncooked rice, especially if you're cooking more than 4 people. That's why you shouldn't use a colander if you're cooking only 2 or 3 people.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",2,"<json>
+{
+    ""answer"": ""2"",
+    ""explanation"": ""Option 2, 'Add the rice to a colander or strainer so water can easily pass over it,' is the most relevant and logical continuation of the step 'Place the rice in a colander.' This step directly follows the action of placing the rice in a colander, as it describes what to do next, which is to rinse the rice. The other options either provide irrelevant information or do not logically follow the initial step.""
+}
+</json>",2,"Option 2, 'Add the rice to a colander or strainer so water can easily pass over it,' is the most relevant and logical continuation of the step 'Place the rice in a colander.' This step directly follows the action of placing the rice in a colander, as it describes what to do next, which is to rinse the rice. The other options either provide irrelevant information or do not logically follow the initial step."
+202,"ctx: [header] How to be friends with the guy you like [title] Get to know a friend of the boy you like. [step] If he has a friend who's a girl, get to know her. You will get to hang out with him when she is with him.
+endings: A. There are two main types of boys and it is important to get a close understanding of them to get to know them better. [substeps] Female boys like to be in the "" girl "" category.
+B. If you start thinking about him when you are out. [substeps] Try saying something like, "" hey boy! Try watching this movie my brother just went on.
+C. Try to be included in a group activity with them so that you can talk to the boy. [title] Smile and say "" hi "" whenever you see him.
+D. You can play football together, or take up board games together. If you see them going together, keep your distance.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",2,"<json>
+{
+    ""answer"": ""2"",
+    ""explanation"": ""Option 2 suggests trying to be included in a group activity with the boy you like, which aligns well with the initial step of getting to know a friend of his. This approach allows for natural interaction and conversation, making it easier to build a friendship with him while also being in a comfortable social setting. Additionally, it emphasizes the importance of engaging in activities that can foster connection, which is a key aspect of developing a friendship.""
+}
+</json>",2,"Option 2 suggests trying to be included in a group activity with the boy you like, which aligns well with the initial step of getting to know a friend of his. This approach allows for natural interaction and conversation, making it easier to build a friendship with him while also being in a comfortable social setting. Additionally, it emphasizes the importance of engaging in activities that can foster connection, which is a key aspect of developing a friendship."
+203,"ctx: Several young men play a game on a foosball table. a new player
+endings: A. comes in, and begins shuffling the cards, while the dealer gives tips.
+B. passes the ball to the other one.
+C. walks up to the table, counts the balls and indicates for his score.
+D. arrives, who is a much older man amd plays a game with the younger men.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",3,"<json>
+{
+    ""answer"": ""3"",
+    ""explanation"": ""The context describes a group of young men playing foosball, and the most fitting ending is that a new player arrives who is a much older man and plays a game with the younger men. This scenario introduces a new dynamic to the game and highlights the interaction between different generations, which is a common theme in social games like foosball.""
+}
+</json>",3,"The context describes a group of young men playing foosball, and the most fitting ending is that a new player arrives who is a much older man and plays a game with the younger men. This scenario introduces a new dynamic to the game and highlights the interaction between different generations, which is a common theme in social games like foosball."
+204,"ctx: People dive into the pool and start swimming. A person reaches the end and takes their goggles off. they
+endings: A. wave at the camera and smile.
+B. start swimming back and forth toward the end.
+C. finish diving and get back in the water.
+D. continue swimming, and then they're in a pool jumping in small inflatable tubes.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",0,"<json>
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The scenario describes a person who has just reached the end of the pool and removed their goggles. Among the options provided, option A (wave at the camera and smile) is a plausible action after finishing a swim, as it suggests a moment of celebration or acknowledgment. However, the other options (B, C, and D) imply continued activity in the pool, which may not align with the context of having just finished swimming. Therefore, option A is the most fitting, but since the answer must be from the options 0, 1, 2, or 3, and none of these correspond to the actions described, the answer is 0, indicating none of the options are suitable.""
+}
+</json>",0,"The scenario describes a person who has just reached the end of the pool and removed their goggles. Among the options provided, option A (wave at the camera and smile) is a plausible action after finishing a swim, as it suggests a moment of celebration or acknowledgment. However, the other options (B, C, and D) imply continued activity in the pool, which may not align with the context of having just finished swimming. Therefore, option A is the most fitting, but since the answer must be from the options 0, 1, 2, or 3, and none of these correspond to the actions described, the answer is 0, indicating none of the options are suitable."
+205,"ctx: [header] How to go to the hospital [title] Assess the situation. [step] Before any actions are taken, you need to determine whether the patient's condition warrants transportation by emergency services or not. You should always ask the patient for their preference and take this into account providing that he/she is not unconscious, delirious, or in shock (in these cases, an ambulance should be called immediately).
+endings: A. In other words, assess the situation before proceeding. [substeps] Consider the age, age, and activity level of the patient.
+B. Undue force to stop a patient after they die can be extremely dangerous. Never stop a patient after the immediate evacuation and any medical intervention that the patient requires.
+C. [substeps] There are a number of different types of emergency to be concerned about. You should always pay attention to the situation where the patient appears to have maintained conscious.
+D. Here are a few common reasons for going to the hospital without an ambulance : [substeps] The patient is going into labor. Labor generally takes a long time, and most deliveries are not life-threatening to the mother or baby.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",3,"<json>
+{
+    ""answer"": ""0"",
+    ""explanation"": ""Option A is the most relevant and logical continuation of the provided context. It emphasizes the importance of assessing the situation before taking any action, which aligns with the initial step of determining whether the patient's condition requires emergency services. The mention of considering the patient's age, activity level, and other factors is crucial in making an informed decision about their transportation to the hospital.""
+}
+</json>",0,"Option A is the most relevant and logical continuation of the provided context. It emphasizes the importance of assessing the situation before taking any action, which aligns with the initial step of determining whether the patient's condition requires emergency services. The mention of considering the patient's age, activity level, and other factors is crucial in making an informed decision about their transportation to the hospital."
+206,"ctx: A man and woman are standing in a starkly white room. They lay plastic on the ground and fill a tub with white paint. they
+endings: A. then demonstrate how to hang a strip of wallpaper onto the wall.
+B. paint the bathroom walls and sink with the paint can.
+C. use liquid adhesive to create the foil.
+D. then paint the walls black.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",0,"<json>
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The context describes a man and woman preparing to paint in a starkly white room, filling a tub with white paint. Among the options, 'B. paint the bathroom walls and sink with the paint can' logically follows their action of preparing paint, as it directly relates to the task of painting the walls and sink in the room. The other options either introduce unrelated tasks or contradict the initial setup of using white paint.""
+}
+</json>",1,"The context describes a man and woman preparing to paint in a starkly white room, filling a tub with white paint. Among the options, 'B. paint the bathroom walls and sink with the paint can' logically follows their action of preparing paint, as it directly relates to the task of painting the walls and sink in the room. The other options either introduce unrelated tasks or contradict the initial setup of using white paint."
+207,"ctx: [header] How to treat upper back pain [title] Change or take a break from your normal routine. [step] Upper back pain is often caused by repetitive motions at work or minor injuries related to playing sports or vigorous exercise. As a first measure, take a break from the activity that may have resulted in the strain and rest for a few days.
+endings: A. [substeps] Talk to your physician or physical therapist if you have any other health issues or concerns regarding upper back pain. You may want to consult your doctor if other health conditions can affect your upper back pain.
+B. If your problem is work related, talk to your boss about switching to a different activity or improving the ergonomics of your work station. If the pain is exercise related, you may be working out too aggressively or with bad form.
+C. [substeps] If you're not currently participating in sports practices or activities, during this time, do not exercise. Many people with upper back pain respond better to exercising because the' leg strain' has been alleviated.
+D. Restrict yourself to activities that you are unwilling to do and that engage the inactive muscles that are associated with higher back pain. [substeps] When you visit with your doctor or physical therapist, ask them to refer you to a physical therapist.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",1,"<json>
+{
+    ""answer"": ""1"",
+    ""explanation"": ""Option B is the most relevant and practical advice for someone experiencing upper back pain related to work or exercise. It suggests discussing the issue with a boss to improve ergonomics or reassess workout intensity and form, which directly addresses the potential causes of the pain. The other options either suggest consulting a physician (A), which is less immediate, or provide less actionable advice (C and D). Therefore, option B is the best choice.""
+}
+</json>",1,"Option B is the most relevant and practical advice for someone experiencing upper back pain related to work or exercise. It suggests discussing the issue with a boss to improve ergonomics or reassess workout intensity and form, which directly addresses the potential causes of the pain. The other options either suggest consulting a physician (A), which is less immediate, or provide less actionable advice (C and D). Therefore, option B is the best choice."
+208,"ctx: A man lays down on the floor over a mat. the man
+endings: A. stands up then bungee jumps.
+B. begins to get a tattoo on his back with ink from a paint brush.
+C. holds a weight ovebe his head.
+D. begins recouping out of a box.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",2,"<json>
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The scenario describes a man laying down on a mat, which suggests he may be preparing for an activity that involves being on the ground. Among the options provided, option B, 'begins to get a tattoo on his back with ink from a paint brush,' is the most plausible as it involves him being on the floor and could logically follow from that position. The other options either require standing or do not fit the context of laying down.""
+}
+</json>",1,"The scenario describes a man laying down on a mat, which suggests he may be preparing for an activity that involves being on the ground. Among the options provided, option B, 'begins to get a tattoo on his back with ink from a paint brush,' is the most plausible as it involves him being on the floor and could logically follow from that position. The other options either require standing or do not fit the context of laying down."
+209,"ctx: [header] How to sync outlook calendar with iphone [title] Connect your iphone to your computer using a usb cable. [step] Itunes will automatically launch upon recognizing your device. [title] Click on the name of your iphone in the left sidebar of itunes.
+endings: A. [step] Your calendar has been synced to your device. [substeps] If this method does not work you'll need to install ms update.
+B. [title] Select your iphone's apple application from the drop-down menu in the upper left-hand corner. [step] The application will open in a new window.
+C. [title] Click on "" info "" at the top of your itunes session. [title] Click on "" sync calendars from, "" then select "" outlook.
+D. [step] Upon adding your iphone to itunes, itunes will take it to the screen where you will see a list of all your icloud accounts, and send from your iphone. [title] Select "" icloud "" from the list of accounts you wish to sync to your iphone.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",2,"<json>
+{
+    ""answer"": ""2"",
+    ""explanation"": ""Option 2 (C) is the most logical continuation of the steps provided for syncing an Outlook calendar with an iPhone using iTunes. After selecting the iPhone in iTunes, the next step would typically involve accessing the 'Info' tab to manage calendar sync settings, which aligns with the instruction to click on 'sync calendars from' and select 'Outlook'. This step is crucial for completing the synchronization process.""
+}
+</json>",2,"Option 2 (C) is the most logical continuation of the steps provided for syncing an Outlook calendar with an iPhone using iTunes. After selecting the iPhone in iTunes, the next step would typically involve accessing the 'Info' tab to manage calendar sync settings, which aligns with the instruction to click on 'sync calendars from' and select 'Outlook'. This step is crucial for completing the synchronization process."
+210,"ctx: [header] How to clean a wood pipe [title] Run a pipe cleaner through the pipe before you use it. [step] Even if you have cleaned your pipe after the last time you used it, you should always clean it before you smoke it. Take a pipe cleaner and run it through the pipe.
+endings: A. This helps get rid of any remaining ash or dottle. [substeps] Gently knock the pipe in your palm to get the debris from the bowl.
+B. Repeat this every few hours to keep up with cleaning time. [substeps] Wax the pipe when you are finished using it.
+C. This will help remove any pollen stuck to the pipe as you smoke. [substeps] If you do not have a pipe cleaner, you can purchase a pipe cleaner from a hardware store.
+D. What's more, if your pipe is in a bowl, run tap water through it instead. [title] Sit your pipe cleaner or water bottle upright and open it.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",0,"<json>
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The most relevant ending to the step about running a pipe cleaner through the pipe is A, which states that this helps get rid of any remaining ash or dottle. This directly relates to the action of cleaning the pipe before use, as it emphasizes the importance of ensuring the pipe is clean for a better smoking experience. The other options do not directly connect to the immediate action of cleaning the pipe before use.""
+}
+</json>",0,"The most relevant ending to the step about running a pipe cleaner through the pipe is A, which states that this helps get rid of any remaining ash or dottle. This directly relates to the action of cleaning the pipe before use, as it emphasizes the importance of ensuring the pipe is clean for a better smoking experience. The other options do not directly connect to the immediate action of cleaning the pipe before use."
+211,"ctx: A series of festival events are displayed including a group of people mock sword fighting, playing instruments, dancing, and playing mini games of beer ping. a group of children
+endings: A. play beer pong while the kids watch on the side as the game moves around.
+B. fire ping pong balls at the hoop outside.
+C. play to later as the kids take turns throwing beer pong balls at each others faces.
+D. are shown at the end of one of the outdoor wooden picnic tables watching a beer pong game with shots of water in front of them.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",3,"<json>
+{
+    ""answer"": ""3"",
+    ""explanation"": ""Option D describes a scenario where children are watching a beer pong game while having shots of water in front of them. This is a more appropriate and realistic depiction of children being present at a festival event, as it suggests they are observing rather than participating in a drinking game. The other options either involve the children actively participating in beer pong (which is not suitable for children) or depict scenarios that are less likely to occur in a family-friendly festival setting.""
+}
+</json>",3,"Option D describes a scenario where children are watching a beer pong game while having shots of water in front of them. This is a more appropriate and realistic depiction of children being present at a festival event, as it suggests they are observing rather than participating in a drinking game. The other options either involve the children actively participating in beer pong (which is not suitable for children) or depict scenarios that are less likely to occur in a family-friendly festival setting."
+212,"ctx: A player looks around while another steps up to the plate and several players and coaches look around and laugh. more players
+endings: A. are seen walking around and one grabs his hat to pull it down.
+B. are playing in the background and one of the players hangs upside down over the drop from the net while the camera mans stay on him and gradually angles back up to watch him at his position just below the net.
+C. step up to the plate and pretend to hit the batter but the batter waits for it and hits him in the head.
+D. are shown playing beer pong while the game goes on behind them.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",0,"<json>
+{
+    ""answer"": ""1"",
+    ""explanation"": ""Option B describes a scenario where players are actively engaged in a playful manner, which aligns with the context of players and coaches looking around and laughing. The imagery of one player hanging upside down adds a humorous and light-hearted element to the scene, fitting the overall atmosphere of camaraderie and fun among the players.""
+}
+</json>",1,"Option B describes a scenario where players are actively engaged in a playful manner, which aligns with the context of players and coaches looking around and laughing. The imagery of one player hanging upside down adds a humorous and light-hearted element to the scene, fitting the overall atmosphere of camaraderie and fun among the players."
+213,"ctx: [header] How to draw blood from hard to hit veins [title] Make sure your tourniquet has been applied properly. [step] Applying a tourniquet increases the amount of blood in the vein to make them stand out more. The tourniquet should not be so tight that it cuts off the circulation.
+endings: A. This makes it hard to attach just about anything, like safety pins or bandages, to external vessels. [title] Do not put anything too heavy on the blood vessels.
+B. [substeps] If it is a wrist tourniquet, you might want to remove it first. Apply the tourniquet first before you slide the string off.
+C. [substeps] The tourniquet should be put on the arm about four inches above the vein. A blood pressure cuff that is inflated to 40-60 mm hg also works well.
+D. [substeps] Some tourniquet manufacturers may ask you to stand to avoid any contact with blood. These tourniquet guidelines vary by manufacturer.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",2,"<json>
+{
+    ""answer"": ""2"",
+    ""explanation"": ""Option C provides specific and relevant substeps for applying a tourniquet correctly, which is essential for drawing blood from hard-to-hit veins. It mentions the appropriate placement of the tourniquet and suggests an alternative method using a blood pressure cuff, which is practical advice for improving vein visibility. The other options either do not relate directly to the proper application of a tourniquet or provide irrelevant information.""
+}
+</json>",2,"Option C provides specific and relevant substeps for applying a tourniquet correctly, which is essential for drawing blood from hard-to-hit veins. It mentions the appropriate placement of the tourniquet and suggests an alternative method using a blood pressure cuff, which is practical advice for improving vein visibility. The other options either do not relate directly to the proper application of a tourniquet or provide irrelevant information."
+214,"ctx: [header] How to wire a light [title] Cut power to your circuit. [step] The best way to do this is by turning off the electricity supplied to the circuit on which you will be working at the junction box (also called a fuse box) for your home. Switch the breaker of your fuse-box so the fuse for the circuit supplying electricity to your fixture reads "" off.
+endings: A. "" then you should wait for the breaker to die down and then turn the circuit off. [substeps] The simplest way to do this is to blow to fill the fuse box with gas or discharge gas before turning the circuit back on.
+B. "" turn this switch to replace the old fuse in the wall. When wiring larger fixtures, such as light fixtures such as a stereo or television, it's best to power off any modern fuse.
+C. "" the circuit may turn white or yellow, which is normal. [title] Confirm that the circuit you will be wiring is fully functional and functioning properly.
+D. "" [substeps] It's always a good idea to double-check the flow of electricity by checking the light itself before moving forward with this project. Flick the light on, and if the circuit has been disabled, the light should stay off.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",3,"<json>
+{
+    ""answer"": ""3"",
+    ""explanation"": ""The most logical ending to follow the instruction of confirming that the circuit is off after cutting power is option D. It emphasizes the importance of double-checking that the light remains off, which is a crucial safety step before proceeding with any wiring work. The other options either provide irrelevant or incorrect information regarding the process of confirming the circuit's status.""
+}
+</json>",3,"The most logical ending to follow the instruction of confirming that the circuit is off after cutting power is option D. It emphasizes the importance of double-checking that the light remains off, which is a crucial safety step before proceeding with any wiring work. The other options either provide irrelevant or incorrect information regarding the process of confirming the circuit's status."
+215,"ctx: [header] How to design a home office [title] Separate your workspace from the rest of your home. [step] Create a barrier between yourself and the rest of your household. Store everything you need for your work in your office so you can be efficient in your space.
+endings: A. Surround yourself with those things when you are not working or when you are at home. [substeps] Some things you might consider swapping out for work space include a box of stamps, binders, or a zip lock bag for papers.
+B. [substeps] Designate a large area to put your workspace so there isn't too much furniture or anything in your workspace that belongs in it. Keep tools, supplies, and other good items, as well as other things to clutter up the space, in this area.
+C. Keep everything work related out of the rest of your home to help you maintain a work-life balance. [substeps] Even if you live alone, you need a space that can help you create a work-life balance.
+D. [substeps] If possible, store all of your workspace in another area and while you are working there keep it small to avoid the temptation of finding ways to unload the workspace entirely. Set the main work space aside, so it is easier to monitor work to ensure it finishes before whatever happens within the works space.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",2,"<json>
+{
+    ""answer"": ""2"",
+    ""explanation"": ""Option C is the most relevant to the step of separating your workspace from the rest of your home. It emphasizes the importance of keeping work-related items out of your living space to maintain a work-life balance, which aligns with the goal of creating a distinct barrier between work and home life. This approach helps in establishing a clear boundary, making it easier to focus on work during working hours and relax during personal time.""
+}
+</json>",2,"Option C is the most relevant to the step of separating your workspace from the rest of your home. It emphasizes the importance of keeping work-related items out of your living space to maintain a work-life balance, which aligns with the goal of creating a distinct barrier between work and home life. This approach helps in establishing a clear boundary, making it easier to focus on work during working hours and relax during personal time."
+216,"ctx: [header] How to make a pom pom without cardboard [title] Take one end of your yarn and tuck it between your second (index) and third (middle) fingers. [title] Loosely wrap your yarn around those two fingers two or three times. [title] When you can do so without your yarn falling off, spread your second and third finger as wide as you can.
+endings: A. [step] Keep them spread for the duration of the project. [title] Wrap your yarn around those two fingers, close to the base of them, as many times as necessary.
+B. [title] Cut your felt fabric and unfold it on a flat surface. [title] Cut the fabric into a small, rectangular square shape that is approximately four times as wide as your felt when you aren't using cardboard or cardboard.
+C. [title] Lie on one side of the pom pom and wrap one piece around each finger. [title] Place your third and fourth fingers under either index finger.
+D. [title] Grab two other ends of the yarn or wrap your top finger around the middle of the needle to hold the yarn in place. [title] Bring each finger up to shoulder height.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",0,"<json>
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The most logical continuation from the provided steps is option A. It directly follows the instruction of keeping the fingers spread and continues with the process of wrapping the yarn around the fingers. The other options (B, C, D) do not relate to the pom pom making process without cardboard and introduce unrelated steps or materials.""
+}
+</json>",0,"The most logical continuation from the provided steps is option A. It directly follows the instruction of keeping the fingers spread and continues with the process of wrapping the yarn around the fingers. The other options (B, C, D) do not relate to the pom pom making process without cardboard and introduce unrelated steps or materials."
+217,"ctx: Four males, three teenagers and a young boy are outside in a back yard playing croquet. as the boys
+endings: A. take turns, only one ball goes through the arch as the other ones go in the grass and over the trees.
+B. continue to play, two girls comes out, talk to them while they continue playing and the boy on the left pushes the puck the male grabs one of the girls.
+C. hit the ball around, one of the males uses it to hit the goalie.
+D. play, the older boy speaks to the older son.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",0,"<json>
+{
+    ""answer"": ""1"",
+    ""explanation"": ""Option B describes a scenario where the boys continue to play croquet and interact with two girls who come out to talk to them. This suggests a social dynamic and continuity in the game, which fits well with the context of the boys playing in the backyard. The other options either depict a less engaging scenario (A), an unrelated action (C), or a vague interaction (D) that doesn't clearly connect to the game of croquet.""
+}
+</json>",1,"Option B describes a scenario where the boys continue to play croquet and interact with two girls who come out to talk to them. This suggests a social dynamic and continuity in the game, which fits well with the context of the boys playing in the backyard. The other options either depict a less engaging scenario (A), an unrelated action (C), or a vague interaction (D) that doesn't clearly connect to the game of croquet."
+218,"ctx: A man is seen speaking to the camera while people play shuffleboard behind him. Several clips are shown of people playing shuffle board. more people
+endings: A. speak to the camera as more clips of the game are shown.
+B. hold up shuffleboard and speak to the camera.
+C. speak to the camera while the man continues.
+D. are seen playing shuffleboard and some writing down notes.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",0,"<json>
+{
+    ""answer"": ""2"",
+    ""explanation"": ""The context describes a man speaking to the camera while shuffleboard is being played in the background. The most fitting ending is option C, where more people are seen speaking to the camera while the man continues, as it maintains the focus on the man speaking while also incorporating the activity happening behind him. This aligns with the narrative flow of the scene.""
+}
+</json>",2,"The context describes a man speaking to the camera while shuffleboard is being played in the background. The most fitting ending is option C, where more people are seen speaking to the camera while the man continues, as it maintains the focus on the man speaking while also incorporating the activity happening behind him. This aligns with the narrative flow of the scene."
+219,"ctx: [header] How to stay in a good emotional condition [title] Take care of your thoughts. [step] You will have to make sure that you spend more time thinking about things you like, than you think about things you dislike. Your thoughts have direct access to your emotions.
+endings: A. If you think about unpleasant things for a long time, you may damage your ability to enjoy your life permanently! [title] Take care of your words. [step] When somebody talks to you, avoid talking like a victim.
+B. If you wait to cry, you will not have time to be emotional. Take the time to truly focus on what you are thinking.
+C. Try to keep them where you can see them but make sure you start something. Write a list of the reasons why you want to stay in good emotional condition.
+D. Anything you don't like or react negatively to will only cause unwanted changes. [substeps] These thoughts will be trying to push out your negative feelings.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",0,"<json>
+{
+    ""answer"": ""0"",
+    ""explanation"": ""Option A emphasizes the long-term consequences of focusing on unpleasant thoughts, which aligns with the idea of taking care of your thoughts to maintain a good emotional condition. It highlights the importance of positive thinking and the potential damage of negative thoughts, making it the most relevant ending to the provided context.""
+}
+</json>",0,"Option A emphasizes the long-term consequences of focusing on unpleasant thoughts, which aligns with the idea of taking care of your thoughts to maintain a good emotional condition. It highlights the importance of positive thinking and the potential damage of negative thoughts, making it the most relevant ending to the provided context."
+220,"ctx: [header] How to let your crush know you like them [title] Look approachable. [step] This aspect is essential. Smell good; effective hygiene is also a must.
+endings: A. Sit up straight, your legs hip-width apart, and smile naturally. These small movements are integral to your overall confidence.
+B. Remember to let others know you are open to talking about your feelings, and do it in a friendly way. Girls need guys who know they can talk to without having to worry about other people overhearing.
+C. Brush your teeth; either at least every day. Make sure you don't wear jewelry--necklaces/bracelets, earrings, etc.
+D. Would you like to date someone with smelly armpits? [title] Dress well. [step] Show good fashion sense, yet stand out from the crowd.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",3,"<json>
+{
+    ""answer"": ""1"",
+    ""explanation"": ""Option B is the most relevant and appropriate continuation of the step about being approachable. It emphasizes the importance of being open to communication, which aligns with the idea of letting your crush know you like them. The other options either focus on hygiene (A and C) or present a negative perspective (D), which do not directly support the goal of expressing interest in a crush.""
+}
+</json>",1,"Option B is the most relevant and appropriate continuation of the step about being approachable. It emphasizes the importance of being open to communication, which aligns with the idea of letting your crush know you like them. The other options either focus on hygiene (A and C) or present a negative perspective (D), which do not directly support the goal of expressing interest in a crush."
+221,"ctx: There is man wearing a blue shirt and another man in black seated on a rock, talking about rock climbing. They are seated at a very high altitude in the mountains. the person in blue
+endings: A. is talking about the walking poles at the top of mountains.
+B. is demonstrating how the rope is fastened from the rocks.
+C. struggles to rock climbing.
+D. starts climbing the rock climbing wall.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",1,"<json>
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The scenario describes two men discussing rock climbing while seated on a rock at a high altitude. The option that best fits this context is B, where the person in blue is demonstrating how the rope is fastened from the rocks. This is a relevant topic in rock climbing and aligns with their conversation about the activity. The other options either do not relate directly to rock climbing or suggest actions that are less likely to occur while they are seated and talking.""
+}
+</json>",1,"The scenario describes two men discussing rock climbing while seated on a rock at a high altitude. The option that best fits this context is B, where the person in blue is demonstrating how the rope is fastened from the rocks. This is a relevant topic in rock climbing and aligns with their conversation about the activity. The other options either do not relate directly to rock climbing or suggest actions that are less likely to occur while they are seated and talking."
+222,"ctx: A woman bends forward extending her left left arm on front and raising her leg up while having the right hand over her shoulder. then
+endings: A. , the woman turn her left arm to facing her body and moving her left hand while she is facing the wall.
+B. , the woman turns to the left and throw a ball and spin her body.
+C. , the woman takes the upper part of the arm on her shoulder and bend it down to enclose her lower arm evenly to the knees, bend her left arm covetously to the front and then proceeds to extend her left arm up to the wrist backward half an ounce and raise both arms parallel as she bends her right arm control.
+D. , the woman straddle the leg of the person tied to her left arm, while other women stand around her and watch and applaud.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",1,"```json
+{
+    ""answer"": ""2"",
+    ""explanation"": ""Option C describes a series of movements that are complex and involve multiple actions with the arms and body, which aligns with the initial description of the woman bending forward and extending her arm. The other options either do not relate closely to the initial pose or involve actions that are less connected to the described movement.""
+}
+```",2,"Option C describes a series of movements that are complex and involve multiple actions with the arms and body, which aligns with the initial description of the woman bending forward and extending her arm. The other options either do not relate closely to the initial pose or involve actions that are less connected to the described movement."
+223,"ctx: [header] How to file for disability in new mexico [title] Determine the disability program you may qualify for. [step] There are two primary programs to assist those with disabilities that are expected to last more than a year or result in death. Your program eligibility will be determined by your age, income, and work history.
+endings: A. [substeps] Social security disability insurance (ssdi) is the main disability program. Ssdi is the insurance plan that you qualify for by paying taxes through your paycheck.
+B. [substeps] You must have a small income to qualify for the program. Your income will depend on several factors, including personal, professional, or social.
+C. It will give you an idea of what types of workers are expected to live in new mexico, as well as the cost of living there. [substeps] Medicaid and the federal trade commission are the two most widely used health programs for most americans.
+D. You will also need to apply for a disabilities visa first, as americans with disabilities typically work in more mainstream environments. [title] Check the disability program identification number (mmk).
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",0,"<json>
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The options provided do not logically follow the context of filing for disability in New Mexico. Option A discusses SSDI, which is relevant, but it does not directly relate to the identification number mentioned in the title. Option B talks about income qualifications, which is also relevant but not about the identification number. Option C discusses health programs but does not relate to the disability program identification number. Option D mentions a disabilities visa, which is not applicable in this context. Therefore, none of the options are suitable, leading to the conclusion that the answer is 0.""
+}
+</json>",0,"The options provided do not logically follow the context of filing for disability in New Mexico. Option A discusses SSDI, which is relevant, but it does not directly relate to the identification number mentioned in the title. Option B talks about income qualifications, which is also relevant but not about the identification number. Option C discusses health programs but does not relate to the disability program identification number. Option D mentions a disabilities visa, which is not applicable in this context. Therefore, none of the options are suitable, leading to the conclusion that the answer is 0."
+224,"ctx: [header] How to ask for feedback [title] Insist that they prioritize helpfulness. [step] Giving honest feedback can be intimidating; many will react badly to anything they might perceive as criticism. Understand this before you approach someone for feedback.
+endings: A. Make them feel at ease by letting them know you appreciate honesty from them more than an attempt at not hurting your feelings. [substeps] "" hey bill, i wanted to know your thoughts on how i did in the group project we worked on.
+B. In many cases, people will simply pick what's good or bad; and they will not appreciate criticism that comes from someone they trust. It's best to be direct: saying so only once.
+C. [substeps] Telling them what you think will make them more likely to take any criticism seriously. For example, if someone tells you that they're too busy on the weekends or that a colleague is getting sick, point to these times so they know that you're trying to help them.
+D. Don't feel sorry for every time someone does something you don't like. [substeps] You should also know before assessing exactly who needs your feedback.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",0,"<json>
+{
+    ""answer"": ""0"",
+    ""explanation"": ""Option A is the best choice because it emphasizes the importance of creating a comfortable environment for honest feedback. It acknowledges the potential intimidation that comes with giving feedback and encourages open communication by valuing honesty over the avoidance of hurt feelings. This approach is likely to foster a more constructive dialogue and lead to more useful feedback.""
+}
+</json>",0,Option A is the best choice because it emphasizes the importance of creating a comfortable environment for honest feedback. It acknowledges the potential intimidation that comes with giving feedback and encourages open communication by valuing honesty over the avoidance of hurt feelings. This approach is likely to foster a more constructive dialogue and lead to more useful feedback.
+225,"ctx: [header] How to do a standing catleap [title] Make sure that you have a good solid takeoff point for practicing this move. [step] If something slips while you are jumping it can lead to a painful collision with the wall. [title] Crouch down slightly.
+endings: A. [step] Rest your hands on the floor in front of you. Point your feet toward the ceiling; perpendicular to the wall.
+B. [step] While on an ollie, you should squat down with your legs straight and your feet shoulder-width apart. Both of your feet should be close but not nearly touching each other.
+C. [step] If you crouch too much you will lose all your force while jumping. Focus your eyes in the direction you are going.
+D. [step] As you crouch down make sure that your legs are fully extended with a straight back. [substeps] Your feet should land above your head.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",2,"<json>
+{
+    ""answer"": ""2"",
+    ""explanation"": ""Option 2 (C) is the most appropriate continuation after the instruction to crouch down slightly. It emphasizes the importance of not crouching too much, which aligns with the need to maintain force for an effective jump. This advice is crucial for executing a standing catleap successfully, as it directly relates to the mechanics of jumping and maintaining momentum.""
+}
+</json>",2,"Option 2 (C) is the most appropriate continuation after the instruction to crouch down slightly. It emphasizes the importance of not crouching too much, which aligns with the need to maintain force for an effective jump. This advice is crucial for executing a standing catleap successfully, as it directly relates to the mechanics of jumping and maintaining momentum."
+226,"ctx: [header] How to keep warm in bed [title] Wear flannel pajamas. [step] When it's cold out, it's time to switch up your night clothes. Swap out cotton for some flannel pajamas.
+endings: A. You can buy flannel tops and bottoms, as well as night shirts. Flannel is a great insulator that will help you retain your body heat.
+B. Fabrics like goose print, wild yellow, and plaid often make good dry sleepers. If you're prone to a lot of sweatiness, options are loose cotton underwear, striped pajamas, and cotton blankets.
+C. Look up your wardrobe for cute winter pajamas, or go for flat-down tucked-down sleepwear. Stay in bed at least 8-12 hours a night, or even more, so that your body will have time to adjust to temperature changes.
+D. This is the only way to really stay warm. For comfort, go for a light sweater or thermal button-down shirt.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",0,"<json>
+{
+    ""answer"": ""0"",
+    ""explanation"": ""Option A is the most relevant and directly supports the idea of wearing flannel pajamas to keep warm in bed. It emphasizes the insulating properties of flannel and suggests purchasing various types of flannel sleepwear. The other options either introduce unrelated concepts or do not focus on the effectiveness of flannel pajamas for warmth.""
+}
+</json>",0,Option A is the most relevant and directly supports the idea of wearing flannel pajamas to keep warm in bed. It emphasizes the insulating properties of flannel and suggests purchasing various types of flannel sleepwear. The other options either introduce unrelated concepts or do not focus on the effectiveness of flannel pajamas for warmth.
+227,"ctx: [header] How to help your chihuahua during labor [title] Understand the normal progression of pregnancy in chihuahuas. [step] The average gestation period for a dog is between 58 and 68 days. Try to pinpoint when conception occurred so you can anticipate your dog's labor accordingly.
+endings: A. [substeps] The same is true for puppies of the first two sexes. Due to the difficult parenting process, pregnant animals are often more likely to have births after four to six months.
+B. [substeps] Ask your vet if they recommend experiencing pregnancy at exactly this time. Adopting your dog from a breeder is very similar to adopting from a shelter.
+C. [substeps] Your dog may most likely begin to get sick during labor. This means her contractions will be more frequent and may become heavier over time.
+D. Chihuahuas tend to deliver at 8 weeks gestation. [title] Take your dog to the veterinarian.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",3,"<json>
+{
+    ""answer"": ""3"",
+    ""explanation"": ""The most relevant ending to the context provided is option D, which states that Chihuahuas tend to deliver at 8 weeks gestation. This aligns with the information about the average gestation period of 58 to 68 days and helps to understand the normal progression of pregnancy in Chihuahuas. The other options do not directly relate to the progression of pregnancy or labor in Chihuahuas.""
+}
+</json>",3,"The most relevant ending to the context provided is option D, which states that Chihuahuas tend to deliver at 8 weeks gestation. This aligns with the information about the average gestation period of 58 to 68 days and helps to understand the normal progression of pregnancy in Chihuahuas. The other options do not directly relate to the progression of pregnancy or labor in Chihuahuas."
+228,"ctx: A large group of dirt bike riders appear as they are flying over a large dirt hill and one crashes to the ground causing another one beside it to crash. another dirt bike course
+endings: A. is shown with a new set of dirt bikers and a few of them crash to the ground as well.
+B. leaves the dirt hill and a smaller dirt bike and bike arrive at the dirt track.
+C. shooting over hill and ends with a dramatic ending, some cheering with his go correct face.
+D. around the course and one rider falls onto the ground grabbing onto a pack saddle as another falls to the ground.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",0,"<json>
+{
+    ""answer"": ""1"",
+    ""explanation"": ""Option A is the most fitting ending as it continues the theme of crashes among dirt bike riders, which aligns with the initial scenario of a crash causing a chain reaction. The mention of a 'new set of dirt bikers' suggests a continuation of the action and excitement, maintaining the focus on the dirt bike racing environment. The other options either divert from the crash theme or introduce elements that do not directly relate to the initial scenario.""
+}
+</json>",1,"Option A is the most fitting ending as it continues the theme of crashes among dirt bike riders, which aligns with the initial scenario of a crash causing a chain reaction. The mention of a 'new set of dirt bikers' suggests a continuation of the action and excitement, maintaining the focus on the dirt bike racing environment. The other options either divert from the crash theme or introduce elements that do not directly relate to the initial scenario."
+229,"ctx: A car is traveling through snow covered roads and trees before arriving at a cabin. The people put on skis and are shown going down the hills, skiing. they
+endings: A. attach inflatable tubes as well as food and clothes while riding down several steep hills.
+B. continue skiing, waving at the camera and showing a final panoramic view as the video ends.
+C. are then seated at a picnic table.
+D. show signs of skiing and walking, then talking and having a great day.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",1,"<json>
+{
+    ""answer"": ""1"",
+    ""explanation"": ""The scenario describes a group of people skiing down hills after arriving at a cabin. Among the provided endings, option B, which states they 'continue skiing, waving at the camera and showing a final panoramic view as the video ends,' aligns best with the context of skiing and enjoying the snowy environment. It captures the essence of the activity and concludes the scene in a positive and engaging manner.""
+}
+</json>",1,"The scenario describes a group of people skiing down hills after arriving at a cabin. Among the provided endings, option B, which states they 'continue skiing, waving at the camera and showing a final panoramic view as the video ends,' aligns best with the context of skiing and enjoying the snowy environment. It captures the essence of the activity and concludes the scene in a positive and engaging manner."
+230,"ctx: [header] How to adjust immigration status as a daca recipient [title] Get referrals to an immigration attorney. [step] The best way to understand your options is to meet with a qualified immigration attorney who can review your situation and offer tailored advice. If you don't know an immigration attorney, then you should seek referrals from the following sources : [substeps] Other immigrants.
+endings: A. For example, you could use a credit card from a bank or credit card company. You might also want to get quotes from deductibles or dividends during the process.
+B. If there is more than one immigrant from another country, then all from that country can also get referrals. Often, you can request referrals by contacting other immigrants in the same country or by using a telephone call.
+C. Remember, you are actually a nonimmigrant. Keep in mind that qualification isn't an automatic first step in the process.
+D. Ask them if they would recommend their attorney. If they would, then get the name and contact information.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",3,"<json>
+{
+    ""answer"": ""3"",
+    ""explanation"": ""Option D provides a clear and actionable step for obtaining referrals to an immigration attorney by directly asking other immigrants for recommendations. This aligns with the context of seeking referrals and is relevant to the process of adjusting immigration status as a DACA recipient. The other options either do not directly address the referral process or provide irrelevant information.""
+}
+</json>",3,Option D provides a clear and actionable step for obtaining referrals to an immigration attorney by directly asking other immigrants for recommendations. This aligns with the context of seeking referrals and is relevant to the process of adjusting immigration status as a DACA recipient. The other options either do not directly address the referral process or provide irrelevant information.
+231,"ctx: [header] How to check out a hoax [title] Use your own common sense. [step] Do you really think you had an unknown relative who died in a foreign country leaving a vast fortune to you? [title] Check the wording in the letter or email. [step] You will often find oddly phrased and disjointed english, usually indicating that the letter is from someone whose first language is not english.
+endings: A. [title] Highlight the subject line of a suspected hoax email, then copy and paste it into your favorite search engine. [step] Chances are that other people have received the same email and they are talking about it somewhere online.
+B. But the actual meaning won't be so apparent yet, even if the originator wrote it purely by accident. [substeps] The re-written clause should also encourage you to remember the length of the letter, and for how long.
+C. This can be frustrating, especially if it is a very country-speaking person. [title] Look at the sender's spelling.
+D. [title] Consider writing a ten-30 minute email thanking them for their assistance. [step] Then, check the fine print on the back of the envelope or message.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",0,"<json>
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The most relevant ending to the context provided is A, which suggests using a search engine to check the subject line of a suspected hoax email. This aligns with the steps outlined in the context about verifying the authenticity of a hoax. The other options do not directly relate to the steps of checking for a hoax, making A the best choice.""
+}
+</json>",0,"The most relevant ending to the context provided is A, which suggests using a search engine to check the subject line of a suspected hoax email. This aligns with the steps outlined in the context about verifying the authenticity of a hoax. The other options do not directly relate to the steps of checking for a hoax, making A the best choice."
+232,"ctx: [header] How to identify achilles tendinitis [title] Be aware of your risk for achilles tendinitis. [step] Any person can get achilles tendinitis, but doctors know that certain factors can increase your risk of having problems with this condition. Being aware of your risk can help you recognize and treat it effectively.
+endings: A. [substeps] Physicians are usually trained to limit the amount of coverage your body receives in case you have an achilles tendinitis. This may minimize your risk of getting it in the first place.
+B. [substeps] Middle-aged people are most likely to suffer from achilles tendinitis. Physical factors such as flat arches, obesity, and tight calf muscles can put more strain on your achilles tendon and cause tendinitis.
+C. [substeps] If you are considering a complication that interferes with your life, alert your physician and make sure they can come up with a treatment plan that is appropriate for you. If your care team finds that you has been in surgery, they will explain how each surgery has been different for you.
+D. [substeps] There are many risk factors that can lead to achilles tendinitis. These factors include physical trauma, a history of a vascular disease, high blood pressure, and more.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",1,"<json>
+{
+    ""answer"": ""1"",
+    ""explanation"": ""Option B is the most relevant and accurate response regarding the risk factors for achilles tendinitis. It specifically mentions that middle-aged people are more likely to suffer from this condition and identifies physical factors such as flat arches, obesity, and tight calf muscles that can increase strain on the achilles tendon. This aligns well with the context of being aware of risk factors for achilles tendinitis.""
+}
+</json>",1,"Option B is the most relevant and accurate response regarding the risk factors for achilles tendinitis. It specifically mentions that middle-aged people are more likely to suffer from this condition and identifies physical factors such as flat arches, obesity, and tight calf muscles that can increase strain on the achilles tendon. This aligns well with the context of being aware of risk factors for achilles tendinitis."
+233,"ctx: [header] How to find court cases [title] Identify if it is a state or federal case. [step] There are two separate court systems in the united states. Each state has its own independent legal system.
+endings: A. [substeps] State civil courts are currently called "" civil "" and "" civil "" courts. For example, in ohio, civil courts are called "" civil "" and "" civil "" states.
+B. [substeps] The first system has a bar that is dedicated to serving the parties and finding domestic or private property and anyone else in the public domain. The second system allows the parties to contact the other party and adjust the system.
+C. The supreme court is ruled by the legislature if there is an equal distribution of the state's supreme court's verdict. [substeps] The supreme court gives a limited amount of time, usually less than 30 years, to issue a unanimous judgment in a certain federal or state law.
+D. There is a separate court structure for each of the 3 , 000 + counties, as well as an over-arching appellate and supreme court system in each state. Operating parallel to the state courts is a federal system of 94 district courts , 94 bankruptcy courts , 13 circuit courts of appeal, and the supreme court of the united states (scotus).
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",3,"<json>
+{
+    ""answer"": ""3"",
+    ""explanation"": ""Option D provides a clear and accurate description of the structure of both state and federal court systems in the United States. It mentions the separate court structures for each of the 3,000+ counties, as well as the federal system comprising 94 district courts, 94 bankruptcy courts, 13 circuit courts of appeal, and the Supreme Court of the United States (SCOTUS). This information is essential for identifying whether a case is state or federal, making it the most relevant choice.""
+}
+</json>",3,"Option D provides a clear and accurate description of the structure of both state and federal court systems in the United States. It mentions the separate court structures for each of the 3,000+ counties, as well as the federal system comprising 94 district courts, 94 bankruptcy courts, 13 circuit courts of appeal, and the Supreme Court of the United States (SCOTUS). This information is essential for identifying whether a case is state or federal, making it the most relevant choice."
+234,"ctx: [header] How to clean your retainer [title] Rinse off the retainer with warm or cold (not hot) water. [title] Place the retainer in a shallow cup, big enough to fully hold it. [title] Pour vinegar into the cup until the retainer is fully submerged.
+endings: A. [title] Squirt some removable metal adhesive, such as acrylic or polyurethane, onto the retainer. [title] Secure the retainer with some foam sealants, if desired.
+B. [title] Let it sit for 2 to 5 minutes. [step] Longer is not necessary, as the vinegar could begin to degrade the plastic.
+C. [step] Alternatively, you can warm the retainer instead. [title] Strain out excess water using a strainer or a fine strainer.
+D. [step] Tea tree oil and camphor can also be used. [title] Place the retainer in the bag.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",1,"<json>
+{
+    ""answer"": ""1"",
+    ""explanation"": ""Option B is the most logical continuation of the cleaning process for the retainer after it has been submerged in vinegar. It suggests letting the retainer sit for 2 to 5 minutes, which is a reasonable time frame for the vinegar to clean the retainer without causing damage. The other options do not relate directly to the cleaning process or introduce unrelated steps.""
+}
+</json>",1,"Option B is the most logical continuation of the cleaning process for the retainer after it has been submerged in vinegar. It suggests letting the retainer sit for 2 to 5 minutes, which is a reasonable time frame for the vinegar to clean the retainer without causing damage. The other options do not relate directly to the cleaning process or introduce unrelated steps."
+235,"ctx: [header] How to survive an epidemic in your school [title] Identify the cause of the virus. [step] Did everyone who got sick eat the cafeteria food? Bring a bag lunch. Your school might post a notice on its website, or send an e-mail to your parents.
+endings: A. If the source of your flu virus needs to be clearly identified, ask them to help you find some solution. [substeps] There's no single cure for some viruses.
+B. Look for signs of the outbreak or have a talk about it with your classmates. [substeps] You might even need to bring some antiseptic products.
+C. Regardless of the culprit, come up with a plan to stop it. [substeps] The most important thing you can do is stay safe and put yourself and your loved ones at risk.
+D. You may want to keep your cell phone with you at all times. [title] Call your parents if the sickness is very bad.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",3,"<json>
+{
+    ""answer"": ""1"",
+    ""explanation"": ""Option 1 (B) is the most relevant ending because it emphasizes the importance of identifying signs of an outbreak and discussing it with classmates, which aligns with the step of identifying the cause of the virus. It also suggests bringing antiseptic products, which is a practical measure to take during an epidemic. The other options either focus on unrelated actions or do not directly address the need to identify the cause of the virus.""
+}
+</json>",1,"Option 1 (B) is the most relevant ending because it emphasizes the importance of identifying signs of an outbreak and discussing it with classmates, which aligns with the step of identifying the cause of the virus. It also suggests bringing antiseptic products, which is a practical measure to take during an epidemic. The other options either focus on unrelated actions or do not directly address the need to identify the cause of the virus."
+236,"ctx: [header] How to deal with mean comments on the internet [title] Take a cyber-break. [step] Sometimes taking a break from being online is the best way to deal with mean comments on the internet. Staying online makes it more likely that you will look at the comment repeatedly and get more upset.
+endings: A. This is why you should consider breaking up online. [substeps] If you are just hanging out with friends just e-mail your friends to let them know you will be home.
+B. [substeps] If someone does not accept your posts, however, you will still have to take immediate action. The first step is to stop trying to make these comments, do what you can to stop them from coming back.
+C. It also makes it more likely that you will respond to the comment, which isn't a good idea. [substeps] Close the app or walk away from your device so that you can think about how you want to deal with it and so that you can calm down.
+D. If you're in a time when it's a normal occurrence that people say mean things, then this is a good place to be. [substeps] Sometimes you don't want to do this, and sometimes it's because people don't know what you are doing.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",2,"<json>
+{
+    ""answer"": ""2"",
+    ""explanation"": ""Option 2 (C) is the most relevant and logical continuation of the step about taking a cyber-break. It emphasizes the importance of not responding to mean comments, as engaging with negativity can escalate the situation. The substep suggests practical actions like closing the app or walking away, which aligns with the idea of taking a break to calm down and think clearly about how to handle the situation.""
+}
+</json>",2,"Option 2 (C) is the most relevant and logical continuation of the step about taking a cyber-break. It emphasizes the importance of not responding to mean comments, as engaging with negativity can escalate the situation. The substep suggests practical actions like closing the app or walking away, which aligns with the idea of taking a break to calm down and think clearly about how to handle the situation."
+237,"ctx: An introduction comes onto the screen for a video about home repair. two men on a roof
+endings: A. are trying to fix a leak in a pipe located on top of the roof.
+B. are using roofing materials to move tiles to the side of the roof using a steel plate and peser machine.
+C. are preparing to put on some roof well dger-letch roofing beams, and the contractor reminds them that they're doing it outside on the yard roof.
+D. are shown in a company garage, working to repair and replace old roof tiles.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",0,"<json>
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The introduction mentions two men on a roof, which suggests they are engaged in some form of roofing work. However, none of the provided endings directly match the scenario of two men on a roof. Option A discusses fixing a leak in a pipe, which is plausible but not explicitly stated in the introduction. Option B involves moving tiles with a machine, which is not indicated. Option C mentions preparing to put on roofing beams but incorrectly states they are doing it outside on the yard roof, which is confusing. Option D describes them working in a garage, which contradicts the setting of being on a roof. Therefore, none of the endings accurately fit the context provided, leading to the conclusion that the answer is 0.""
+}
+</json>",0,"The introduction mentions two men on a roof, which suggests they are engaged in some form of roofing work. However, none of the provided endings directly match the scenario of two men on a roof. Option A discusses fixing a leak in a pipe, which is plausible but not explicitly stated in the introduction. Option B involves moving tiles with a machine, which is not indicated. Option C mentions preparing to put on roofing beams but incorrectly states they are doing it outside on the yard roof, which is confusing. Option D describes them working in a garage, which contradicts the setting of being on a roof. Therefore, none of the endings accurately fit the context provided, leading to the conclusion that the answer is 0."
+238,"ctx: Two groups of supplies are shown and they include products from the company name in the intro screen that include brushes, a cloth, shoe shaper, shoelaces and a couple of small tin containers. a man wearing a green apron
+endings: A. and holding a cup of water and grabbing a gut piercer from a small cabinet is slicing dried vegetables and putting a neatly chopped round vegetable in a blue container.
+B. is talking about the uses and needs of a vacuum.
+C. walks in and starts talking about a used toothbrush.
+D. is untying shoelaces from a brown high shoe, then brushes it with a large brush, then he takes a smaller brush, dips it into a small container, then brushes it onto the shoe and the shoe looks very polished on any surface that he brushes.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",3,"<json>
+{
+    ""answer"": ""3"",
+    ""explanation"": ""The context describes a man wearing a green apron and a variety of shoe care supplies, which suggests that the scene is focused on shoe maintenance. Ending D aligns perfectly with this context, as it describes the man untying shoelaces, brushing the shoe, and applying polish, which directly relates to the products mentioned (brushes, shoelaces, and containers). The other endings (A, B, and C) do not connect with the shoe care theme and instead focus on unrelated activities.""
+}
+</json>",3,"The context describes a man wearing a green apron and a variety of shoe care supplies, which suggests that the scene is focused on shoe maintenance. Ending D aligns perfectly with this context, as it describes the man untying shoelaces, brushing the shoe, and applying polish, which directly relates to the products mentioned (brushes, shoelaces, and containers). The other endings (A, B, and C) do not connect with the shoe care theme and instead focus on unrelated activities."
+239,"ctx: [header] How to convince a customer you are a responsible babysitter [title] Type up a resume and be prepared to give it to the customer upon your first meeting with them. [step] Include your past babysitting experience, if you are trained in cpr (most customers will be very happy to see this on a resume), and at least two reliable references. [title] Look neat and presentable at your first meeting with the parents.
+endings: A. [step] If the children ask why you aren't delegating too much responsibility, it really makes a difference. Make sure you check that they are accepting important responsibility.
+B. [step] Wear decent clothes, and make sure your hair is combed through. A fancy outfit is not necessary, just something that looks nice.
+C. [step] Dress looking all brand new, and smile often. [title] Make sure to review your skills for the job you are interviewing for.
+D. [step] Make a good mental note of your professional appearance, and dress appropriately for the appointment. Give the boss a copy of your resume.
+
+Please respond with an answer from the following options: 0, 1, 2, 3 (no matter what choices given previously, just answer from the options here), and a detailed explanation for your answer.",1,"<json>
+{
+    ""answer"": ""1"",
+    ""explanation"": ""Option 1 suggests wearing decent clothes and ensuring that your hair is well-groomed for the meeting with the parents. This aligns with the goal of presenting a neat and presentable appearance, which is crucial in making a good first impression as a responsible babysitter. A fancy outfit is not necessary, but looking tidy and put together is important to convey professionalism and reliability.""
+}
+</json>",1,"Option 1 suggests wearing decent clothes and ensuring that your hair is well-groomed for the meeting with the parents. This aligns with the goal of presenting a neat and presentable appearance, which is crucial in making a good first impression as a responsible babysitter. A fancy outfit is not necessary, but looking tidy and put together is important to convey professionalism and reliability."

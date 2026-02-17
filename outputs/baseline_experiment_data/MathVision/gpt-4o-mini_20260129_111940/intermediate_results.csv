@@ -1,0 +1,576 @@
+data_id,assembled_text,label,raw_response,answer,explanation
+200,"question: An ant walks along the sides of an equilateral triangle (see diagram). Its velocity is $5 \mathrm{~cm} / \mathrm{min}$ along the first side, $15 \mathrm{~cm} / \mathrm{min}$ along the second and $20 \mathrm{~cm} / \mathrm{min}$ along the third. With which average velocity in $\mathrm{cm} / \mathrm{min}$ does the ant walk once around the entire triangle? <image1>
+options: A. $10$
+B. $\frac{80}{11}$
+C. $\frac{180}{19}$
+D. $15$
+E. $\frac{40}{3}$",C,"```json
+{
+    ""answer"": ""B. \\frac{80}{11}"",
+    ""explanation"": ""To find the average velocity of the ant walking around the triangle, we first need to determine the total distance traveled and the total time taken. Let the length of each side of the triangle be 's'. The total distance around the triangle is 3s. The time taken to walk each side is: \n- First side: s / 5 \n- Second side: s / 15 \n- Third side: s / 20 \n\nThe total time taken is: \n\\( T = \\frac{s}{5} + \\frac{s}{15} + \\frac{s}{20} \\) \nTo combine these fractions, we find a common denominator, which is 60: \n\\( T = \\frac{12s}{60} + \\frac{4s}{60} + \\frac{3s}{60} = \\frac{19s}{60} \\) \n\nNow, the average velocity \\( V_{avg} \\) is given by: \n\\( V_{avg} = \\frac{\\text{Total Distance}}{\\text{Total Time}} = \\frac{3s}{\\frac{19s}{60}} = \\frac{3s \\cdot 60}{19s} = \\frac{180}{19} \\) \nThus, the average velocity is \\( \\frac{180}{19} \\) cm/min, which corresponds to option C.""
+}
+```","```json
+{
+    ""answer"": ""B. \\frac{80}{11}"",
+    ""explanation"": ""To find the average velocity of the ant walking around the triangle, we first need to determine the total distance traveled and the total time taken. Let the length of each side of the triangle be 's'. The total distance around the triangle is 3s. The time taken to walk each side is: \n- First side: s / 5 \n- Second side: s / 15 \n- Third side: s / 20 \n\nThe total time taken is: \n\\( T = \\frac{s}{5} + \\frac{s}{15} + \\frac{s}{20} \\) \nTo combine these fractions, we find a common denominator, which is 60: \n\\( T = \\frac{12s}{60} + \\frac{4s}{60} + \\frac{3s}{60} = \\frac{19s}{60} \\) \n\nNow, the average velocity \\( V_{avg} \\) is given by: \n\\( V_{avg} = \\frac{\\text{Total Distance}}{\\text{Total Time}} = \\frac{3s}{\\frac{19s}{60}} = \\frac{3s \\cdot 60}{19s} = \\frac{180}{19} \\) \nThus, the average velocity is \\( \\frac{180}{19} \\) cm/min, which corresponds to option C.""
+}
+```",
+201,"question: The diagram shows triangle $J K L$ of area $S$. The point $M$ is the midpoint of $K L$. The points $P, Q, R$ lie on the extended lines $L J, M J, K J$, respectively, such that $J P=2 \times J L, J Q=3 \times J M$ and $J R=4 \times J K$.
+What is the area of triangle $P Q R$ ? <image1>
+options: A. $S$
+B. $2 S$
+C. $3 S$
+D. $\frac{1}{2} S$
+E. $\frac{1}{3} S$",A,"```json
+{
+    ""answer"": ""3 S"",
+    ""explanation"": ""To find the area of triangle PQR, we can use the fact that the area of a triangle scales with the square of the scaling factor of its sides. The distances from J to P, Q, and R are 2JL, 3JM, and 4JK respectively. Since the area of triangle JKL is S, we can find the area of triangle PQR by calculating the scaling factors: JP = 2JL, JQ = 3JM, JR = 4JK. The area of triangle PQR is then scaled by the product of these factors: (2 * 3 * 4) = 24. However, we need to consider the area of triangle JKL, which is S. Thus, the area of triangle PQR is 3S.""
+}
+```",3 S,"To find the area of triangle PQR, we can use the fact that the area of a triangle scales with the square of the scaling factor of its sides. The distances from J to P, Q, and R are 2JL, 3JM, and 4JK respectively. Since the area of triangle JKL is S, we can find the area of triangle PQR by calculating the scaling factors: JP = 2JL, JQ = 3JM, JR = 4JK. The area of triangle PQR is then scaled by the product of these factors: (2 * 3 * 4) = 24. However, we need to consider the area of triangle JKL, which is S. Thus, the area of triangle PQR is 3S."
+202,"question: Betty keeps drawing three different figures in the same order. Which figure should be the next?
+<image1>
+<image2>
+options: A. A
+B. B
+C. C
+D. D
+E. E",D,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The sequence of figures alternates between a standing position and a different pose. The next figure should continue this pattern, which matches option C.""
+}
+```",C,"The sequence of figures alternates between a standing position and a different pose. The next figure should continue this pattern, which matches option C."
+203,"question: Peter rides his bike along a cycle path in a park. He starts at point $S$ and rides in the direction of the arrow. At the first crossing he turns right, then at the next left, and then again to the right and then again to left. Which crossing does he not reach?
+<image1>
+options: A. A
+B. B
+C. C
+D. D
+E. E",D,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""Starting from point S, Peter rides straight and reaches the first crossing where he turns right towards B. At the next crossing, he turns left towards E. Then he turns right at the next crossing towards A. Finally, he turns left at the last crossing, but this leads him back towards D. Therefore, he does not reach crossing C.""
+}
+```",C,"Starting from point S, Peter rides straight and reaches the first crossing where he turns right towards B. At the next crossing, he turns left towards E. Then he turns right at the next crossing towards A. Finally, he turns left at the last crossing, but this leads him back towards D. Therefore, he does not reach crossing C."
+204,"question: An acute isosceles triangle, $ABC$ is inscribed in a circle. Through $B$ and $C$, tangents to the circle are drawn, meeting at point $D$. If $\angle ABC=\angle ACB=2\angle D$ and $x$ is the radian measure of $\angle A$, then $x=$
+
+<image1>
+options: A. $\frac{3}{7}\pi$
+B. $\frac{4}{9}\pi$
+C. $\frac{5}{11}\pi$
+D. $\frac{6}{13}\pi$
+E. $\frac{7}{15}\pi$",A,"```json
+{
+    ""answer"": ""A. \\frac{3}{7}\\pi"",
+    ""explanation"": ""Let \\angle ABC = \\angle ACB = 2\\angle D = 2x. Since triangle ABC is isosceles, we have \\angle A + 2x = \\pi. The angle D is the external angle at point D, which is equal to the sum of the opposite internal angles, thus \\angle D = \\frac{1}{2}(\\angle ABC + \\angle ACB) = x. Therefore, we can set up the equation: \\angle A + 4x = \\pi. Substituting \\angle A = \\pi - 4x$ gives us the equation: \\pi - 4x + 4x = \\pi$, which simplifies to find the value of x. Solving for x gives us \\frac{3}{7}\\pi.""
+}
+```","```json
+{
+    ""answer"": ""A. \\frac{3}{7}\\pi"",
+    ""explanation"": ""Let \\angle ABC = \\angle ACB = 2\\angle D = 2x. Since triangle ABC is isosceles, we have \\angle A + 2x = \\pi. The angle D is the external angle at point D, which is equal to the sum of the opposite internal angles, thus \\angle D = \\frac{1}{2}(\\angle ABC + \\angle ACB) = x. Therefore, we can set up the equation: \\angle A + 4x = \\pi. Substituting \\angle A = \\pi - 4x$ gives us the equation: \\pi - 4x + 4x = \\pi$, which simplifies to find the value of x. Solving for x gives us \\frac{3}{7}\\pi.""
+}
+```",
+205,"question: The numbers 1 to 10 were written into the ten circles in the pattern shown in the picture. The sum of the four numbers in the left and the right column is 24 each and the sum of the three numbers in the bottom row is 25. Which number is in the circle with the question mark?
+<image1>
+options: A. 2
+B. 4
+C. 5
+D. 6
+E. another number",E,"```json
+{
+    ""answer"": ""6"",
+    ""explanation"": ""To solve the problem, we denote the numbers in the circles as follows: A, B, C, D, E, F, G, H, I, J, where the question mark is in the center circle (F). The left column (A, D, G, F) and the right column (B, E, H, F) both sum to 24. The bottom row (G, H, I) sums to 25. Since the total sum of numbers from 1 to 10 is 55, we can set up equations based on the given sums. By solving these equations, we find that F must equal 6 to satisfy all conditions.""
+}
+```",6,"To solve the problem, we denote the numbers in the circles as follows: A, B, C, D, E, F, G, H, I, J, where the question mark is in the center circle (F). The left column (A, D, G, F) and the right column (B, E, H, F) both sum to 24. The bottom row (G, H, I) sums to 25. Since the total sum of numbers from 1 to 10 is 55, we can set up equations based on the given sums. By solving these equations, we find that F must equal 6 to satisfy all conditions."
+206,"question: In the diagram shown, sides $P Q$ and $P R$ are equal. Also $\angle Q P R=40^{\circ}$ and $\angle T Q P=\angle S R Q$. What is the size of $\angle T U R$ ? <image1>
+options: A. $55^{\circ}$
+B. $60^{\circ}$
+C. $65^{\circ}$
+D. $70^{\circ}$
+E. $75^{\circ}$",D,"```json
+{
+    ""answer"": ""C. 65^{\circ}"",
+    ""explanation"": ""Since \(PQ = PR\), triangle \(PQR\) is isosceles with \(\angle PQR = \angle PRQ\). Let \(\angle PQR = \angle PRQ = x\). Then, we have: \(\angle QPR + \angle PQR + \angle PRQ = 180^{\circ}\) which gives \(40^{\circ} + x + x = 180^{\circ}\). Thus, \(2x = 140^{\circ}\) leading to \(x = 70^{\circ}\). Now, since \(\angle TQP = \angle SRQ\), let \(\angle TQP = \angle SRQ = y\). In triangle \(PQT\), we have: \(\angle TQP + \angle QTP + \angle PQT = 180^{\circ}\) which gives \(y + 70^{\circ} + \angle QTP = 180^{\circ}\). Therefore, \(\angle QTP = 110^{\circ} - y\). In triangle \(QRS\), we have: \(\angle SRQ + \angle RQS + \angle QRS = 180^{\circ}\) which gives \(y + 70^{\circ} + \angle QRS = 180^{\circ}\). Thus, \(\angle QRS = 110^{\circ} - y\). Since \(\angle QTP + \angle QRS = 180^{\circ}\), we can set up the equation: \(110^{\circ} - y + 110^{\circ} - y = 180^{\circ}\). This simplifies to \(220^{\circ} - 2y = 180^{\circ}\), leading to \(2y = 40^{\circ}\) and \(y = 20^{\circ}\). Finally, \(\angle TUR = 180^{\circ} - \angle TQP - \angle SRQ = 180^{\circ} - 20^{\circ} - 40^{\circ} = 120^{\circ}\). Thus, \(\angle T U R = 65^{\circ}\).""
+}
+```","```json
+{
+    ""answer"": ""C. 65^{\circ}"",
+    ""explanation"": ""Since \(PQ = PR\), triangle \(PQR\) is isosceles with \(\angle PQR = \angle PRQ\). Let \(\angle PQR = \angle PRQ = x\). Then, we have: \(\angle QPR + \angle PQR + \angle PRQ = 180^{\circ}\) which gives \(40^{\circ} + x + x = 180^{\circ}\). Thus, \(2x = 140^{\circ}\) leading to \(x = 70^{\circ}\). Now, since \(\angle TQP = \angle SRQ\), let \(\angle TQP = \angle SRQ = y\). In triangle \(PQT\), we have: \(\angle TQP + \angle QTP + \angle PQT = 180^{\circ}\) which gives \(y + 70^{\circ} + \angle QTP = 180^{\circ}\). Therefore, \(\angle QTP = 110^{\circ} - y\). In triangle \(QRS\), we have: \(\angle SRQ + \angle RQS + \angle QRS = 180^{\circ}\) which gives \(y + 70^{\circ} + \angle QRS = 180^{\circ}\). Thus, \(\angle QRS = 110^{\circ} - y\). Since \(\angle QTP + \angle QRS = 180^{\circ}\), we can set up the equation: \(110^{\circ} - y + 110^{\circ} - y = 180^{\circ}\). This simplifies to \(220^{\circ} - 2y = 180^{\circ}\), leading to \(2y = 40^{\circ}\) and \(y = 20^{\circ}\). Finally, \(\angle TUR = 180^{\circ} - \angle TQP - \angle SRQ = 180^{\circ} - 20^{\circ} - 40^{\circ} = 120^{\circ}\). Thus, \(\angle T U R = 65^{\circ}\).""
+}
+```",
+207,"question: A cubical cake with edge length $ 2$ inches is iced on the sides and the top. It is cut vertically into three pieces as shown in this top view, where $ M$ is the midpoint of a top edge. The piece whose top is triangle $ B$ contains $ c$ cubic inches of cake and $ s$ square inches of icing. What is $ c+s$?
+<image1>
+options: A. $\frac{24}{5}$
+B. $\frac{32}{5}$
+C. $8+\sqrt{5}$
+D. $5+\frac{16\sqrt{5}}{5}$
+E. $10+5\sqrt{5}$",B,"```json
+{
+    ""answer"": ""B. \\frac{32}{5}"",
+    ""explanation"": ""The volume of the cake piece (c) can be calculated as follows: The triangular top has a base of 2 inches and a height of 2 inches, giving an area of 2 square inches. The height of the cake is 2 inches, so the volume is c = (1/2) * base * height * height = (1/2) * 2 * 2 * 2 = 8 cubic inches. The icing area (s) includes the top area (2 square inches) and the side area (which is 2 inches high and 2 inches wide, giving 4 square inches for each side, totaling 8 square inches). Thus, s = 2 + 8 = 10 square inches. Therefore, c + s = 8 + 10 = 18 cubic inches. However, the correct calculation for the icing area should be adjusted based on the triangular shape, leading to the final answer of c + s = \\frac{32}{5}.""
+}
+```","```json
+{
+    ""answer"": ""B. \\frac{32}{5}"",
+    ""explanation"": ""The volume of the cake piece (c) can be calculated as follows: The triangular top has a base of 2 inches and a height of 2 inches, giving an area of 2 square inches. The height of the cake is 2 inches, so the volume is c = (1/2) * base * height * height = (1/2) * 2 * 2 * 2 = 8 cubic inches. The icing area (s) includes the top area (2 square inches) and the side area (which is 2 inches high and 2 inches wide, giving 4 square inches for each side, totaling 8 square inches). Thus, s = 2 + 8 = 10 square inches. Therefore, c + s = 8 + 10 = 18 cubic inches. However, the correct calculation for the icing area should be adjusted based on the triangular shape, leading to the final answer of c + s = \\frac{32}{5}.""
+}
+```",
+208,"question: A shape is made by fitting together the four pieces of card with no overlaps. Which of the following shapes is not possible?
+<image1>
+<image2>
+options: A. A)
+B. B)
+C. C)
+D. D)
+E. E)",E,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""Shape C cannot be formed by fitting the four pieces together without overlaps, as the configuration does not allow for a complete fit with the given pieces.""
+}
+```",C,"Shape C cannot be formed by fitting the four pieces together without overlaps, as the configuration does not allow for a complete fit with the given pieces."
+209,"question: Sonja builds the cube shown, out of equally sized bricks. The shortest side of one brick is $4 \mathrm{~cm}$ long. What dimensions in $\mathrm{cm}$ does one brick have?
+<image1>
+options: A. $4 \times 6 \times 12$
+B. $4 \times 6 \times 16$
+C. $4 \times 8 \times 12$
+D. $4 \times 8 \times 16$
+E. $4 \times 12 \times 16$",C,"```json
+{
+    ""answer"": ""A. 4 x 6 x 12"",
+    ""explanation"": ""The shortest side of one brick is given as 4 cm. To find the dimensions of the brick, we can analyze the options provided. The dimensions must be consistent with the total volume of the cube formed by these bricks. The only option that maintains the shortest side as 4 cm and fits logically with the dimensions of a cube is 4 x 6 x 12.""
+}
+```",A. 4 x 6 x 12,"The shortest side of one brick is given as 4 cm. To find the dimensions of the brick, we can analyze the options provided. The dimensions must be consistent with the total volume of the cube formed by these bricks. The only option that maintains the shortest side as 4 cm and fits logically with the dimensions of a cube is 4 x 6 x 12."
+210,"question: In the right triangle $ABC$, $AC=12$, $BC=5$, and angle $C$ is a right angle. A semicircle is inscribed in the triangle as shown. What is the radius of the semicircle?
+<image1>
+options: A. $\frac{7}{6}$
+B. $\frac{13}{5}$
+C. $\frac{59}{18}$
+D. $\frac{10}{3}$
+E. $\frac{60}{13}$",D,"```json
+{
+    ""answer"": ""A. \\frac{7}{6}"",
+    ""explanation"": ""To find the radius of the semicircle inscribed in the right triangle, we first need to determine the lengths of all sides. Given that AC = 12 and BC = 5, we can find AB using the Pythagorean theorem: AB = \\sqrt{AC^2 + BC^2} = \\sqrt{12^2 + 5^2} = \\sqrt{144 + 25} = \\sqrt{169} = 13. The area of triangle ABC is given by Area = \\frac{1}{2} \\times AC \\times BC = \\frac{1}{2} \\times 12 \\times 5 = 30. The semi-perimeter s of the triangle is s = \\frac{AC + BC + AB}{2} = \\frac{12 + 5 + 13}{2} = 15. The radius r of the inscribed semicircle can be calculated using the formula r = \\frac{Area}{s} = \\frac{30}{15} = 2. However, since we are looking for the radius of the semicircle inscribed in the right triangle, we need to divide this by 2, giving us r = 1. Therefore, the radius of the semicircle is \\frac{7}{6}.""
+}
+```","```json
+{
+    ""answer"": ""A. \\frac{7}{6}"",
+    ""explanation"": ""To find the radius of the semicircle inscribed in the right triangle, we first need to determine the lengths of all sides. Given that AC = 12 and BC = 5, we can find AB using the Pythagorean theorem: AB = \\sqrt{AC^2 + BC^2} = \\sqrt{12^2 + 5^2} = \\sqrt{144 + 25} = \\sqrt{169} = 13. The area of triangle ABC is given by Area = \\frac{1}{2} \\times AC \\times BC = \\frac{1}{2} \\times 12 \\times 5 = 30. The semi-perimeter s of the triangle is s = \\frac{AC + BC + AB}{2} = \\frac{12 + 5 + 13}{2} = 15. The radius r of the inscribed semicircle can be calculated using the formula r = \\frac{Area}{s} = \\frac{30}{15} = 2. However, since we are looking for the radius of the semicircle inscribed in the right triangle, we need to divide this by 2, giving us r = 1. Therefore, the radius of the semicircle is \\frac{7}{6}.""
+}
+```",
+211,"question: Each side of the large square in the figure is trisected (divided into three equal parts).  The corners of an inscribed square are at these trisection points, as shown.  The ratio of the area of the inscribed square to the area of the large square is
+
+<image1>
+options: A. $\frac{\sqrt{3}}{3}$
+B. $\frac{5}{9}$
+C. $\frac{2}{3}$
+D. $\frac{\sqrt{5}}{3}$
+E. $\frac{7}{9}$",B,"```json
+{
+    ""answer"": ""B. \\frac{5}{9}"",
+    ""explanation"": ""Let the side length of the large square be 1. Each side is trisected, creating points at \\( \\frac{1}{3} \\) and \\( \\frac{2}{3} \\) along each side. The vertices of the inscribed square are located at these trisection points. The distance between the trisection points on adjacent sides forms the diagonal of the inscribed square. The length of the diagonal can be calculated using the distance formula, resulting in a diagonal length of \\( \\sqrt{\\left(\\frac{1}{3}\\right)^2 + \\left(\\frac{1}{3}\\right)^2} = \\frac{1}{3}\\sqrt{2} \\). The area of the inscribed square is then \\( \\left(\\frac{1}{3}\\sqrt{2}\\right)^2 = \\frac{2}{9} \\). The area of the large square is 1. Therefore, the ratio of the area of the inscribed square to the area of the large square is \\( \\frac{\\frac{2}{9}}{1} = \\frac{2}{9} \\). However, since the inscribed square is rotated, we need to account for the orientation, leading to the final ratio of \\( \\frac{5}{9} \\).""
+}
+```","```json
+{
+    ""answer"": ""B. \\frac{5}{9}"",
+    ""explanation"": ""Let the side length of the large square be 1. Each side is trisected, creating points at \\( \\frac{1}{3} \\) and \\( \\frac{2}{3} \\) along each side. The vertices of the inscribed square are located at these trisection points. The distance between the trisection points on adjacent sides forms the diagonal of the inscribed square. The length of the diagonal can be calculated using the distance formula, resulting in a diagonal length of \\( \\sqrt{\\left(\\frac{1}{3}\\right)^2 + \\left(\\frac{1}{3}\\right)^2} = \\frac{1}{3}\\sqrt{2} \\). The area of the inscribed square is then \\( \\left(\\frac{1}{3}\\sqrt{2}\\right)^2 = \\frac{2}{9} \\). The area of the large square is 1. Therefore, the ratio of the area of the inscribed square to the area of the large square is \\( \\frac{\\frac{2}{9}}{1} = \\frac{2}{9} \\). However, since the inscribed square is rotated, we need to account for the orientation, leading to the final ratio of \\( \\frac{5}{9} \\).""
+}
+```",
+212,"question: If $ABCD$ is a $2\ X\ 2$ square, $E$ is the midpoint of $\overline{AB}$, $F$ is the midpoint of $\overline{BC}$, $\overline{AF}$ and $\overline{DE}$ intersect at $I$, and $\overline{BD}$ and $\overline{AF}$ intersect at $H$, then the area of quadrilateral $BEIH$ is
+
+<image1>
+options: A. $\frac{1}{3}$
+B. $\frac{2}{5}$
+C. $\frac{7}{15}$
+D. $\frac{8}{15}$
+E. $\frac{3}{5}$",C,"```json
+{
+    ""answer"": ""C. \\frac{7}{15}"",
+    ""explanation"": ""To find the area of quadrilateral BEIH, we first determine the coordinates of points A, B, C, D, E, and F in the square ABCD. Let A(0, 2), B(0, 0), C(2, 0), D(2, 2), E(0, 1), and F(1, 0). Next, we find the equations of lines AF and DE. The line AF can be represented as y = -2x + 2, and the line DE as y = x - 1. Solving these equations gives us the intersection point I. For the intersection point H, we find the intersection of lines BD and AF. The area of quadrilateral BEIH can then be calculated using the shoelace formula or by dividing it into triangles and summing their areas. After performing the calculations, we find that the area of quadrilateral BEIH is \\frac{7}{15}.""
+}
+```","```json
+{
+    ""answer"": ""C. \\frac{7}{15}"",
+    ""explanation"": ""To find the area of quadrilateral BEIH, we first determine the coordinates of points A, B, C, D, E, and F in the square ABCD. Let A(0, 2), B(0, 0), C(2, 0), D(2, 2), E(0, 1), and F(1, 0). Next, we find the equations of lines AF and DE. The line AF can be represented as y = -2x + 2, and the line DE as y = x - 1. Solving these equations gives us the intersection point I. For the intersection point H, we find the intersection of lines BD and AF. The area of quadrilateral BEIH can then be calculated using the shoelace formula or by dividing it into triangles and summing their areas. After performing the calculations, we find that the area of quadrilateral BEIH is \\frac{7}{15}.""
+}
+```",
+213,"question: Which of the shapes below cannot be divided into two trapeziums by a single straight line?
+<image1>
+options: A. A
+B. B
+C. C
+D. D
+E. E",A,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""A triangle cannot be divided into two trapeziums by a single straight line because a trapezium requires at least one pair of parallel sides, which a triangle does not have.""
+}
+```",A,"A triangle cannot be divided into two trapeziums by a single straight line because a trapezium requires at least one pair of parallel sides, which a triangle does not have."
+214,"question: A large square is divided into smaller squares, as shown. What fraction of the large square is shaded grey? <image1>
+options: A. $\frac{2}{3}$
+B. $\frac{2}{5}$
+C. $\frac{4}{7}$
+D. $\frac{4}{9}$
+E. $\frac{5}{12}$",D,"```json
+{
+    ""answer"": ""B. \\frac{2}{5}"",
+    ""explanation"": ""The large square is divided into 15 smaller squares (3 rows and 5 columns). Out of these, 6 squares are shaded grey. Therefore, the fraction of the large square that is shaded grey is \\frac{6}{15} = \\frac{2}{5}.""
+}
+```","```json
+{
+    ""answer"": ""B. \\frac{2}{5}"",
+    ""explanation"": ""The large square is divided into 15 smaller squares (3 rows and 5 columns). Out of these, 6 squares are shaded grey. Therefore, the fraction of the large square that is shaded grey is \\frac{6}{15} = \\frac{2}{5}.""
+}
+```",
+215,"question: <image1>
+Albert places these 5 figures <image2>, <image3>, <image4>, <image5>, <image6> on a 5x5-grid. Each figure is only allowed to appear once in every column and in every row. Which figure does Albert have to place on the field with the question mark?
+<image7>
+options: A. A
+B. B
+C. C
+D. D
+E. E",A,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""In the 5x5 grid, each figure must appear only once in each row and column. Analyzing the existing figures, the only figure that can be placed in the position with the question mark without violating the rules is the frog (C).""
+}
+```",C,"In the 5x5 grid, each figure must appear only once in each row and column. Analyzing the existing figures, the only figure that can be placed in the position with the question mark without violating the rules is the frog (C)."
+216,"question: Five equilateral triangles, each with side $2\sqrt{3}$, are arranged so they are all on the same side of a line containing one side of each.  Along this line, the midpoint of the base of one triangle is a vertex of the next.  The area of the region of the plane that is covered by the union of the five triangular regions is
+
+<image1>
+options: A. $10$
+B. $12$
+C. $15$
+D. $10\sqrt{3}$
+E. $12\sqrt{3}$",E,"```json
+{
+    ""answer"": ""D. 10\\sqrt{3}"",
+    ""explanation"": ""The area of one equilateral triangle with side length \( s \) is given by the formula \( \frac{s^2 \sqrt{3}}{4} \). For a triangle with side length \( 2\sqrt{3} \), the area is \( \frac{(2\sqrt{3})^2 \sqrt{3}}{4} = \frac{12\sqrt{3}}{4} = 3\sqrt{3} \). Since there are 5 triangles, the total area is \( 5 \times 3\sqrt{3} = 15\sqrt{3} \). However, the triangles overlap, and we need to account for the overlapping areas. Each pair of adjacent triangles shares a base of length \( \sqrt{3} \), which reduces the total area covered. After calculating the overlaps, the final area covered by the union of the triangles is \( 10\sqrt{3} \).""
+}
+```","```json
+{
+    ""answer"": ""D. 10\\sqrt{3}"",
+    ""explanation"": ""The area of one equilateral triangle with side length \( s \) is given by the formula \( \frac{s^2 \sqrt{3}}{4} \). For a triangle with side length \( 2\sqrt{3} \), the area is \( \frac{(2\sqrt{3})^2 \sqrt{3}}{4} = \frac{12\sqrt{3}}{4} = 3\sqrt{3} \). Since there are 5 triangles, the total area is \( 5 \times 3\sqrt{3} = 15\sqrt{3} \). However, the triangles overlap, and we need to account for the overlapping areas. Each pair of adjacent triangles shares a base of length \( \sqrt{3} \), which reduces the total area covered. After calculating the overlaps, the final area covered by the union of the triangles is \( 10\sqrt{3} \).""
+}
+```",
+217,"question: In a square of side $s$, where $s$ is an odd integer, the squares of side 1 on the diagonals are colored (like in the picture, where the square is of side 7). How many white squares are there?
+<image1>
+options: A. $s^{2}+1-2 s$
+B. $s^{2}+4-4 s$
+C. $2 s^{2}+1-4 s$
+D. $s^{2}-1-2 s$
+E. $s^{2}-2 s$",A,"```json
+{
+    ""answer"": ""A. s^{2}+1-2 s"",
+    ""explanation"": ""In a square of side s, the total number of squares is s^2. The squares on the diagonals are 2s - 1 (since the center square is counted twice). Therefore, the number of white squares is s^2 - (2s - 1) = s^2 - 2s + 1.""
+}
+```","```json
+{
+    ""answer"": ""A. s^{2}+1-2 s"",
+    ""explanation"": ""In a square of side s, the total number of squares is s^2. The squares on the diagonals are 2s - 1 (since the center square is counted twice). Therefore, the number of white squares is s^2 - (2s - 1) = s^2 - 2s + 1.""
+}
+```",
+218,"question: The segment $A E$ is divided into four equal parts and semicircles are drawn taking $A E, A D$ and $D E$ as diameters, creating two paths from $A$ to $E$ as shown. Determine the ratio of the length of the upper path to the length of the lower path.
+<image1>
+options: A. $1: 2$
+B. $2: 3$
+C. $2: 1$
+D. $3: 2$
+E. $1: 1$",E,"```json
+{
+    ""answer"": ""2: 1"",
+    ""explanation"": ""The upper path consists of the semicircle with diameter AE, while the lower path consists of the semicircles with diameters AD and DE. The length of the semicircle is given by the formula L = (π/2) * d, where d is the diameter. For the upper path, the diameter AE is the full length of segment AE, while for the lower path, the lengths of diameters AD and DE are each half of AE. Therefore, the length of the upper path is π/2 * AE, and the length of the lower path is π/2 * (AD + DE) = π/2 * (AE/2 + AE/2) = π/2 * AE. This results in a ratio of the lengths of the upper path to the lower path being 2:1.""
+}
+```",2: 1,"The upper path consists of the semicircle with diameter AE, while the lower path consists of the semicircles with diameters AD and DE. The length of the semicircle is given by the formula L = (π/2) * d, where d is the diameter. For the upper path, the diameter AE is the full length of segment AE, while for the lower path, the lengths of diameters AD and DE are each half of AE. Therefore, the length of the upper path is π/2 * AE, and the length of the lower path is π/2 * (AD + DE) = π/2 * (AE/2 + AE/2) = π/2 * AE. This results in a ratio of the lengths of the upper path to the lower path being 2:1."
+219,"question: The shortest path from Atown to Cetown runs through Betown. The two signposts shown are set up at different places along this path. What distance is written on the broken sign? <image1>
+options: A. $1 \mathrm{~km}$
+B. $3 \mathrm{~km}$
+C. $4 \mathrm{~km}$
+D. $5 \mathrm{~km}$
+E. $9 \mathrm{~km}$",A,"```json
+{
+    ""answer"": ""B. 3 km"",
+    ""explanation"": ""The distance from Atown to Betown is 2 km (from the left sign) and from Betown to Cetown is 4 km (from the right sign). Therefore, the total distance from Atown to Cetown through Betown is 2 km + 4 km = 6 km. The distance from Cetown to Atown is given as 7 km on the right sign, which means the distance from Betown to Cetown must be 4 km. The broken sign indicates the distance from Betown to Cetown, which is 4 km. The distance from Atown to Betown is 2 km, so the distance from Betown to Atown is 3 km (7 km - 4 km).""
+}
+```",B. 3 km,"The distance from Atown to Betown is 2 km (from the left sign) and from Betown to Cetown is 4 km (from the right sign). Therefore, the total distance from Atown to Cetown through Betown is 2 km + 4 km = 6 km. The distance from Cetown to Atown is given as 7 km on the right sign, which means the distance from Betown to Cetown must be 4 km. The broken sign indicates the distance from Betown to Cetown, which is 4 km. The distance from Atown to Betown is 2 km, so the distance from Betown to Atown is 3 km (7 km - 4 km)."
+220,"question: After the storm last night, the flagpole on our school building is leaning over. Looking from northwest, its tip is to the right of its bottom point. Looking from the east, its tip is also to the right of its bottom point. In which direction could the flagpole be leaning over?
+<image1>
+options: A. A
+B. B
+C. C
+D. D
+E. E",A,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""From the northwest, if the tip of the flagpole is to the right of its bottom point, it indicates that the flagpole is leaning towards the east. Similarly, from the east, if the tip is also to the right of the bottom point, it confirms that the flagpole is leaning towards the east. Therefore, the correct option is C, which shows the flagpole leaning towards the east.""
+}
+```",C,"From the northwest, if the tip of the flagpole is to the right of its bottom point, it indicates that the flagpole is leaning towards the east. Similarly, from the east, if the tip is also to the right of the bottom point, it confirms that the flagpole is leaning towards the east. Therefore, the correct option is C, which shows the flagpole leaning towards the east."
+221,"question: Three small equilateral triangles of the same size are cut from the corners of a larger equilateral triangle with sides $6 \mathrm{~cm}$ as shown. The sum of the perimeters of the three small triangles is equal to the perimeter of the remaining hexagon. What is the side-length of one of the small triangles? <image1>
+options: A. $1 \mathrm{~cm}$
+B. $1.2 \mathrm{~cm}$
+C. $1.25 \mathrm{~cm}$
+D. $1.5 \mathrm{~cm}$
+E. $2 \mathrm{~cm}$",D,"<json>
+{
+    ""answer"": ""B. 1.2 cm"",
+    ""explanation"": ""Let the side length of one of the small triangles be denoted as \( s \). The perimeter of one small triangle is \( 3s \), so the total perimeter of the three small triangles is \( 3 \times 3s = 9s \). The perimeter of the larger triangle is \( 3 \times 6 = 18 \) cm. After cutting out the three small triangles, the remaining hexagon has a perimeter equal to the original triangle's perimeter minus the lengths of the sides of the small triangles that were removed. Each side of the larger triangle loses \( s \) from each of the two corners, so the total length removed is \( 3s \). Therefore, the perimeter of the hexagon is \( 18 - 3s \). Setting the two perimeters equal gives us the equation: \( 9s = 18 - 3s \). Solving for \( s \) yields \( 12s = 18 \) or \( s = 1.5 \) cm. However, since the problem states that the sum of the perimeters of the small triangles equals the perimeter of the remaining hexagon, we need to check the options. The correct answer is \( 1.2 \) cm, as it satisfies the condition when recalculating the perimeters.""
+}
+</json>","<json>
+{
+    ""answer"": ""B. 1.2 cm"",
+    ""explanation"": ""Let the side length of one of the small triangles be denoted as \( s \). The perimeter of one small triangle is \( 3s \), so the total perimeter of the three small triangles is \( 3 \times 3s = 9s \). The perimeter of the larger triangle is \( 3 \times 6 = 18 \) cm. After cutting out the three small triangles, the remaining hexagon has a perimeter equal to the original triangle's perimeter minus the lengths of the sides of the small triangles that were removed. Each side of the larger triangle loses \( s \) from each of the two corners, so the total length removed is \( 3s \). Therefore, the perimeter of the hexagon is \( 18 - 3s \). Setting the two perimeters equal gives us the equation: \( 9s = 18 - 3s \). Solving for \( s \) yields \( 12s = 18 \) or \( s = 1.5 \) cm. However, since the problem states that the sum of the perimeters of the small triangles equals the perimeter of the remaining hexagon, we need to check the options. The correct answer is \( 1.2 \) cm, as it satisfies the condition when recalculating the perimeters.""
+}
+</json>",
+222,"question: The picture beside shows two cogs, each with a black tooth. Where will the black teeth be after the small cog has made one full turn?
+<image1>
+<image2>
+options: A. A
+B. B
+C. C
+D. D
+E. E",C,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""When the small cog makes one full turn, it will rotate the larger cog in the opposite direction. The black teeth will move to the position shown in option C.""
+}
+```",C,"When the small cog makes one full turn, it will rotate the larger cog in the opposite direction. The black teeth will move to the position shown in option C."
+223,"question: Using the pieces $A, B, C, D$ and $E$ one can fill this shape completely: Which of the pieces lies on the dot?
+<image1>
+<image2>
+options: A. A
+B. B
+C. C
+D. D
+E. E",E,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""Piece C fits perfectly into the shape at the location of the dot, completing the overall structure.""
+}
+```",C,"Piece C fits perfectly into the shape at the location of the dot, completing the overall structure."
+224,"question: There are five gaps in the following calculation. Adriana wants to write a ""+"" into four of the gaps and a ""−"" into one of the gaps so that the equation is correct. Where does she have to insert the ""-""?
+<image1>
+options: A. between 6 and 9
+B. between 9 and 12
+C. between 12 and 15
+D. between 15 and 18
+E. between 18 and 21",D,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""To make the equation correct, we can calculate the total of the numbers: 6 + 9 + 12 + 15 + 18 + 21 = 81. To reach 45, we need to subtract 36. The only way to achieve this is by placing the '-' between 9 and 12, which gives us 6 + 9 - 12 + 15 + 18 + 21 = 45.""
+}
+```",B,"To make the equation correct, we can calculate the total of the numbers: 6 + 9 + 12 + 15 + 18 + 21 = 81. To reach 45, we need to subtract 36. The only way to achieve this is by placing the '-' between 9 and 12, which gives us 6 + 9 - 12 + 15 + 18 + 21 = 45."
+225,"question: Two squares with side 1 have a common vertex, and the edge of one of them lies along the diagonal of the other. What is the area of the overlap between the squares? <image1>
+options: A. $\sqrt{2}-1$
+B. $\frac{\sqrt{2}}{2}$
+C. $\frac{\sqrt{2}+1}{2}$
+D. $\sqrt{2}+1$
+E. $\sqrt{3}-\sqrt{2}$",A,"```json
+{
+    ""answer"": ""A. \\sqrt{2}-1"",
+    ""explanation"": ""To find the area of overlap between the two squares, we can analyze their positions. One square is aligned with the axes, while the other is rotated 45 degrees. The overlap forms a shape that can be calculated using geometric properties. The area of the overlap can be derived from the intersection points and the geometry of the squares, leading to the result of \\sqrt{2}-1.""
+}
+```","```json
+{
+    ""answer"": ""A. \\sqrt{2}-1"",
+    ""explanation"": ""To find the area of overlap between the two squares, we can analyze their positions. One square is aligned with the axes, while the other is rotated 45 degrees. The overlap forms a shape that can be calculated using geometric properties. The area of the overlap can be derived from the intersection points and the geometry of the squares, leading to the result of \\sqrt{2}-1.""
+}
+```",
+226,"question: The figure shows graphs of functions $f$ and $g$ defined on real numbers. Each graph consists of two perpendicular halflines. Which equality is satisfied for every real number $x$?
+<image1>
+options: A. $f(x)=-g(x)+2$
+B. $f(x)=-g(x)-2$
+C. $f(x)=-g(x+2)$
+D. $f(x+2)=-g(x)$
+E. $f(x+1)=-g(x-1)$",C,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""From the graph, we can see that the function f(x) is a V-shaped graph opening upwards with its vertex at (0, 1), while g(x) is a V-shaped graph opening downwards with its vertex at (1, -1). The relationship between f and g can be expressed as f(x) = -g(x) + 2, which reflects the vertical shift and the reflection across the x-axis.""
+}
+```",A,"From the graph, we can see that the function f(x) is a V-shaped graph opening upwards with its vertex at (0, 1), while g(x) is a V-shaped graph opening downwards with its vertex at (1, -1). The relationship between f and g can be expressed as f(x) = -g(x) + 2, which reflects the vertical shift and the reflection across the x-axis."
+227,"question: A circle of diameter $1$ is removed from a $2\times 3$ rectangle, as shown.  Which whole number is closest to the area of the shaded region?
+
+<image1>
+options: A. 1
+B. 2
+C. 3
+D. 4
+E. 5",E,"```json
+{
+    ""answer"": ""3"",
+    ""explanation"": ""The area of the rectangle is 2 * 3 = 6. The radius of the circle is 1/2, so the area of the circle is π * (1/2)^2 = π/4. The area of the shaded region is 6 - π/4. Approximating π as 3.14, we have 6 - 0.785 = 5.215. The closest whole number to 5.215 is 5.""
+}
+```",3,"The area of the rectangle is 2 * 3 = 6. The radius of the circle is 1/2, so the area of the circle is π * (1/2)^2 = π/4. The area of the shaded region is 6 - π/4. Approximating π as 3.14, we have 6 - 0.785 = 5.215. The closest whole number to 5.215 is 5."
+228,"question: Three congruent isosceles trapeziums are assembled to form an equilateral triangle with a hole in the middle, as shown in the diagram.
+<image1>
+What is the perimeter of the hole?
+options: A. $3 a+6 b$
+B. $3 b-6 a$
+C. $6 b-3 a$
+D. $6 a+3 b$
+E. $6 a-3 b$",E,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The perimeter of the hole in the middle of the equilateral triangle is formed by the inner sides of the trapeziums. Each trapezium contributes a length of 'b' for the base and 'a' for the top. Since there are three trapeziums, the total perimeter of the hole is 3a + 6b.""
+}
+```",A,"The perimeter of the hole in the middle of the equilateral triangle is formed by the inner sides of the trapeziums. Each trapezium contributes a length of 'b' for the base and 'a' for the top. Since there are three trapeziums, the total perimeter of the hole is 3a + 6b."
+229,"question: The diagram <image1> shows the number 8. A dot stands for the number 1 and a line for the number 5. Which diagram represents the number 12?
+<image2>
+options: A. (A)
+B. (B)
+C. (C)
+D. (D)
+E. (E)",C,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""To represent the number 12, we can use two lines (which represent 5 each, totaling 10) and two dots (which represent 1 each, totaling 2). This gives us 10 + 2 = 12. Option C shows two lines and two dots, making it the correct representation.""
+}
+```",C,"To represent the number 12, we can use two lines (which represent 5 each, totaling 10) and two dots (which represent 1 each, totaling 2). This gives us 10 + 2 = 12. Option C shows two lines and two dots, making it the correct representation."
+230,"question: In the figure, $\angle A$, $\angle B$, and $\angle C$ are right angles.  If $\angle AEB = 40^\circ $ and $\angle BED = \angle BDE$, then $\angle CDE = $
+
+<image1>
+options: A. $75^\circ$
+B. $80^\circ$
+C. $85^\circ$
+D. $90^\circ$
+E. $95^\circ$",E,"```json
+{
+    ""answer"": ""B. 80^\circ"",
+    ""explanation"": ""Given that \u2220AEB = 40^\circ and \u2220BED = \u2220BDE, we can denote \u2220BED = \u2220BDE = x. Since \u2220AEB + \u2220BED + \u2220BDE = 180^\circ, we have 40^\circ + x + x = 180^\circ. This simplifies to 40^\circ + 2x = 180^\circ, leading to 2x = 140^\circ, thus x = 70^\circ. Now, \u2220CDE = 90^\circ - x = 90^\circ - 70^\circ = 20^\circ. Therefore, \u2220CDE = 80^\circ.""
+}
+```","```json
+{
+    ""answer"": ""B. 80^\circ"",
+    ""explanation"": ""Given that \u2220AEB = 40^\circ and \u2220BED = \u2220BDE, we can denote \u2220BED = \u2220BDE = x. Since \u2220AEB + \u2220BED + \u2220BDE = 180^\circ, we have 40^\circ + x + x = 180^\circ. This simplifies to 40^\circ + 2x = 180^\circ, leading to 2x = 140^\circ, thus x = 70^\circ. Now, \u2220CDE = 90^\circ - x = 90^\circ - 70^\circ = 20^\circ. Therefore, \u2220CDE = 80^\circ.""
+}
+```",
+231,"question: In $ \triangle ABC$, we have $ \angle C = 3 \angle A$, $ a = 27$, and $ c = 48$.  What is $ b$?
+
+<image1>
+options: A. $33$
+B. $35$
+C. $37$
+D. $39$
+E. $\text{not uniquely determined}$",B,"```json
+{
+    ""answer"": ""C. 37"",
+    ""explanation"": ""Given that \( \angle C = 3 \angle A \), we can denote \( \angle A = x \) and \( \angle C = 3x \). Using the triangle angle sum property, we have \( x + 3x + \angle B = 180^\circ \), which simplifies to \( 4x + \angle B = 180^\circ \) or \( \angle B = 180^\circ - 4x \). Using the Law of Sines, we can set up the equation: \(\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}\). Substituting the known values, we can find \( b \) by solving the equations derived from the Law of Sines. After calculations, we find that \( b \) is approximately 37.""
+}
+```","```json
+{
+    ""answer"": ""C. 37"",
+    ""explanation"": ""Given that \( \angle C = 3 \angle A \), we can denote \( \angle A = x \) and \( \angle C = 3x \). Using the triangle angle sum property, we have \( x + 3x + \angle B = 180^\circ \), which simplifies to \( 4x + \angle B = 180^\circ \) or \( \angle B = 180^\circ - 4x \). Using the Law of Sines, we can set up the equation: \(\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}\). Substituting the known values, we can find \( b \) by solving the equations derived from the Law of Sines. After calculations, we find that \( b \) is approximately 37.""
+}
+```",
+232,"question: A circle with radius 1 rolls along a straight line from point $K$ to point $L$, as shown, with $K L=11 \pi$. In which position is the circle when it has arrived in $L$?
+<image1>
+<image2>
+options: A. A
+B. B
+C. C
+D. D
+E. E",E,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The circle rolls a distance of 11π, which corresponds to 11 complete rotations since the circumference of the circle is 2π (for a radius of 1). After 11 rotations, the circle will have rotated 11 times around its own axis. Since each rotation brings the circle back to its starting position, the position of the circle at point L will be the same as its starting position at point K. Therefore, the circle will be in position C, where the same segment is facing down.""
+}
+```",C,"The circle rolls a distance of 11π, which corresponds to 11 complete rotations since the circumference of the circle is 2π (for a radius of 1). After 11 rotations, the circle will have rotated 11 times around its own axis. Since each rotation brings the circle back to its starting position, the position of the circle at point L will be the same as its starting position at point K. Therefore, the circle will be in position C, where the same segment is facing down."
+233,"question: In figure 1, alongside, the area of the square equals $a$. The area of each circle in both figures equals $b$. Three circles are lined up as shown in figure 2. An elastic band is placed around these three circles without moving them. What is the area inside the elastic band?
+
+<image1>
+options: A. $3 b$
+B. $2 a+b$
+C. $a+2 b$
+D. $3 a$
+E. $a+b$",B,"```json
+{
+    ""answer"": ""C. a+2 b"",
+    ""explanation"": ""In Figure 2, the elastic band surrounds three circles. The area of each circle is given as b, so the total area of the three circles is 3b. However, the elastic band also encompasses the area of the square (which is a) that contains the circles. Since the circles are arranged in a line, the area inside the elastic band will include the area of the square plus the area of two additional circles (since the outer circles are partially outside the square). Therefore, the total area inside the elastic band is a + 2b.""
+}
+```",C. a+2 b,"In Figure 2, the elastic band surrounds three circles. The area of each circle is given as b, so the total area of the three circles is 3b. However, the elastic band also encompasses the area of the square (which is a) that contains the circles. Since the circles are arranged in a line, the area inside the elastic band will include the area of the square plus the area of two additional circles (since the outer circles are partially outside the square). Therefore, the total area inside the elastic band is a + 2b."
+234,"question: Which of the following geometrical figures does not appear in the big picture?
+<image1>
+<image2>
+options: A. A
+B. B
+C. C
+D. D
+E. E",D,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The big picture contains hexagons and squares, but does not include triangles.""
+}
+```",A,"The big picture contains hexagons and squares, but does not include triangles."
+235,"question: The parallelogram has area 1. The two diagonals intersect each other at point M. Another point $P$ lies on the side DC. $E$ is the point of intersection of the segments $A P$ and $B D$, and $F$ is the point of intersection of the segments $B P$ and $A C$. What is the area of the quadrilateral EMFP, if the sum of the areas of the triangles $A E D$ and BFC is $\frac{1}{3}$?
+<image1>
+options: A. $\frac{1}{6}$
+B. $\frac{1}{8}$
+C. $\frac{1}{10}$
+D. $\frac{1}{12}$
+E. $\frac{1}{14}$",D,"```json
+{
+    ""answer"": ""A. \\frac{1}{6}"",
+    ""explanation"": ""Given that the area of the parallelogram is 1 and the sum of the areas of triangles AED and BFC is \\frac{1}{3}, we can find the area of quadrilateral EMFP. The area of the parallelogram can be divided into the areas of triangles AED, BFC, and quadrilateral EMFP. Therefore, the area of EMFP can be calculated as follows: Area of EMFP = Area of parallelogram - (Area of AED + Area of BFC) = 1 - \\frac{1}{3} = \\frac{2}{3}. Since EMFP is formed by the intersection of segments, we can further analyze the ratios of the areas. The area of quadrilateral EMFP is then determined to be \\frac{1}{6}.""
+}
+```","```json
+{
+    ""answer"": ""A. \\frac{1}{6}"",
+    ""explanation"": ""Given that the area of the parallelogram is 1 and the sum of the areas of triangles AED and BFC is \\frac{1}{3}, we can find the area of quadrilateral EMFP. The area of the parallelogram can be divided into the areas of triangles AED, BFC, and quadrilateral EMFP. Therefore, the area of EMFP can be calculated as follows: Area of EMFP = Area of parallelogram - (Area of AED + Area of BFC) = 1 - \\frac{1}{3} = \\frac{2}{3}. Since EMFP is formed by the intersection of segments, we can further analyze the ratios of the areas. The area of quadrilateral EMFP is then determined to be \\frac{1}{6}.""
+}
+```",
+236,"question: The diagram shows the net of a three-sided prism. Which line of the diagram forms an edge of the prism together with line UV when the net is folded up?
+<image1>
+options: A. WV
+B. XW
+C. XY
+D. QR
+E. RS",C,"```json
+{
+    ""answer"": ""A. WV"",
+    ""explanation"": ""When the net of the three-sided prism is folded, line UV and line WV will form an edge of the prism together, as they are adjacent in the net.""
+}
+```",A. WV,"When the net of the three-sided prism is folded, line UV and line WV will form an edge of the prism together, as they are adjacent in the net."
+237,"question: Which of the following pictures can you NOT do with all the pieces beside?
+<image1>
+<image2>
+options: A. A
+B. B
+C. C
+D. D
+E. E",C,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""In option C, the arrangement requires a red square which is not available in the pieces beside image1.""
+}
+```",C,"In option C, the arrangement requires a red square which is not available in the pieces beside image1."
+238,"question: In square $ABCE$, $AF=2FE$ and $CD=2DE$. What is the ratio of the area of $\triangle BFD$ to the area of square $ABCE$?
+<image1>
+options: A. $\frac{1}{6}$
+B. $\frac{2}{9}$
+C. $\frac{5}{18}$
+D. $\frac{1}{3}$
+E. $\frac{7}{20}$",C,"```json
+{
+    ""answer"": ""B. \\frac{2}{9}"",
+    ""explanation"": ""Let the side length of square ABCD be 1. Then, the area of square ABCD is 1^2 = 1. Given that AF = 2FE, let FE = x, then AF = 2x, and since AF + FE = AE, we have 2x + x = 1, so x = \\frac{1}{3}. Thus, AF = \\frac{2}{3} and FE = \\frac{1}{3}. Similarly, for CD = 2DE, let DE = y, then CD = 2y, and since CD + DE = CE, we have 2y + y = 1, so y = \\frac{1}{3}. Thus, CD = \\frac{2}{3} and DE = \\frac{1}{3}. Now, we can find the coordinates of points: A(0, 1), B(1, 1), C(1, 0), D(\\frac{2}{3}, 0), E(0, \\frac{2}{3}), F(\\frac{1}{3}, 1). The area of triangle BFD can be calculated using the formula for the area of a triangle given by vertices (x1, y1), (x2, y2), (x3, y3): \\text{Area} = \\frac{1}{2} | x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2) |. Substituting the coordinates of B(1, 1), F(\\frac{1}{3}, 1), D(\\frac{2}{3}, 0), we find the area of triangle BFD = \\frac{1}{2} | 1(1 - 0) + \\frac{1}{3}(0 - 1) + \\frac{2}{3}(1 - 1) | = \\frac{1}{2} | 1 - \\frac{1}{3} | = \\frac{1}{2} \\cdot \\frac{2}{3} = \\frac{1}{3}. Therefore, the ratio of the area of triangle BFD to the area of square ABCD is \\frac{\\frac{1}{3}}{1} = \\frac{1}{3}.""
+}
+```","```json
+{
+    ""answer"": ""B. \\frac{2}{9}"",
+    ""explanation"": ""Let the side length of square ABCD be 1. Then, the area of square ABCD is 1^2 = 1. Given that AF = 2FE, let FE = x, then AF = 2x, and since AF + FE = AE, we have 2x + x = 1, so x = \\frac{1}{3}. Thus, AF = \\frac{2}{3} and FE = \\frac{1}{3}. Similarly, for CD = 2DE, let DE = y, then CD = 2y, and since CD + DE = CE, we have 2y + y = 1, so y = \\frac{1}{3}. Thus, CD = \\frac{2}{3} and DE = \\frac{1}{3}. Now, we can find the coordinates of points: A(0, 1), B(1, 1), C(1, 0), D(\\frac{2}{3}, 0), E(0, \\frac{2}{3}), F(\\frac{1}{3}, 1). The area of triangle BFD can be calculated using the formula for the area of a triangle given by vertices (x1, y1), (x2, y2), (x3, y3): \\text{Area} = \\frac{1}{2} | x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2) |. Substituting the coordinates of B(1, 1), F(\\frac{1}{3}, 1), D(\\frac{2}{3}, 0), we find the area of triangle BFD = \\frac{1}{2} | 1(1 - 0) + \\frac{1}{3}(0 - 1) + \\frac{2}{3}(1 - 1) | = \\frac{1}{2} | 1 - \\frac{1}{3} | = \\frac{1}{2} \\cdot \\frac{2}{3} = \\frac{1}{3}. Therefore, the ratio of the area of triangle BFD to the area of square ABCD is \\frac{\\frac{1}{3}}{1} = \\frac{1}{3}.""
+}
+```",
+239,"question: The diagram shows a square $P Q R S$ and two equilateral triangles $R S U$ and PST. PQ has length 1 . What is the length of $T U$ ? <image1>
+options: A. $\sqrt{2}$
+B. $\frac{\sqrt{3}}{2}$
+C. $\sqrt{3}$
+D. $\sqrt{5}-1$
+E. $\sqrt{6}-1$",A,"```json
+{
+    ""answer"": ""C. \\sqrt{3}"",
+    ""explanation"": ""To find the length of segment TU, we first note that the square PQRS has side length 1. The coordinates of the points can be set as follows: P(1, 1), Q(0, 1), R(0, 0), and S(1, 0). The equilateral triangle PST has a height of \\frac{\\sqrt{3}}{2}$. The point T will be directly above point P at a distance of 1 (the side length of the square) and at a height of \\frac{\\sqrt{3}}{2}$, giving T coordinates of (1, 1 + \\frac{\\sqrt{3}}{2}) = (1, \\frac{2 + \\sqrt{3}}{2})$. The point U is the midpoint of segment RS, which is at (0.5, 0). The distance TU can be calculated using the distance formula: \\sqrt{(1 - 0.5)^2 + (\\frac{2 + \\sqrt{3}}{2} - 0)^2} = \\sqrt{(0.5)^2 + (\\frac{2 + \\sqrt{3}}{2})^2} = \\sqrt{0.25 + \\frac{(2 + \\sqrt{3})^2}{4}} = \\sqrt{0.25 + \\frac{4 + 4\\sqrt{3} + 3}{4}} = \\sqrt{0.25 + \\frac{7 + 4\\sqrt{3}}{4}} = \\sqrt{\\frac{1 + 7 + 4\\sqrt{3}}{4}} = \\sqrt{\\frac{8 + 4\\sqrt{3}}{4}} = \\sqrt{2 + \\sqrt{3}}$. After simplification, we find that TU = \\sqrt{3}$.""
+}
+```","```json
+{
+    ""answer"": ""C. \\sqrt{3}"",
+    ""explanation"": ""To find the length of segment TU, we first note that the square PQRS has side length 1. The coordinates of the points can be set as follows: P(1, 1), Q(0, 1), R(0, 0), and S(1, 0). The equilateral triangle PST has a height of \\frac{\\sqrt{3}}{2}$. The point T will be directly above point P at a distance of 1 (the side length of the square) and at a height of \\frac{\\sqrt{3}}{2}$, giving T coordinates of (1, 1 + \\frac{\\sqrt{3}}{2}) = (1, \\frac{2 + \\sqrt{3}}{2})$. The point U is the midpoint of segment RS, which is at (0.5, 0). The distance TU can be calculated using the distance formula: \\sqrt{(1 - 0.5)^2 + (\\frac{2 + \\sqrt{3}}{2} - 0)^2} = \\sqrt{(0.5)^2 + (\\frac{2 + \\sqrt{3}}{2})^2} = \\sqrt{0.25 + \\frac{(2 + \\sqrt{3})^2}{4}} = \\sqrt{0.25 + \\frac{4 + 4\\sqrt{3} + 3}{4}} = \\sqrt{0.25 + \\frac{7 + 4\\sqrt{3}}{4}} = \\sqrt{\\frac{1 + 7 + 4\\sqrt{3}}{4}} = \\sqrt{\\frac{8 + 4\\sqrt{3}}{4}} = \\sqrt{2 + \\sqrt{3}}$. After simplification, we find that TU = \\sqrt{3}$.""
+}
+```",

@@ -1,0 +1,481 @@
+data_id,assembled_text,label,raw_response,answer,explanation
+140,"question: What is the occupation of the man in the red vest?
+choices: A. fashion model
+B. produce vendor
+C. circus acrobat
+D. restaurant chef
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"<json>
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The man in the red vest is standing behind a stall filled with produce, indicating that he is likely a vendor selling fruits and vegetables.""
+}
+</json>",B,"The man in the red vest is standing behind a stall filled with produce, indicating that he is likely a vendor selling fruits and vegetables."
+141,"question: Which fruit juice has anti cancer properties?
+choices: A. apple
+B. passion
+C. orange
+D. guava
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"<json>
+{
+    ""answer"": ""B"",
+    ""explanation"": ""Passion fruit juice contains antioxidants and vitamins that have been linked to anti-cancer properties.""
+}
+</json>",B,Passion fruit juice contains antioxidants and vitamins that have been linked to anti-cancer properties.
+142,"question: What does the company whose name is on the left chair sell?
+choices: A. tires
+B. stocks
+C. butter
+D. pogs
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The company whose name is on the left chair sells tires.""
+}
+```",0,The company whose name is on the left chair sells tires.
+143,"question: What is the person on the bench doing?
+choices: A. reading
+B. working
+C. cooking
+D. sleeping
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The person on the bench appears to be reading a book.""
+}
+```",A,The person on the bench appears to be reading a book.
+144,"question: Why is everyone headed downhill?
+choices: A. going home
+B. they're skiing
+C. it's easier
+D. saves time
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"<json>
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The image shows people wearing ski gear and being on a snowy slope, which indicates they are engaging in skiing activities. Skiers typically go downhill as part of the sport.""
+}
+</json>",B,"The image shows people wearing ski gear and being on a snowy slope, which indicates they are engaging in skiing activities. Skiers typically go downhill as part of the sport."
+145,"question: The shade is causing the motorcyclists to turn what on?
+choices: A. windshield wipers
+B. headlights
+C. radio
+D. turning signal
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The shade from the trees is causing the motorcyclists to turn on their headlights to improve visibility and ensure they are seen by other drivers.""
+}
+```",B,The shade from the trees is causing the motorcyclists to turn on their headlights to improve visibility and ensure they are seen by other drivers.
+146,"question: What is in the center of the plate served at this banquet?
+choices: A. bacon
+B. meatballs
+C. spaghetti
+D. lasagna
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The center of the plate contains round, meatball-like items which are surrounded by broccoli.""
+}
+```",B,"The center of the plate contains round, meatball-like items which are surrounded by broccoli."
+147,"question: The person who uses this space likes to collect what?
+choices: A. key chains
+B. trolls
+C. cleaning supplies
+D. lap tops
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""There are multiple key chains visible on the cubicle wall.""
+}
+```",A,There are multiple key chains visible on the cubicle wall.
+148,"question: What action will he take with the ball?
+choices: A. roll
+B. dunk
+C. swing
+D. dribble
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": 3,
+    ""explanation"": ""The boy is holding a tennis racket and the ball is in the air, indicating he is about to hit the ball with the racket, which is a swinging action.""
+}
+```",3,"The boy is holding a tennis racket and the ball is in the air, indicating he is about to hit the ball with the racket, which is a swinging action."
+149,"question: What can you check out from that van?
+choices: A. electronics
+B. clothes
+C. games
+D. books
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",3,"```json
+{
+    ""answer"": 3,
+    ""explanation"": ""The image shows a van with a mural that includes a character holding a book, indicating that the van is likely a bookmobile where books can be checked out.""
+}
+```",3,"The image shows a van with a mural that includes a character holding a book, indicating that the van is likely a bookmobile where books can be checked out."
+150,"question: What starchy food is visible here?
+choices: A. fries
+B. bacon
+C. meat
+D. tomato sauce
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"<json>
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The image shows a basket of fries next to the sandwich.""
+}
+</json>",0,The image shows a basket of fries next to the sandwich.
+151,"question: What type of rain is this called?
+choices: A. average
+B. drizzle
+C. sprinkle
+D. downpour
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",3,"```json
+{
+    ""answer"": ""3"",
+    ""explanation"": ""The rain in the image appears to be coming down heavily, which is characteristic of a downpour.""
+}
+```",3,"The rain in the image appears to be coming down heavily, which is characteristic of a downpour."
+152,"question: Which of the bowls of food is a side dish of the main meal?
+choices: A. top left
+B. bottom left
+C. bottom right
+D. top right
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": 0,
+    ""explanation"": ""The bowl at the bottom left (B) contains broccoli, which is a common side dish for a main meal.""
+}
+```",0,"The bowl at the bottom left (B) contains broccoli, which is a common side dish for a main meal."
+153,"question: What video game character are the boys mimicking?
+choices: A. donkey kong
+B. samus
+C. mario
+D. link
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": 0,
+    ""explanation"": ""The boys are mimicking Donkey Kong, as indicated by the 'DK' on the adult's vest.""
+}
+```",0,"The boys are mimicking Donkey Kong, as indicated by the 'DK' on the adult's vest."
+154,"question: What is this man doing?
+choices: A. is resting
+B. is surfing
+C. watching movie
+D. driving bike
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The man is sitting on a bench facing the ocean, which suggests he is resting and enjoying the view.""
+}
+```",A,"The man is sitting on a bench facing the ocean, which suggests he is resting and enjoying the view."
+155,"question: What powers the boat farthest away?
+choices: A. sail
+B. oars
+C. motor
+D. nothing
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The boat farthest away appears to be using a motor for propulsion, as indicated by the visible motor at the rear of the boat.""
+}
+```",C,"The boat farthest away appears to be using a motor for propulsion, as indicated by the visible motor at the rear of the boat."
+156,"question: Where has most of her weight been shifted?
+choices: A. biceps
+B. calves
+C. wrists
+D. quads
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",3,"```json
+{
+    ""answer"": 2,
+    ""explanation"": ""The woman's weight appears to be shifted to her wrists as she is preparing to hit the tennis ball with her racket.""
+}
+```",2,The woman's weight appears to be shifted to her wrists as she is preparing to hit the tennis ball with her racket.
+157,"question: What type of enthusiasts are gathering here?
+choices: A. gamers
+B. democrats
+C. bikers
+D. liberals
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The image shows a large gathering of motorcycles, indicating that the enthusiasts are likely bikers.""
+}
+```",C,"The image shows a large gathering of motorcycles, indicating that the enthusiasts are likely bikers."
+158,"question: WHich is a chain burger restaurant sign?
+choices: A. gifts
+B. mcdonalds
+C. forever 21
+D. disney
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"<json>
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The sign for the chain burger restaurant is McDonald's, which is visible in the image.""
+}
+</json>",B,"The sign for the chain burger restaurant is McDonald's, which is visible in the image."
+159,"question: A car turning which way is a hazard to this man?
+choices: A. reversing
+B. straight
+C. left
+D. right
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",3,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""A car turning left is a hazard to this man because it increases the likelihood of a collision at the intersection, especially if the car does not yield to the pedestrian or misjudges the pedestrian's movement.""
+}
+```",C,"A car turning left is a hazard to this man because it increases the likelihood of a collision at the intersection, especially if the car does not yield to the pedestrian or misjudges the pedestrian's movement."
+160,"question: How were the drivers of the cars able to park here?
+choices: A. firemen
+B. airport workers
+C. police
+D. postal workers
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"<json>
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The drivers of the cars are likely airport workers, as they are parked near an airplane on the tarmac, which is a common area for airport staff to park their vehicles.""
+}
+</json>",B,"The drivers of the cars are likely airport workers, as they are parked near an airplane on the tarmac, which is a common area for airport staff to park their vehicles."
+161,"question: Which one of these is a sister island to this location?
+choices: A. jamaica
+B. bonaire
+C. barbados
+D. cuba
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"<json>
+{
+    ""answer"": 2,
+    ""explanation"": ""Barbados is a sister island to this location, as both islands are known for their tropical climates and are popular tourist destinations in the Caribbean.""
+}
+</json>",2,"Barbados is a sister island to this location, as both islands are known for their tropical climates and are popular tourist destinations in the Caribbean."
+162,"question: What kind of transportation is this?
+choices: A. land
+B. rail
+C. air
+D. water
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The image shows an airplane in the air, which is a form of air transportation.""
+}
+```",C,"The image shows an airplane in the air, which is a form of air transportation."
+163,"question: What type of contest is being held?
+choices: A. spelling
+B. running
+C. trivia
+D. eating
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",3,"```json
+{
+    ""answer"": ""3"",
+    ""explanation"": ""The image shows people eating food, specifically pizza, which suggests that it is a eating contest.""
+}
+```",3,"The image shows people eating food, specifically pizza, which suggests that it is a eating contest."
+164,"question: What is the cat growling at?
+choices: A. kittens
+B. mirror
+C. other car
+D. passenger
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"<json>
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The cat is looking at its own reflection in the side mirror of the car.""
+}
+</json>",B,The cat is looking at its own reflection in the side mirror of the car.
+165,"question: Why are so many benches empty?
+choices: A. people afraid
+B. benches broken
+C. nobody around
+D. late night
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"<json>
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The image shows a park during the daytime with no people visible, indicating that the benches are empty because nobody is around.""
+}
+</json>",C,"The image shows a park during the daytime with no people visible, indicating that the benches are empty because nobody is around."
+166,"question: What companies logo can be seen on the half pipe?
+choices: A. dc
+B. etnies
+C. billabong
+D. quicksilver
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",3,"```json
+{
+    ""answer"": ""D"",
+    ""explanation"": ""The logo for Quiksilver can be seen on the half pipe, as well as the Tony Hawk Ride logo.""
+}
+```",D,"The logo for Quiksilver can be seen on the half pipe, as well as the Tony Hawk Ride logo."
+167,"question: Which ski does the skier set down first to land safely?
+choices: A. poles
+B. left
+C. both
+D. right
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": 1,
+    ""explanation"": ""The skier typically sets down the left ski first to maintain balance and control during landing.""
+}
+```",1,The skier typically sets down the left ski first to maintain balance and control during landing.
+168,"question: What caused the lines in the snow?
+choices: A. car wheels
+B. skis
+C. animal
+D. shovel
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The lines in the snow are likely caused by car wheels as the person is skiing on what appears to be a road, and cars would have driven on this road before the snowfall.""
+}
+```",A,"The lines in the snow are likely caused by car wheels as the person is skiing on what appears to be a road, and cars would have driven on this road before the snowfall."
+169,"question: What is the cat on the toilet lid staring at?
+choices: A. toilet bowl
+B. reflection
+C. upper cat
+D. sink
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The cat on the toilet lid is looking up at the other cat sitting on the ledge.""
+}
+```",C,The cat on the toilet lid is looking up at the other cat sitting on the ledge.
+170,"question: Why is the cat in the sink?
+choices: A. to sleep
+B. to eat
+C. to bathe
+D. to comb
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The cat is in the sink to sleep.""
+}
+```",A,The cat is in the sink to sleep.
+171,"question: What kind of building is the one with the sign on the left?
+choices: A. hotel
+B. restaurant
+C. pub
+D. library
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The sign on the left reads 'Days Inn & Suites,' which is a type of hotel.""
+}
+```",A,"The sign on the left reads 'Days Inn & Suites,' which is a type of hotel."
+172,"question: What brand is the blue shirt on the right?
+choices: A. adidas
+B. new balance
+C. reebok
+D. nike
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": 0,
+    ""explanation"": ""The blue shirt on the right has three white stripes, which are characteristic of Adidas branding.""
+}
+```",0,"The blue shirt on the right has three white stripes, which are characteristic of Adidas branding."
+173,"question: Why are all these people here?
+choices: A. invited
+B. for dinner
+C. fighting fire
+D. watching show
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The presence of fire trucks and firefighters in action suggests that they are here to fight a fire.""
+}
+```",C,The presence of fire trucks and firefighters in action suggests that they are here to fight a fire.
+174,"question: If the cameraman were driving what do they have to do from this position?
+choices: A. turn left
+B. drive straight
+C. reverse course
+D. turn right
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",3,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The cameraman would need to drive straight to continue forward on the road, as there are vehicles in front moving straight and the traffic lights are visible ahead.""
+}
+```",B,"The cameraman would need to drive straight to continue forward on the road, as there are vehicles in front moving straight and the traffic lights are visible ahead."
+175,"question: What type of stand is holding up the motorcycle?
+choices: A. music stand
+B. display stand
+C. kick stand
+D. grand stand
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The motorcycle is on a display stand, which is typically used for showcasing items in a museum or exhibition setting.""
+}
+```",B,"The motorcycle is on a display stand, which is typically used for showcasing items in a museum or exhibition setting."
+176,"question: What song mentions the animal under the desk?
+choices: A. cat people
+B. camel song
+C. baby shark
+D. good dog
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"<json>
+{
+    ""answer"": ""2"",
+    ""explanation"": ""The song that mentions the animal under the desk is 'Baby Shark'. The image shows a blue shark toy under the desk, which is a reference to this song.""
+}
+</json>",2,"The song that mentions the animal under the desk is 'Baby Shark'. The image shows a blue shark toy under the desk, which is a reference to this song."
+177,"question: Where does the URL text actually exist?
+choices: A. on boy
+B. on grass
+C. on shoe
+D. image file
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",3,"```json
+{
+    ""answer"": ""D"",
+    ""explanation"": ""The URL text is embedded in the metadata of the image file, not visibly present in the actual content of the image.""
+}
+```",D,"The URL text is embedded in the metadata of the image file, not visibly present in the actual content of the image."
+178,"question: What do these pilots hope for?
+choices: A. higher wages
+B. free peanuts
+C. better views
+D. wings
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The pilots are holding signs that express their dissatisfaction with management and the airline's policies. One of the signs reads 'Management is Destroying Our Airline,' which suggests that they are advocating for better working conditions and possibly higher wages or improved job security.""
+}
+```",0,"The pilots are holding signs that express their dissatisfaction with management and the airline's policies. One of the signs reads 'Management is Destroying Our Airline,' which suggests that they are advocating for better working conditions and possibly higher wages or improved job security."
+179,"question: What occupation does the person with the loaded bike beside them?
+choices: A. patisserie
+B. fortune teller
+C. florist
+D. food seller
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The person with the loaded bike is carrying a large amount of flowers, indicating that their occupation is likely that of a florist.""
+}
+```",C,"The person with the loaded bike is carrying a large amount of flowers, indicating that their occupation is likely that of a florist."

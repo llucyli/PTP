@@ -1,0 +1,49 @@
+data_id,assembled_text,label,raw_response,answer,explanation
+12,"question: How many tomatoes are there?<IMG><image_0>
+
+If given options, please answer from the options; if not, please answer with yes or no or a number. Also you should provide an explanation for your answer.",5,"```json
+{
+    ""answer"": ""5"",
+    ""explanation"": ""There are five tomatoes visible in the image.""
+}
+```",5,There are five tomatoes visible in the image.
+13,"question: How many books are there?<IMG><image_0>
+
+If given options, please answer from the options; if not, please answer with yes or no or a number. Also you should provide an explanation for your answer.",63,"```json
+{
+    ""answer"": ""48"",
+    ""explanation"": ""By counting the books on each shelf, there are 16 books on the top shelf, 16 books on the middle shelf, and 16 books on the bottom shelf. Adding these together gives a total of 48 books.""
+}
+```",48,"By counting the books on each shelf, there are 16 books on the top shelf, 16 books on the middle shelf, and 16 books on the bottom shelf. Adding these together gives a total of 48 books."
+14,"question: What is the average wait time to climb out of bed?<IMG><image_0>
+
+If given options, please answer from the options; if not, please answer with yes or no or a number. Also you should provide an explanation for your answer.",15 min,"```json
+{
+    ""answer"": ""5 minutes"",
+    ""explanation"": ""The alarm is set for 5 minutes, and the process ends after the user climbs out of bed.""
+}
+```",5 minutes,"The alarm is set for 5 minutes, and the process ends after the user climbs out of bed."
+15,"question: What is the number displayed on the motorcycle ridden by the motorcyclist wearing a yellow suit?<IMG><image_0>
+
+If given options, please answer from the options; if not, please answer with yes or no or a number. Also you should provide an explanation for your answer.",16,"```json
+{
+    ""answer"": ""19"",
+    ""explanation"": ""The motorcyclist wearing a yellow suit has the number 19 displayed on their motorcycle.""
+}
+```",19,The motorcyclist wearing a yellow suit has the number 19 displayed on their motorcycle.
+16,"question: What is the estimated average standing charge for the year 2023?<IMG><image_0>
+
+If given options, please answer from the options; if not, please answer with yes or no or a number. Also you should provide an explanation for your answer.",271,"```json
+{
+    ""answer"": ""£278"",
+    ""explanation"": ""The estimated average standing charge for the year 2023 can be calculated by averaging the standing charges for each quarter: (£275 + £280 + £280 + £250) / 4 = £278.""
+}
+```",£278,The estimated average standing charge for the year 2023 can be calculated by averaging the standing charges for each quarter: (£275 + £280 + £280 + £250) / 4 = £278.
+17,"question: What is the difference in metric tonnes between the amount of plastic produced and the amount discarded?<IMG><image_0>
+
+If given options, please answer from the options; if not, please answer with yes or no or a number. Also you should provide an explanation for your answer.",105,"```json
+{
+    ""answer"": ""105 million metric tonnes"",
+    ""explanation"": ""The amount of plastic produced in 2015 was 407 million metric tonnes, while the amount discarded was 302 million metric tonnes. The difference between these two amounts is 407 - 302 = 105 million metric tonnes.""
+}
+```",105 million metric tonnes,"The amount of plastic produced in 2015 was 407 million metric tonnes, while the amount discarded was 302 million metric tonnes. The difference between these two amounts is 407 - 302 = 105 million metric tonnes."

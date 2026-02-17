@@ -1,0 +1,481 @@
+data_id,assembled_text,label,raw_response,answer,explanation
+140,"question: WHICH LABEL REPRESENTS SOUTH POLE?
+options: A. A&B
+B. B
+C. A
+D. C
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The label B represents the South Pole. This is indicated by the red line labeled B, which points to the bottom part of the globe, corresponding to the geographic location of the South Pole.""
+}
+```",B,"The label B represents the South Pole. This is indicated by the red line labeled B, which points to the bottom part of the globe, corresponding to the geographic location of the South Pole."
+141,"question: What is E in the diagram?
+options: A. skin
+B. bone
+C. horny hoof
+D. hair
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""In the diagram, E is labeled on a part that appears to be the end of an animal's digit, likely a hoofed animal. Given the options, the most likely structure corresponding to the end of a digit in a hoofed animal is a horny hoof. Therefore, the correct answer is C. horny hoof.""
+}
+```",0,"In the diagram, E is labeled on a part that appears to be the end of an animal's digit, likely a hoofed animal. Given the options, the most likely structure corresponding to the end of a digit in a hoofed animal is a horny hoof. Therefore, the correct answer is C. horny hoof."
+142,"question: In the diagram of the food web shown what will most directly be affected by the loss of the trees?
+options: A. horses
+B. cats
+C. nothing
+D. bears
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The horses will most directly be affected by the loss of the trees because they rely on the trees for food. Without the trees, the horses will lose their primary food source, impacting their survival and ability to thrive in the ecosystem.""
+}
+```",A,"The horses will most directly be affected by the loss of the trees because they rely on the trees for food. Without the trees, the horses will lose their primary food source, impacting their survival and ability to thrive in the ecosystem."
+143,"question: Which one of these is found inside the tulip bulb?
+options: A. Roots
+B. Tunic
+C. Basal Stem
+D. Flower Bud
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",3,"```json
+{
+    ""answer"": ""3"",
+    ""explanation"": ""The diagram shows a cross-section of a tulip bulb. The labeled parts include A (Flower), B (Tunic), C (Roots), D (Leaf), E (Scale), and F (Flower Bud). The part found inside the tulip bulb is the Flower Bud, which is labeled as F.""
+}
+```",3,"The diagram shows a cross-section of a tulip bulb. The labeled parts include A (Flower), B (Tunic), C (Roots), D (Leaf), E (Scale), and F (Flower Bud). The part found inside the tulip bulb is the Flower Bud, which is labeled as F."
+144,"question: From the above food web diagram, decrease in lizards would directly affect
+options: A. ants
+B. plants
+C. none
+D. frogs
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""A decrease in lizards would directly affect the population of ants because lizards prey on ants. This means that if there are fewer lizards, the ant population might increase due to reduced predation.""
+}
+```",0,"A decrease in lizards would directly affect the population of ants because lizards prey on ants. This means that if there are fewer lizards, the ant population might increase due to reduced predation."
+145,"question: Mealworms are the larva of various beetles of the genus Tenebrio. Which stage represents the mealworm?
+options: A. D
+B. B
+C. C
+D. A
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""D"",
+    ""explanation"": ""Mealworms are the larval stage of various beetles. In the diagram, 'A' represents the larval stage, which corresponds to the mealworm. The other stages (B, C, and D) represent different developmental phases of the beetle's life cycle.""
+}
+```",D,"Mealworms are the larval stage of various beetles. In the diagram, 'A' represents the larval stage, which corresponds to the mealworm. The other stages (B, C, and D) represent different developmental phases of the beetle's life cycle."
+146,"question: From the above food web diagram, which species are most predators
+options: A. secondary consumer
+B. primary consumer
+C. tertiary consumer
+D. decomposer
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The tertiary consumer is at the top of the food web and preys on secondary consumers, making it the species with the most predators.""
+}
+```",C,"The tertiary consumer is at the top of the food web and preys on secondary consumers, making it the species with the most predators."
+147,"question: What process does this diagram portray?
+options: A. Life Cycle of a Plant
+B. Water Cycle
+C. Rock Cycle
+D. Erosion
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The diagram portrays the life cycle of a plant. It shows the stages from seed germination (A), seedling growth (B), mature plant (C), and reproduction (D) back to seed formation, illustrating the continuous cycle of plant development.""
+}
+```",0,"The diagram portrays the life cycle of a plant. It shows the stages from seed germination (A), seedling growth (B), mature plant (C), and reproduction (D) back to seed formation, illustrating the continuous cycle of plant development."
+148,"question: Which of the following is not a Gneiss, Intrusion or Volcanics?
+options: A. Sedimentary Rocks
+B. Ultramafic Volcanics
+C. Granite-Gneiss
+D. Mafic Volcanics
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The diagram labels A, B, C, D, and E represent different geological features. Among the options provided, 'Sedimentary Rocks' (option A) is not explicitly labeled in the diagram. The other options (Ultramafic Volcanics, Granite-Gneiss, and Mafic Volcanics) could potentially correspond to features labeled in the diagram, but 'Sedimentary Rocks' does not appear to be represented.""
+}
+```",0,"The diagram labels A, B, C, D, and E represent different geological features. Among the options provided, 'Sedimentary Rocks' (option A) is not explicitly labeled in the diagram. The other options (Ultramafic Volcanics, Granite-Gneiss, and Mafic Volcanics) could potentially correspond to features labeled in the diagram, but 'Sedimentary Rocks' does not appear to be represented."
+149,"question: Which of the following are examples of corms?
+options: A. potato, caladium
+B. iris, canna
+C. crocus, gladiolus
+D. sweet potato, dahlia
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""2"",
+    ""explanation"": ""Corms are underground storage organs that are similar to bulbs but are more rounded and fleshy. Examples of plants that have corms include iris and canna, which are listed in option B.""
+}
+```",2,"Corms are underground storage organs that are similar to bulbs but are more rounded and fleshy. Examples of plants that have corms include iris and canna, which are listed in option B."
+150,"question: From the above food web diagram, which species depends on plants for food
+options: A. eagle
+B. dart frog
+C. none
+D. lizards
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The diagram shows that ants obtain food directly from plants. Therefore, the species that depends on plants for food is the ants.""
+}
+```",0,"The diagram shows that ants obtain food directly from plants. Therefore, the species that depends on plants for food is the ants."
+151,"question: What could happen that would increase the number of krill?
+options: A. increase in phytoplankton
+B. decrease in penguins
+C. increase in fish
+D. increase in birds
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""An increase in phytoplankton would provide more food for krill, leading to an increase in the krill population.""
+}
+```",0,"An increase in phytoplankton would provide more food for krill, leading to an increase in the krill population."
+152,"question: Iris is an example of what?
+options: A. true bulbs
+B. rhizomes
+C. tubuerous roots
+D. tubers
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""Iris belongs to the Iridaceae family, which typically features rhizomes. Rhizomes are horizontal underground stems that produce roots and shoots from their nodes. This structure is characteristic of many plants in the Iris genus.""
+}
+```",B,"Iris belongs to the Iridaceae family, which typically features rhizomes. Rhizomes are horizontal underground stems that produce roots and shoots from their nodes. This structure is characteristic of many plants in the Iris genus."
+153,"question: From the above food web diagram, spartina is
+options: A. producer
+B. secondary consumer
+C. decomposer
+D. consumer
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""In the food web diagram, Spartina is depicted as a plant, which is a producer. Producers are organisms that create their own food through photosynthesis. The arrows in the diagram show that Spartina is consumed by various animals, indicating its role as a primary producer in this ecosystem.""
+}
+```",0,"In the food web diagram, Spartina is depicted as a plant, which is a producer. Producers are organisms that create their own food through photosynthesis. The arrows in the diagram show that Spartina is consumed by various animals, indicating its role as a primary producer in this ecosystem."
+154,"question: What does bluegill feed on?
+options: A. Sunlight
+B. Zooplankton
+C. Water
+D. Plankton
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""1"",
+    ""explanation"": ""According to the diagram, bluegill feed on zooplankton. The arrows indicate that zooplankton is a food source for the bluegill, which in turn is prey for the bass.""
+}
+```",1,"According to the diagram, bluegill feed on zooplankton. The arrows indicate that zooplankton is a food source for the bluegill, which in turn is prey for the bass."
+155,"question: From the above food chain diagram, which species is secondary consumer
+options: A. deer
+B. wolf
+C. owl
+D. sheep
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""In the food chain diagram, the grass is the primary producer. The deer and sheep are primary consumers because they feed on the grass. The wolf is a secondary consumer because it feeds on the deer, which is a primary consumer. The owl is a tertiary consumer because it feeds on the rat, which in turn feeds on the cricket, a primary consumer. Therefore, the owl is the secondary consumer.""
+}
+```",C,"In the food chain diagram, the grass is the primary producer. The deer and sheep are primary consumers because they feed on the grass. The wolf is a secondary consumer because it feeds on the deer, which is a primary consumer. The owl is a tertiary consumer because it feeds on the rat, which in turn feeds on the cricket, a primary consumer. Therefore, the owl is the secondary consumer."
+156,"question: What is B in the diagram?
+options: A. skin
+B. bone
+C. horny hoof
+D. hair
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""B in the diagram appears to be a thick, protective layer covering the structure. Given the options, the most likely match for this description is a horny hoof, which is a hard, protective covering found in some animals.""
+}
+```",0,"B in the diagram appears to be a thick, protective layer covering the structure. Given the options, the most likely match for this description is a horny hoof, which is a hard, protective covering found in some animals."
+157,"question: From the Below food chain, which of the community is primary consumers?
+options: A. bat and hawks
+B. insect
+C. goat, sheep
+D. plants
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""In the given food chain, the primary consumers are the shellfish. Primary consumers are organisms that eat producers (plants or algae). In this diagram, shellfish consume harmful algae, which are the producers. Therefore, the shellfish are the primary consumers.""
+}
+```",0,"In the given food chain, the primary consumers are the shellfish. Primary consumers are organisms that eat producers (plants or algae). In this diagram, shellfish consume harmful algae, which are the producers. Therefore, the shellfish are the primary consumers."
+158,"question: What label shows the adult phase of the frog?
+options: A. B
+B. H
+C. F
+D. D
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The label H shows the adult frog, as it is depicted as a fully developed frog with legs and mature features.""
+}
+```",B,"The label H shows the adult frog, as it is depicted as a fully developed frog with legs and mature features."
+159,"question: Why is A necessary for living of a insect ?
+options: A. A is used as a locomotion part by the insect
+B. A is used to fly
+C. A is used to see whats around it.
+D. A is used to feed itself.
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The antenna (A) is necessary for the living of an insect because it is used to sense the environment, including detecting chemicals, touch, and sometimes sound. This sensory input is crucial for the insect's survival and ability to find food, mates, and avoid predators.""
+}
+```",0,"The antenna (A) is necessary for the living of an insect because it is used to sense the environment, including detecting chemicals, touch, and sometimes sound. This sensory input is crucial for the insect's survival and ability to find food, mates, and avoid predators."
+160,"question: According to the given food chain, which is the smallest organism?
+options: A. krill
+B. whale
+C. Phytoplankton
+D. leopard
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""Phytoplankton are microscopic organisms that form the base of the aquatic food chain. They are significantly smaller than krill, whales, and leopards.""
+}
+```",C,"Phytoplankton are microscopic organisms that form the base of the aquatic food chain. They are significantly smaller than krill, whales, and leopards."
+161,"question: Base your answers on the food web below and on your knowledge of biology. Which is white tailed deer?
+options: A. Tertiary consumers
+B. Carnivores
+C. Producer
+D. Herbivores
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",3,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""In the food web provided, the white-tailed deer is shown consuming berries and bamboo. Since it feeds on plants, it is classified as a herbivore. Therefore, the correct option is D. Herbivores.""
+}
+```",0,"In the food web provided, the white-tailed deer is shown consuming berries and bamboo. Since it feeds on plants, it is classified as a herbivore. Therefore, the correct option is D. Herbivores."
+162,"question: What stage is shown in C in the diagram?
+options: A. none of the above
+B. pupa
+C. larva
+D. egg
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""2"",
+    ""explanation"": ""The stage shown in C is the pupa stage, which is the third stage in the life cycle of a butterfly.""
+}
+```",2,"The stage shown in C is the pupa stage, which is the third stage in the life cycle of a butterfly."
+163,"question: What is the stage after egg?
+options: A. adult
+B. pupa
+C. mealworm
+D. none of the above
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""The stage after egg is the mealworm (C). The diagram shows the progression from egg (A) to mealworm (C), then to pupa (B), and finally to adult (D).""
+}
+```",C,"The stage after egg is the mealworm (C). The diagram shows the progression from egg (A) to mealworm (C), then to pupa (B), and finally to adult (D)."
+164,"question: Which of the following correctly characterizes energy flow in the diagram?
+options: A. Fish to bird
+B. Bird to krill
+C. Fish to krill
+D. None of these
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The diagram shows a food chain where energy flows from one organism to another in a linear fashion. Starting from the left, a small aquatic organism is eaten by a fish, which is then eaten by a larger fish, and finally, the largest fish is eaten by a bird. Therefore, the correct characterization of energy flow in the diagram is from fish to bird, which corresponds to option A.""
+}
+```",0,"The diagram shows a food chain where energy flows from one organism to another in a linear fashion. Starting from the left, a small aquatic organism is eaten by a fish, which is then eaten by a larger fish, and finally, the largest fish is eaten by a bird. Therefore, the correct characterization of energy flow in the diagram is from fish to bird, which corresponds to option A."
+165,"question: How many organisms in this diagram are producers?
+options: A. 6
+B. 5
+C. 2
+D. 4
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",3,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The diagram shows several types of organisms, including producers, primary consumers, secondary consumers, and tertiary consumers. Producers are organisms that create their own food through photosynthesis, typically plants. In this diagram, there are four labeled 'Producer' boxes. Therefore, the correct answer is B. 5.""
+}
+```",B,"The diagram shows several types of organisms, including producers, primary consumers, secondary consumers, and tertiary consumers. Producers are organisms that create their own food through photosynthesis, typically plants. In this diagram, there are four labeled 'Producer' boxes. Therefore, the correct answer is B. 5."
+166,"question: Which of these is the highest in the food chain in this diagram?
+options: A. phytoplankton
+B. piscivorous fish
+C. planktivorous fish
+D. zooplankton
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""In the diagram, the highest level in the food chain is occupied by the piscivorous fish. This is because piscivorous fish are depicted at the top of the food web, preying on planktivorous fish, which in turn feed on zooplankton, and zooplankton feed on phytoplankton. Therefore, piscivorous fish are the apex predators in this food chain.""
+}
+```",B,"In the diagram, the highest level in the food chain is occupied by the piscivorous fish. This is because piscivorous fish are depicted at the top of the food web, preying on planktivorous fish, which in turn feed on zooplankton, and zooplankton feed on phytoplankton. Therefore, piscivorous fish are the apex predators in this food chain."
+167,"question: Which letter refers to a tadpole?
+options: A. C
+B. A
+C. B
+D. D
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",3,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The letter A refers to a group of eggs, which are the initial stage in the frog's life cycle. Therefore, the tadpole stage, which comes after the eggs, is represented by another letter.""
+}
+```",B,"The letter A refers to a group of eggs, which are the initial stage in the frog's life cycle. Therefore, the tadpole stage, which comes after the eggs, is represented by another letter."
+168,"question: Which region in the diagram represents the flower bud?
+options: A. E
+B. D
+C. B
+D. C
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""The region labeled A in the diagram represents the flower bud. This is based on the typical structure of a flower where the uppermost part is the bud, which will eventually bloom into a flower.""
+}
+```",A,"The region labeled A in the diagram represents the flower bud. This is based on the typical structure of a flower where the uppermost part is the bud, which will eventually bloom into a flower."
+169,"question: Which label refers to the larva stage?
+options: A. D
+B. B
+C. C
+D. E
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The label B refers to the larva stage, commonly known as a caterpillar, in the life cycle of a butterfly.""
+}
+```",B,"The label B refers to the larva stage, commonly known as a caterpillar, in the life cycle of a butterfly."
+170,"question: The diagram shows the life cycle of a crane fly. During which time frame does stage C occur?
+options: A. September-July
+B. Jan-March
+C. August-September
+D. July-September
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",3,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""Stage C in the diagram represents the pupal stage of the crane fly's life cycle. According to the options provided, the pupal stage typically occurs from August to September. Therefore, the correct answer is C.""
+}
+```",0,"Stage C in the diagram represents the pupal stage of the crane fly's life cycle. According to the options provided, the pupal stage typically occurs from August to September. Therefore, the correct answer is C."
+171,"question: Which region in the diagram represents the roots?
+options: A. E
+B. C
+C. D
+D. B
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The region labeled C in the diagram represents the roots. This is based on the typical structure of a plant where the roots are located at the base of the plant, which is depicted at the bottom part of the diagram.""
+}
+```",B,"The region labeled C in the diagram represents the roots. This is based on the typical structure of a plant where the roots are located at the base of the plant, which is depicted at the bottom part of the diagram."
+172,"question: Look at the diagram what is the cycle?
+options: A. Beans
+B. Bee
+C. Mosquito
+D. Plant
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""2"",
+    ""explanation"": ""The diagram shows the life cycle of a mosquito, which includes stages such as eggs, larva, pupa, and adult. The labeled images depict these stages clearly, indicating the mosquito life cycle.""
+}
+```",2,"The diagram shows the life cycle of a mosquito, which includes stages such as eggs, larva, pupa, and adult. The labeled images depict these stages clearly, indicating the mosquito life cycle."
+173,"question: What stage is represents the egg?
+options: A. D
+B. C
+C. A
+D. B
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""C"",
+    ""explanation"": ""In the life cycle diagram, stage A typically represents the egg, as it is the initial stage before hatching or sprouting.""
+}
+```",C,"In the life cycle diagram, stage A typically represents the egg, as it is the initial stage before hatching or sprouting."
+174,"question: Which animal is at the top of this food chain?
+options: A. leopard seal
+B. baleen whale
+C. smaller toothed whales
+D. penguins
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",2,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""In the food chain depicted, the baleen whale is at the top. It is shown consuming smaller toothed whales, indicating that it is the apex predator in this ecosystem.""
+}
+```",B,"In the food chain depicted, the baleen whale is at the top. It is shown consuming smaller toothed whales, indicating that it is the apex predator in this ecosystem."
+175,"question: What would happen if the deer population increased?
+options: A. grass would decrease
+B. owl would increase
+C. wolf would decrease
+D. grass would increase
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""A"",
+    ""explanation"": ""If the deer population increased, they would consume more grass. As a result, the grass population would decrease.""
+}
+```",A,"If the deer population increased, they would consume more grass. As a result, the grass population would decrease."
+176,"question: Where the double-layered membrane enclosing the nucleus of a cell is known as?
+options: A. Cytoplasm
+B. Nuclear membrane
+C. Mitochondria
+D. Vacuole
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""The double-layered membrane that encloses the nucleus of a cell is known as the nuclear membrane. This structure is crucial for protecting the genetic material and regulating the passage of substances in and out of the nucleus.""
+}
+```",B,The double-layered membrane that encloses the nucleus of a cell is known as the nuclear membrane. This structure is crucial for protecting the genetic material and regulating the passage of substances in and out of the nucleus.
+177,"question: Part of the forest ecosystem is shown. Phytoplanktons is a
+options: A. Producer
+B. Primary Consumer
+C. Secondary Consumer
+D. Tertiary Consumer
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""In the diagram, phytoplankton is depicted at the base of the food chain. It is shown converting carbon dioxide (CO2) into organic matter through the process of photosynthesis. This places phytoplankton in the role of a producer, as producers are organisms that create their own food through photosynthesis or chemosynthesis.""
+}
+```",0,"In the diagram, phytoplankton is depicted at the base of the food chain. It is shown converting carbon dioxide (CO2) into organic matter through the process of photosynthesis. This places phytoplankton in the role of a producer, as producers are organisms that create their own food through photosynthesis or chemosynthesis."
+178,"question: What is a producer?
+options: A. B
+B. A
+C. C
+D. D
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",1,"```json
+{
+    ""answer"": ""B"",
+    ""explanation"": ""In the given food chain, Organism A is depicted as a plant with leaves, which indicates it performs photosynthesis to produce its own food. Producers are organisms that create their own food through photosynthesis, and Organism A fits this description.""
+}
+```",B,"In the given food chain, Organism A is depicted as a plant with leaves, which indicates it performs photosynthesis to produce its own food. Producers are organisms that create their own food through photosynthesis, and Organism A fits this description."
+179,"question: Which is the end result of the process of growth?
+options: A. E
+B. C
+C. J
+D. F
+
+Please answer by index of the choice, index 0 means first choice and 0, 1, 2, 3 so on. Also you should provide an explanation for your answer.",0,"```json
+{
+    ""answer"": ""0"",
+    ""explanation"": ""The end result of the process of growth in the diagram is the butterfly (E). The diagram shows the life cycle of a butterfly, starting from an egg (J), moving through various larval stages (F), and finally reaching the adult butterfly (E). Therefore, the end result of this growth process is the butterfly (E).""
+}
+```",0,"The end result of the process of growth in the diagram is the butterfly (E). The diagram shows the life cycle of a butterfly, starting from an egg (J), moving through various larval stages (F), and finally reaching the adult butterfly (E). Therefore, the end result of this growth process is the butterfly (E)."

@@ -75,7 +75,6 @@ poetry.lock
 TODO.md
 
 # Hydra
-outputs/
 multirun/
 
 # Data — ignore large dataset files, keep directory structure
