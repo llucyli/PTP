@@ -1,11 +1,13 @@
 """
-NURC Cluster service using vLLM directly.
+NURC Cluster service via vLLM OpenAI-compatible HTTP server.
 
-Note: vLLM is imported lazily to avoid import errors on systems without CUDA (e.g., macOS).
-Supports vision-language models via llm.chat() with structured messages.
+This service inherits from OpenAIService, pointing the OpenAI client
+at a vLLM server endpoint instead of the OpenAI API. All batch_generate
+and batch_chat logic is inherited — the only difference is the base_url.
+
+The vLLM server is managed by ClusterModelServerManager, which starts it
+via SLURM sbatch before tasks begin.
 """
-import base64
-from io import BytesIO
 from typing import List, Tuple, Optional, Any
 
 from ..base_llm_service import BaseLLMService
@@ -16,115 +18,95 @@ from ...utils.logger import get_logger
 logger = get_logger(__name__)
 
 
-def _image_to_url(image) -> str:
-    """Convert image to URL string. Handles PIL Images and existing URLs."""
-    # Already a string URL - return as-is
-    if isinstance(image, str):
-        return image
-    
-    # PIL Image - convert to base64 data URL
-    buffered = BytesIO()
-    fmt = "PNG" if image.mode == "RGBA" else "JPEG"
-    image.save(buffered, format=fmt)
-    img_bytes = buffered.getvalue()
-    b64 = base64.b64encode(img_bytes).decode("utf-8")
-    mime = "image/png" if fmt == "PNG" else "image/jpeg"
-    return f"data:{mime};base64,{b64}"
-
-
 class NURCClusterService(BaseLLMService):
-    """Service for models running on NURC cluster via vLLM.
+    """
+    Service for models running on NURC cluster via vLLM HTTP server.
     
-    Supports both text-only and vision-language models.
-    Uses llm.chat() with structured messages for automatic image handling.
+    Requires a running vLLM server (managed by ClusterModelServerManager).
+    Uses the openai Python client pointed at the vLLM endpoint, which is
+    fully OpenAI-compatible.
+    
+    Args (via kwargs):
+        server_url: Required. The vLLM endpoint (e.g., "http://node:8000/v1").
     """
     
     def __init__(self, model: LLMModel, config: LLMConfig = None, **kwargs):
-        # Lazy import vLLM to avoid import errors on systems without CUDA
-        try:
-            from vllm import LLM, SamplingParams
-        except ImportError as e:
-            raise ImportError(
-                "vLLM is required for NURCClusterService but not installed. "
-                "This is expected on macOS. Run cluster tasks on the HPC cluster instead."
-            ) from e
+        server_url = kwargs.pop("server_url", None)
+        if not server_url:
+            raise ValueError(
+                "NURCClusterService requires 'server_url' kwarg. "
+                "Use ClusterModelServerManager to start the vLLM server first."
+            )
         
         self.model = model
         self.config = config or LLMConfig()
         self.temperature = kwargs.get('temperature', self.config.temperature)
-        self.max_tokens = kwargs.get('max_tokens', self.config.max_tokens)
-
-        vllm_kwargs = {
-            "model": self.model.model_id,
-        }
+        # Prefer cluster-specific max_tokens (from ClusterServerConfig) over global default
+        cluster_max_tokens = kwargs.pop('cluster_max_tokens', None)
+        self.max_tokens = cluster_max_tokens or kwargs.get('max_tokens', self.config.max_tokens)
+        self.server_url = server_url
         
-        if self.config.max_model_len:
-            vllm_kwargs["max_model_len"] = self.config.max_model_len
-        if self.config.gpu_memory_utilization:
-            vllm_kwargs["gpu_memory_utilization"] = self.config.gpu_memory_utilization
-        if self.config.quantization:
-            vllm_kwargs["quantization"] = self.config.quantization
-        if self.config.dtype:
-            vllm_kwargs["dtype"] = self.config.dtype
-        
-        logger.info(f"Initializing vLLM: {vllm_kwargs}")
-        self.cleanup()
-        self.llm = LLM(**vllm_kwargs)
-        self.SamplingParams = SamplingParams
-        logger.info(f"vLLM initialized: {self.model.model_id}")
-    
-    def cleanup(self):
-        """
-        Clean up vLLM resources and free GPU memory.
-        
-        Called before vLLM initialization to clear any lingering GPU memory,
-        and can be called manually when done with the service.
-        """
-        import gc
-        
-        # Delete self.llm if it exists
-        if hasattr(self, 'llm') and self.llm is not None:
-            del self.llm
-            self.llm = None
-        
-        # Always run garbage collection and clear CUDA cache
-        gc.collect()
-        
+        # Initialize OpenAI client pointed at vLLM server
+        # Bypass HTTP proxy for internal cluster connections
         try:
-            import torch
-            if torch.cuda.is_available():
-                torch.cuda.empty_cache()
-                torch.cuda.synchronize()
+            import httpx
+            from openai import OpenAI
+            self.client = OpenAI(
+                base_url=server_url,
+                api_key="unused",  # vLLM doesn't require an API key
+                http_client=httpx.Client(
+                    trust_env=False,  # Bypass cluster Squid proxy (ignore HTTP_PROXY env var)
+                    timeout=httpx.Timeout(600.0, connect=60.0),
+                ),
+            )
+            logger.info(f"Initialized cluster service for {model.model_id} at {server_url}")
         except ImportError:
-            pass
-
+            raise ImportError(
+                "openai package is required for NURCClusterService. "
+                "Install with: pip install openai"
+            )
+    
     def batch_generate(
         self,
         prompts: List[Tuple[str, str]],
         system_message: Optional[str] = None,
         **kwargs
     ) -> List[Tuple[str, str]]:
-        """Generate responses for text-only prompts."""
+        """Generate text responses via vLLM server."""
         temperature = kwargs.get('temperature', self.temperature)
         max_tokens = kwargs.get('max_tokens', self.max_tokens)
         
-        prompt_ids = []
-        prompt_texts = []
-        for prompt_id, prompt_text in prompts:
-            if system_message:
-                prompt_texts.append(f"{system_message}\n\n{prompt_text}")
-            else:
-                prompt_texts.append(prompt_text)
-            prompt_ids.append(prompt_id)
-        
-        params = self.SamplingParams(temperature=temperature, max_tokens=max_tokens)
-        logger.info(f"Generating {len(prompt_texts)} responses...")
-        outputs = self.llm.generate(prompt_texts, params)
-        
         results = []
-        for prompt_id, output in zip(prompt_ids, outputs):
-            text = output.outputs[0].text if output.outputs else ""
-            results.append((prompt_id, text))
+        total = len(prompts)
+        log_interval = max(1, total // 10)
+        
+        for idx, (prompt_id, prompt_text) in enumerate(prompts, 1):
+            try:
+                if idx == 1 or idx % log_interval == 0 or idx == total:
+                    logger.info(f"Processing request {idx}/{total} ({idx*100//total}%)")
+                
+                messages = []
+                if system_message:
+                    messages.append({"role": "system", "content": system_message})
+                messages.append({"role": "user", "content": prompt_text})
+                
+                response = self.client.chat.completions.create(
+                    model=self.model.model_id,
+                    messages=messages,
+                    temperature=temperature,
+                    max_tokens=max_tokens,
+                )
+                
+                response_text = response.choices[0].message.content or ""
+                if not response_text.strip():
+                    response_text = f"[Empty response from vLLM server]"
+                
+                results.append((prompt_id, response_text))
+                
+            except Exception as e:
+                error_msg = str(e)
+                logger.error(f"vLLM API error for prompt {prompt_id}: {error_msg}")
+                results.append((prompt_id, f"Error: {error_msg}"))
         
         return results
     
@@ -133,65 +115,38 @@ class NURCClusterService(BaseLLMService):
         conversations: List[Tuple[str, List[Tuple[str, Optional[Any]]]]],
         **kwargs
     ) -> List[Tuple[str, str]]:
-        """
-        Process conversations with optional image support using llm.chat().
-        
-        Args:
-            conversations: List of (conv_id, messages) where messages is a list of
-                          (text, images) tuples. Images can be PIL.Image objects, 
-                          URL strings, or None.
-        
-        Uses vLLM's chat() method with OpenAI-style structured messages.
-        PIL Images are converted to base64 data URLs; URL strings are passed as-is.
-        This works for all vision models (LLaVA, Pixtral, etc.) without model-specific placeholders.
-        """
+        """Generate responses for chat conversations via vLLM server."""
         temperature = kwargs.get('temperature', self.temperature)
         max_tokens = kwargs.get('max_tokens', self.max_tokens)
         
-        conv_ids = []
-        chat_messages_list = []
-        num_with_images = 0
-        
-        for conv_id, messages in conversations:
-            # Build content list for the user message
-            content = []
-            
-            for msg in messages:
-                text = msg[0]
-                images = msg[1] if len(msg) > 1 else None
-                
-                # Add images first (if any)
-                if images is not None:
-                    img_list = images if isinstance(images, list) else [images]
-                    for img in img_list:
-                        url = _image_to_url(img)  # Handles both PIL Images and URL strings
-                        content.append({
-                            "type": "image_url",
-                            "image_url": {"url": url}
-                        })
-                
-                # Add text
-                if text:
-                    content.append({"type": "text", "text": text})
-            
-            # Build chat message in OpenAI format
-            chat_messages = [{"role": "user", "content": content}]
-            
-            conv_ids.append(conv_id)
-            chat_messages_list.append(chat_messages)
-            
-            # Count conversations with images
-            if any(c.get("type") == "image_url" for c in content):
-                num_with_images += 1
-        
-        logger.info(f"Generating {len(chat_messages_list)} responses ({num_with_images} with images) via chat()...")
-        
-        params = self.SamplingParams(temperature=temperature, max_tokens=max_tokens)
-        outputs = self.llm.chat(chat_messages_list, sampling_params=params)
-        
         results = []
-        for conv_id, output in zip(conv_ids, outputs):
-            text = output.outputs[0].text if output.outputs else ""
-            results.append((conv_id, text))
+        total = len(conversations)
+        log_interval = max(1, total // 10)
+        
+        for idx, (conv_id, messages) in enumerate(conversations, 1):
+            try:
+                if idx == 1 or idx % log_interval == 0 or idx == total:
+                    logger.info(f"Processing conversation {idx}/{total} ({idx*100//total}%)")
+                
+                # Build OpenAI-format messages
+                openai_messages = []
+                for msg in messages:
+                    text = msg[0]
+                    openai_messages.append({"role": "user", "content": text})
+                
+                response = self.client.chat.completions.create(
+                    model=self.model.model_id,
+                    messages=openai_messages,
+                    temperature=temperature,
+                    max_tokens=max_tokens,
+                )
+                
+                response_text = response.choices[0].message.content or ""
+                results.append((conv_id, response_text))
+                
+            except Exception as e:
+                error_msg = str(e)
+                logger.error(f"vLLM API error for conversation {conv_id}: {error_msg}")
+                results.append((conv_id, f"Error: {error_msg}"))
         
         return results

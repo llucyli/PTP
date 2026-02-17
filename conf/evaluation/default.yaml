@@ -1,0 +1,9 @@
+# Default evaluation settings (mirrors EvaluationConfig defaults)
+rank_max: 3
+
+judge_llm_config:
+  model: gpt-5-nano
+  max_tokens: 1024
+  temperature: 0.0
+
+# evaluation_prompt is omitted — uses the Python default (DEFAULT_EVALUATION_PROMPT)

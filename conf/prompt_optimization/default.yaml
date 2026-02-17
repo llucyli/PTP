@@ -1,0 +1,3 @@
+# Shared defaults for all prompt optimization methods.
+# Each method (baseline, naive, etc.) inherits these and overrides what's different.
+model: gpt_5_nano

@@ -7,13 +7,13 @@ from datasets import load_dataset, concatenate_datasets, Dataset
 from typing import Any
 import logging
 
-from .data_loader_constants import (
+from .constants import (
     MAP_FROM_DATASET_NAME_TO_CONSTANTS, 
     MMMU_SUBJECTS,
     QuestionType,
     DATASET_LOADING_SIZE_LIMIT,
 )
-from .data_loader_config import DataLoaderConfig
+from .config import DataLoaderConfig
 from ..utils.logger import get_logger
 from ..utils.number import is_str_a_number
 

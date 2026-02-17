@@ -3,7 +3,9 @@
 ## Experiment Command
 
 ```python
-python main.py experiment_config/config.json
+python main.py --batch --experiment test
+
+python main.py --batch --experiment experiment
 ```
 
 ## Changelog

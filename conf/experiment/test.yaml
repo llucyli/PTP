@@ -1,0 +1,16 @@
+# Quick test — 4 tasks: 2 API + 2 cluster, text + multimodal
+tasks:
+  # API tasks (gpt_4o_mini)
+  - dataset: BBEH
+    mode: baseline
+    llm: gpt_5_nano
+  - dataset: M3CoT
+    mode: naive
+    llm: gpt_5_nano
+  # Cluster tasks (pixtral_12b)
+  - dataset: BBEH
+    mode: naive
+    llm: pixtral_12b
+  - dataset: M3CoT
+    mode: baseline
+    llm: pixtral_12b

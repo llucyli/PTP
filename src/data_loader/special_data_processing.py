@@ -12,13 +12,13 @@ from sklearn.model_selection import train_test_split
 
 # Handle imports for both module and direct execution
 try:
-    from ..data.data_constants import ORIGINAL_DATASETS_DIR, PROCESSED_DATASETS_DIR
+    from src.paths import RAW_DATASETS_DIR, PROCESSED_DATASETS_DIR
 except ImportError:
     # Direct execution - compute paths manually
     _THIS_DIR = os.path.dirname(os.path.abspath(__file__))
     _PROJECT_ROOT = os.path.dirname(os.path.dirname(_THIS_DIR))
     sys.path.insert(0, _PROJECT_ROOT)
-    from src.data.data_constants import ORIGINAL_DATASETS_DIR, PROCESSED_DATASETS_DIR
+    from src.paths import RAW_DATASETS_DIR, PROCESSED_DATASETS_DIR
 
 # Default split ratio and seed
 DEFAULT_TEST_RATIO = 0.2
@@ -73,7 +73,7 @@ def process_liar():
     """
     print("\nProcessing LIAR dataset...")
     
-    input_dir = os.path.join(ORIGINAL_DATASETS_DIR, "liar")
+    input_dir = os.path.join(RAW_DATASETS_DIR, "liar")
     output_dir = os.path.join(PROCESSED_DATASETS_DIR, "liar")
     os.makedirs(output_dir, exist_ok=True)
     
@@ -146,7 +146,7 @@ def process_arsarcasm():
     """Process ArSarcasm dataset from CSV to parquet."""
     print("\nProcessing ArSarcasm dataset...")
     
-    input_dir = os.path.join(ORIGINAL_DATASETS_DIR, "arsarcasm")
+    input_dir = os.path.join(RAW_DATASETS_DIR, "arsarcasm")
     output_dir = os.path.join(PROCESSED_DATASETS_DIR, "arsarcasm")
     os.makedirs(output_dir, exist_ok=True)
     
@@ -182,7 +182,7 @@ def process_ethos_binary():
     """
     print("\nProcessing ETHOS binary dataset...")
     
-    input_dir = os.path.join(ORIGINAL_DATASETS_DIR, "ethos_binary")
+    input_dir = os.path.join(RAW_DATASETS_DIR, "ethos_binary")
     output_dir = os.path.join(PROCESSED_DATASETS_DIR, "ethos_binary")
     os.makedirs(output_dir, exist_ok=True)
     
@@ -225,7 +225,7 @@ def process_ethos_multilabel():
     """
     print("\nProcessing ETHOS multilabel dataset...")
     
-    input_dir = os.path.join(ORIGINAL_DATASETS_DIR, "ethos_multi_label")
+    input_dir = os.path.join(RAW_DATASETS_DIR, "ethos_multi_label")
     output_dir = os.path.join(PROCESSED_DATASETS_DIR, "ethos_multilabel")
     os.makedirs(output_dir, exist_ok=True)
     
@@ -319,7 +319,7 @@ def process_all():
     """Process all local datasets."""
     print("=" * 60)
     print("Processing all local datasets")
-    print(f"Input:  {ORIGINAL_DATASETS_DIR}")
+    print(f"Input:  {RAW_DATASETS_DIR}")
     print(f"Output: {PROCESSED_DATASETS_DIR}")
     print("=" * 60)
     

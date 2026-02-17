@@ -8,10 +8,10 @@ import pandas as pd
 import numpy as np
 from typing import Any, Optional
 
-from src.data_loader.data_loader_constants import QuestionType
+from src.data_loader.constants import QuestionType
 from src.utils.logger import get_logger
-from .evaluation_config import EvaluationConfig
-from .evaluation_constants import (
+from .config import EvaluationConfig
+from .constants import (
     BINARY_PREDICTION_COLUMN, RANKED_PREDICTION_COLUMN,
     REASONING_FIELD,
     ACCURACY,

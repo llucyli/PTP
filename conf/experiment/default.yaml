@@ -1,0 +1,5 @@
+# Shared defaults for all experiment presets.
+# Each task inherits these; presets and per-task overrides take priority.
+llm: gpt_4o_mini
+api_workers: 8
+cluster_workers: 5

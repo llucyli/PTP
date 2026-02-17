@@ -17,8 +17,8 @@ from typing import Any
 from json_repair import repair_json
 import json
 
-from .baseline_config import BaselineConfig
-from .baseline_constants import (
+from .config import BaselineConfig
+from .constants import (
     BASELINE_EXPERIMENT_DATA_DIR,
     NAIVE_OPTIMIZATION_EXPERIMENT_DATA_DIR,
     ANSWER_FIELD,
@@ -26,7 +26,7 @@ from .baseline_constants import (
     RESPONSE_STR,
 )
 from ..base_optimizer import BaseOptimizer
-from ..prompt_optmization_constants import INTERMEDIATE_RESULTS_FILE
+from ..constants import INTERMEDIATE_RESULTS_FILE
 from src.evaluation import evaluate
 from src.utils.logger import get_logger
 

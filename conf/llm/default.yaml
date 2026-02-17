@@ -1,0 +1,11 @@
+# Shared LLM defaults — all presets inherit these
+max_tokens: 16384
+temperature: 0.0
+top_p: 1.0
+top_k: 0
+frequency_penalty: 0.0
+presence_penalty: 0.0
+stop_sequences: []
+seed: 42
+n_completions: 1
+stream: false

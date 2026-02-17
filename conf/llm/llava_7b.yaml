@@ -1,0 +1,8 @@
+# LLaVA 7B (NU Cluster via vLLM)
+model: llava_7b
+
+# vLLM-specific
+max_model_len: 12288
+gpu_memory_utilization: 0.9
+quantization: null
+dtype: null

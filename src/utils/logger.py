@@ -1,6 +1,6 @@
 import colorlog
 import logging
-from .utils_constants import DEFAULT_LOGGER_NAME
+from .constants import DEFAULT_LOGGER_NAME
 
 def get_logger(name=DEFAULT_LOGGER_NAME, level=logging.INFO):
     logger = colorlog.getLogger(name)

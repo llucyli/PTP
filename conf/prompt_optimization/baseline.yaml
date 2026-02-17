@@ -1,0 +1,2 @@
+# Baseline optimization — no prompt modification
+# Used as the control: sends raw question to LLM without any optimization

@@ -1,0 +1,15 @@
+# Default data loader settings
+# Override from CLI: data_loader.name=BBEH data_loader.test_dataset_size_limit=40
+name: ???  # REQUIRED — dataset name
+training_dataset_size_limit: 200
+test_dataset_size_limit: 200
+num_inspect_examples: 1
+sample_size: null
+seed: 42
+test_dataset_ratio: 0.3
+label_existent_ratio_limit: 0.1
+data_id_column: data_id
+assembled_text_column: assembled_text
+images_column: images
+text_column: text
+label_column: label

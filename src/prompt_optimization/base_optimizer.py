@@ -10,13 +10,13 @@ from abc import ABC
 from dataclasses import asdict
 from typing import Any, Optional
 
-from .prompt_optimization_config import PromptOptimizationConfig
-from .prompt_optmization_constants import (
+from .config import PromptOptimizationConfig
+from .constants import (
     LOG_FILE,
     RESULTS_FILE,
 )
 from src.data_loader.data_loader import DataLoader
-from src.data_loader.data_loader_constants import MAP_FROM_DATASET_NAME_TO_CONSTANTS, QuestionType
+from src.data_loader.constants import MAP_FROM_DATASET_NAME_TO_CONSTANTS, QuestionType
 from src.llm_utils.llm_service_factory import LLMServiceFactory
 from src.utils.experiment import get_new_experiment_data_dir
 from src.utils.logger import get_logger

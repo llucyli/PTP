@@ -1,9 +1,15 @@
-from .experiment import run_experiment, TaskScheduler, TaskInfo
-from .experiment_constants import DEFAULT_NUM_WORKERS
+"""
+Experiment package: task execution and parallel orchestration.
+"""
+from .task import run_task
+from .experiment import Experiment, run_experiment, run_experiment_from_cfg
+from .config import ExperimentConfig, OptimizationMode
 
 __all__ = [
+    "run_task",
+    "Experiment",
+    "ExperimentConfig",
     "run_experiment",
-    "TaskScheduler",
-    "TaskInfo",
-    "DEFAULT_NUM_WORKERS",
+    "run_experiment_from_cfg",
+    "OptimizationMode",
 ]

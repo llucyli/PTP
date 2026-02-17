@@ -1,6 +1,6 @@
-from .baseline_config import BaselineConfig
+from .config import BaselineConfig
 from .baseline_optimizer import BaselineOptimizer
-from .baseline_constants import (
+from .constants import (
     BASELINE_EXPERIMENT_DATA_DIR,
     NAIVE_OPTIMIZATION_EXPERIMENT_DATA_DIR,
     ANSWER_FIELD,

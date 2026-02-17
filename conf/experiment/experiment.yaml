@@ -1,0 +1,21 @@
+# ============================================================
+# Main experiment — add/remove tasks here to run your batch
+# ============================================================
+# Usage:
+#   python main.py --batch --experiment experiment
+#   sbatch scripts/run_experiment.sbatch experiment
+#
+# Each task needs: dataset, mode
+# Optional per-task overrides: llm, test_size
+# Everything else inherits from default.yaml
+# ============================================================
+
+tasks:
+  - dataset: BBEH
+    mode: baseline
+  - dataset: BBEH
+    mode: naive
+  - dataset: M3CoT
+    mode: baseline
+  - dataset: M3CoT
+    mode: naive

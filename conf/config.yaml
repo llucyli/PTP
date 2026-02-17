@@ -1,0 +1,16 @@
+# Single-task config for Hydra
+#
+# Usage:
+#   python main.py mode=baseline data_loader.name=BBEH
+#   python main.py --multirun mode=baseline,naive data_loader.name=BBEH,M3CoT,AI2D
+#   python main.py --multirun mode=baseline,naive llm=pixtral_12b data_loader.name=BBEH,M3CoT
+
+defaults:
+  - llm: gpt_4o_mini
+  - data_loader: default
+  - evaluation: default
+  - prompt_optimization: default
+  - _self_
+
+mode: baseline
+

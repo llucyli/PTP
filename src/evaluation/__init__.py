@@ -1,6 +1,6 @@
 from .evaluator import Evaluator, evaluate
-from .evaluation_config import EvaluationConfig
-from .evaluation_constants import (
+from .config import EvaluationConfig
+from .constants import (
     BINARY_PREDICTION_COLUMN, RANKED_PREDICTION_COLUMN,
     BINARY_LABEL_COLUMN, RANKED_LABEL_COLUMN,
     ACCURACY,

@@ -1,0 +1,103 @@
+# Cluster sweep — all datasets with Pixtral-12B on HPC
+llm: pixtral_12b
+tasks:
+  - dataset: BBEH_constrained
+    mode: baseline
+  - dataset: BBEH_constrained
+    mode: naive
+  - dataset: M3CoT
+    mode: baseline
+  - dataset: M3CoT
+    mode: naive
+  - dataset: ScienceQA_text
+    mode: baseline
+  - dataset: ScienceQA_text
+    mode: naive
+  - dataset: ScienceQA_image
+    mode: baseline
+  - dataset: ScienceQA_image
+    mode: naive
+  - dataset: MathVision_constrained
+    mode: baseline
+  - dataset: MathVision_constrained
+    mode: naive
+  - dataset: MathVista
+    mode: baseline
+  - dataset: MathVista
+    mode: naive
+  - dataset: HellaSwag
+    mode: baseline
+  - dataset: HellaSwag
+    mode: naive
+  - dataset: A-OKVQA
+    mode: baseline
+  - dataset: A-OKVQA
+    mode: naive
+  - dataset: AI2D
+    mode: baseline
+  - dataset: AI2D
+    mode: naive
+  - dataset: GQA_categorical
+    mode: baseline
+  - dataset: GQA_categorical
+    mode: naive
+  - dataset: GQA_open_ended
+    mode: baseline
+  - dataset: GQA_open_ended
+    mode: naive
+  - dataset: MMVet_constrained
+    mode: baseline
+  - dataset: MMVet_constrained
+    mode: naive
+  - dataset: MMVet_open_ended
+    mode: baseline
+  - dataset: MMVet_open_ended
+    mode: naive
+  - dataset: MMVetv2_constrained
+    mode: baseline
+  - dataset: MMVetv2_constrained
+    mode: naive
+  - dataset: MMVetv2_open_ended
+    mode: baseline
+  - dataset: MMVetv2_open_ended
+    mode: naive
+  - dataset: NLVR2
+    mode: baseline
+  - dataset: NLVR2
+    mode: naive
+  - dataset: GeoBenchVLM
+    mode: baseline
+  - dataset: GeoBenchVLM
+    mode: naive
+  - dataset: BLINK
+    mode: baseline
+  - dataset: BLINK
+    mode: naive
+  - dataset: TextVQA
+    mode: baseline
+  - dataset: TextVQA
+    mode: naive
+  - dataset: DocVQA
+    mode: baseline
+  - dataset: DocVQA
+    mode: naive
+  - dataset: InfographicVQA
+    mode: baseline
+  - dataset: InfographicVQA
+    mode: naive
+  - dataset: VQAv2
+    mode: baseline
+  - dataset: VQAv2
+    mode: naive
+  - dataset: Liar
+    mode: baseline
+  - dataset: Liar
+    mode: naive
+  - dataset: Ethos_binary
+    mode: baseline
+  - dataset: Ethos_binary
+    mode: naive
+  - dataset: ArSarcasm
+    mode: baseline
+  - dataset: ArSarcasm
+    mode: naive
