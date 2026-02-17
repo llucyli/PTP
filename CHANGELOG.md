@@ -15,3 +15,8 @@
 
 ## 2/13/2026
 1. All experiment results live in src/data/experiment/data. Part of them have not been processed and reported.
+
+
+## 2/16/2026
+1. Add experiement results to experiment_results.md.
+2. Refactor to use hydra for parameter and experiment management.
