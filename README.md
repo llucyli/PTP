@@ -16,6 +16,8 @@ See [CHANGELOG.md](CHANGELOG.md) for recent updates and development progress.
 
 See [experiment_data.md](experiment_data.md) for datasets introduction and experiment results.
 
+See [raw_output](outputs) for raw output.
+
 ## Experiment Analysis
 
 Analysis of intermediate results for the three datasets with non-perfect accuracy:
